@@ -54,11 +54,11 @@ const ACCENT_STYLES: Record<
 
 function formatYearRange(years: number[]): string {
   if (years.length === 0) {
-    return "2020 – 2024";
+    return "2021 – 2024";
   }
   const min = Math.min(...years);
   const max = Math.max(...years);
-  return min === max ? String(min) : `${min} – ${max}`;
+  return min === max ? `SPM ${min}` : `${min} – ${max}`;
 }
 
 function formatPaperTypes(papers: number[]): string {

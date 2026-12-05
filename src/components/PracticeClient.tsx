@@ -30,17 +30,16 @@ interface PracticeClientProps {
   questions: Question[];
 }
 
-type YearFilter = "all" | 2024 | 2023 | 2022 | 2021 | 2020;
+type YearFilter = "all" | 2024 | 2023 | 2022 | 2021;
 type PaperFilter = "all" | 1 | 2;
 type StudyMode = "practice" | "exam";
 
 const YEAR_OPTIONS: Array<{ value: YearFilter; label: string }> = [
-  { value: "all", label: "Semua Tahun (2020 – 2024)" },
+  { value: "all", label: "Semua Tahun (2021 – 2024)" },
   { value: 2024, label: "SPM 2024" },
   { value: 2023, label: "SPM 2023" },
   { value: 2022, label: "SPM 2022" },
   { value: 2021, label: "SPM 2021" },
-  { value: 2020, label: "SPM 2020" },
 ];
 
 const PAPER_OPTIONS: Array<{ value: PaperFilter; label: string }> = [
@@ -54,7 +53,6 @@ function parseYearFilter(raw: string | null): YearFilter {
   if (raw === "2023") return 2023;
   if (raw === "2022") return 2022;
   if (raw === "2021") return 2021;
-  if (raw === "2020") return 2020;
   return "all";
 }
 
