@@ -1,0 +1,904 @@
+[
+  {
+    "question_id": "2022_MAT_P1_Q01",
+    "metadata": {
+      "year": 2022,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 1,
+      "topic": "Ubahan",
+      "subtopic": "Ubahan Langsung dan Songsang",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Diberi bahawa $y$ berubah secara langsung dengan kuasa dua $x$ dan secara songsang dengan $z$. Jika $y = 12$ apabila $x = 2$ dan $z = 3$, ungkapkan $y$ dalam sebutan $x$ dan $z$.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$y = \\frac{9x^2}{z}$" },
+        { "label": "B", "text": "$y = \\frac{4x^2}{z}$" },
+        { "label": "C", "text": "$y = \\frac{9x}{z^2}$" },
+        { "label": "D", "text": "$y = \\frac{36x^2}{z}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "A",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Tulis persamaan ubahan $y = \\frac{kx^2}{z}$ dan gantikan $y = 12, x = 2, z = 3$",
+          "expression": "$12 = \\frac{k(2)^2}{3} \\Rightarrow k = 9$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Ungkapkan persamaan penuh bagi $y$",
+          "expression": "$y = \\frac{9x^2}{z}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Ubahan bergabung: $y \\propto \\frac{x^2}{z}$ ditulis sebagai $y = \\frac{kx^2}{z}$",
+        "common_mistake": "Pelajar sering terlupa mengkuasaduakan $x$ apabila mencari nilai pemalar $k$."
+      }
+    }
+  },
+  {
+    "question_id": "2022_MAT_P2_Q02",
+    "metadata": {
+      "year": 2022,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 2,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Sukatan Serakan Data Terkumpul",
+      "subtopic": "Min dan Varians",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "table",
+        "title": "Jadual 1: Jisim beg sekolah bagi 20 orang murid",
+        "headers": ["Jisim (kg)", "Titik Tengah ($x$)", "Kekerapan ($f$)"],
+        "rows": [
+          ["$2.0 - 2.9$", "$2.45$", "$4$"],
+          ["$3.0 - 3.9$", "$3.45$", "$10$"],
+          ["$4.0 - 4.9$", "$4.45$", "$6$"]
+        ],
+        "caption": "Sumber: Data Sampel Ujian Kertas 2 Matematik SPM"
+      },
+      "stem_text": "Jadual 1 di atas menunjukkan taburan kekerapan bagi jisim beg sekolah sekumpulan $20$ orang murid Tingkatan 5.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Nyatakan kelas mod bagi taburan data tersebut.",
+          "marks": 1,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "N1",
+              "description": "Kelas dengan kekerapan tertinggi ($f = 10$)",
+              "expression": "$3.0 - 3.9\\text{ kg}$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Hitung min anggaran bagi jisim beg sekolah tersebut menggunakan rumus $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.",
+          "marks": 3,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Hitung $\\sum fx = (4 \\times 2.45) + (10 \\times 3.45) + (6 \\times 4.45)$",
+              "expression": "$9.8 + 34.5 + 26.7 = 71.0$"
+            },
+            {
+              "step": 2,
+              "mark_type": "K1",
+              "description": "Bahagikan $\\sum fx$ dengan jumlah kekerapan $20$",
+              "expression": "$\\bar{x} = \\frac{71.0}{20}$"
+            },
+            {
+              "step": 3,
+              "mark_type": "N1",
+              "description": "Nyatakan nilai min anggaran yang tepat",
+              "expression": "$3.55\\text{ kg}$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "N1",
+          "description": "(a) Kelas mod ialah selang kelas yang mempunyai kekerapan tertinggi",
+          "expression": "$3.0 - 3.9\\text{ kg}$"
+        },
+        {
+          "step": 2,
+          "mark_type": "K1",
+          "description": "(b) Jumlahkan hasil darab kekerapan dan titik tengah $\\sum fx$",
+          "expression": "$71.0$"
+        },
+        {
+          "step": 3,
+          "mark_type": "K1",
+          "description": "(b) Bahagikan $\\sum fx$ dengan $\\sum f = 20$",
+          "expression": "$\\frac{71.0}{20}$"
+        },
+        {
+          "step": 4,
+          "mark_type": "N1",
+          "description": "(b) Min anggaran jisim beg sekolah",
+          "expression": "$3.55\\text{ kg}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Kelas mod merujuk selang kekerapan tertinggi dan min anggaran ialah $\\frac{\\sum fx}{\\sum f}$",
+        "common_mistake": "Pelajar sering membahagi dengan bilangan baris jadual ($3$) bukannya jumlah kekerapan ($20$)."
+      }
+    }
+  },
+  {
+    "question_id": "2024_MAT_P1_Q01",
+    "metadata": {
+      "year": 2024,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 1,
+      "topic": "Fungsi Kuadratik",
+      "subtopic": "Punca Persamaan",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Selesaikan persamaan kuadratik $x^2 - 5x + 6 = 0$.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$x = 2, 3$" },
+        { "label": "B", "text": "$x = -2, -3$" },
+        { "label": "C", "text": "$x = 1, 6$" },
+        { "label": "D", "text": "$x = -1, -6$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "A",
+      "total_marks": 2,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Faktorkan persamaan: $(x - 2)(x - 3) = 0$",
+          "expression": "$(x - 2)(x - 3) = 0$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Nyatakan punca-punca persamaan",
+          "expression": "$x = 2, 3$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Pemfaktoran ungkapan kuadratik",
+        "common_mistake": "Pelajar sering terlupa menukar tanda positif/negatif selepas memfaktorkan."
+      }
+    }
+  },
+  {
+    "question_id": "2024_MAT_P2_Q02",
+    "metadata": {
+      "year": 2024,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 2,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Garis Lurus",
+      "subtopic": "Kecerunan dan Pintasan",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stem_text": "Diberi garis lurus $PQ$ melalui titik $P(2, 5)$ dan titik $Q(6, 13)$ pada suatu satah Cartes.",
+      "media_assets": [
+        {
+          "type": "diagram",
+          "url": "https://assets.example.com/spm/2024_mat_p2_q02_plane.png",
+          "caption": "Rajah satah Cartes menunjukkan titik P dan Q"
+        }
+      ],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Hitung kecerunan garis lurus $PQ$.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gantikan koordinat ke dalam rumus kecerunan $m = \\frac{y_2 - y_1}{x_2 - x_1}$",
+              "expression": "$m = \\frac{13 - 5}{6 - 2}$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Nilai kecerunan yang betul",
+              "expression": "$m = 2$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Tentukan persamaan garis lurus $PQ$ dalam bentuk $y = mx + c$.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gantikan $m = 2$ dan titik $P(2, 5)$ untuk mencari pintasan-$y$, $c$",
+              "expression": "$5 = 2(2) + c \\Rightarrow c = 1$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Tulis persamaan garis lurus lengkap",
+              "expression": "$y = 2x + 1$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "(a) Guna rumus kecerunan $m = \\frac{13 - 5}{6 - 2}$",
+          "expression": "$m = \\frac{8}{4}$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "(a) Kecerunan garis lurus $PQ$",
+          "expression": "$m = 2$"
+        },
+        {
+          "step": 3,
+          "mark_type": "K1",
+          "description": "(b) Cari nilai $c$ dengan menggantikan $(2, 5)$ dan $m = 2$",
+          "expression": "$5 = 2(2) + c \\Rightarrow c = 1$"
+        },
+        {
+          "step": 4,
+          "mark_type": "N1",
+          "description": "(b) Persamaan garis lurus $PQ$",
+          "expression": "$y = 2x + 1$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Rumus kecerunan $m = \\frac{y_2 - y_1}{x_2 - x_1}$ dan persamaan garis lurus $y = mx + c$",
+        "common_mistake": "Pelajar kerap terbalikkan pengangka dan penyebut dalam rumus kecerunan ($\\Delta x / \\Delta y$)."
+      }
+    }
+  },
+  {
+    "question_id": "2023_MAT_P1_Q01",
+    "metadata": {
+      "year": 2023,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 1,
+      "topic": "Matriks",
+      "subtopic": "Matriks Songsang",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Diberi matriks $A = \\begin{pmatrix} 5 & 3 \\\\ 2 & 2 \\end{pmatrix}$. Cari matriks songsang $A^{-1}$.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$\\frac{1}{4}\\begin{pmatrix} 2 & -3 \\\\ -2 & 5 \\end{pmatrix}$" },
+        { "label": "B", "text": "$\\frac{1}{4}\\begin{pmatrix} 5 & -3 \\\\ -2 & 2 \\end{pmatrix}$" },
+        { "label": "C", "text": "$\\frac{1}{16}\\begin{pmatrix} 2 & -3 \\\\ -2 & 5 \\end{pmatrix}$" },
+        { "label": "D", "text": "$\\frac{1}{4}\\begin{pmatrix} 2 & 3 \\\\ 2 & 5 \\end{pmatrix}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "A",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Hitung penentu $ad - bc = (5)(2) - (3)(2) = 4$",
+          "expression": "$ad - bc = 10 - 6 = 4$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Tukar kedudukan $a$ dengan $d$, dan tukar tanda $b$ serta $c$",
+          "expression": "$A^{-1} = \\frac{1}{4}\\begin{pmatrix} 2 & -3 \\\\ -2 & 5 \\end{pmatrix}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Rumus matriks songsang $2 \\times 2$: $\\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$",
+        "common_mistake": "Pelajar terlupa menukar tanda negatif pada unsur $b$ dan $c$, atau tersalah kira $ad + bc$."
+      }
+    }
+  },
+  {
+    "question_id": "2023_MAT_P2_Q03",
+    "metadata": {
+      "year": 2023,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 2,
+      "section": "Bahagian B",
+      "question_number": 3,
+      "topic": "Graf Gerakan",
+      "subtopic": "Laju-Masa",
+      "difficulty": "Hard",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "table",
+        "title": "Jadual 2: Rekod laju sebuah bas ekspres dalam tempoh 12 saat",
+        "headers": ["Masa, $t$ (s)", "$0$", "$4$", "$9$", "$12$"],
+        "rows": [
+          ["Laju, $v$ ($\\text{m s}^{-1}$)", "$0$", "$16$", "$16$", "$0$"]
+        ],
+        "caption": "Bas bergerak dengan pecutan seragam dari $t = 0$ hingga $t = 4\\text{ s}$, laju seragam dari $t = 4$ hingga $t = 9\\text{ s}$, dan nyahpecutan seragam hingga berhenti."
+      },
+      "stem_text": "Berdasarkan Jadual 2, jawab soalan-soalan berikut mengenai gerakan bas ekspres tersebut.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Hitung kadar perubahan laju bagi $4$ saat pertama.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gunakan kecerunan graf laju-masa $\\frac{16 - 0}{4 - 0}$",
+              "expression": "$\\frac{16}{4}$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Nyatakan nilai pecutan",
+              "expression": "$4\\text{ m s}^{-2}$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Hitung jumlah jarak, dalam $\\text{m}$, yang dilalui oleh bas itu dalam tempoh $12$ saat.",
+          "marks": 3,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Kenal pasti luas di bawah graf laju-masa berbentuk trapezium dengan sisi selari $5\\text{ s}$ ($9 - 4$) dan $12\\text{ s}$",
+              "expression": "$\\frac{1}{2}(5 + 12)(16)$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Jumlah jarak yang dilalui",
+              "expression": "$136\\text{ m}$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 5,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "(a) Kadar perubahan laju = $\\frac{16 - 0}{4 - 0}$",
+          "expression": "$4$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "(a) Pecutan pada 4 saat pertama",
+          "expression": "$4\\text{ m s}^{-2}$"
+        },
+        {
+          "step": 3,
+          "mark_type": "K1",
+          "description": "(b) Luas trapezium di bawah graf laju-masa: $\\frac{1}{2}(5 + 12) \\times 16$",
+          "expression": "$\\frac{1}{2}(17)(16)$"
+        },
+        {
+          "step": 4,
+          "mark_type": "N1",
+          "description": "(b) Jumlah jarak keseluruhan",
+          "expression": "$136\\text{ m}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Kecerunan graf laju-masa ialah pecutan, manakala luas di bawah graf ialah jarak",
+        "common_mistake": "Pelajar sering mengambil selang laju seragam sebagai $9\\text{ s}$ dan bukannya $9 - 4 = 5\\text{ s}$."
+      }
+    }
+  },
+  {
+    "question_id": "2021_MAT_P1_Q02",
+    "metadata": {
+      "year": 2021,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Operasi Set",
+      "subtopic": "Pelengkap dan Persilangan Set",
+      "difficulty": "Easy",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Diberi set semesta $\\xi = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, set $P = \\{2, 4, 6, 8\\}$ dan set $Q = \\{1, 2, 3, 4\\}$. Cari unsur-unsur bagi set $(P \\cap Q)'$.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$\\{2, 4\\}$" },
+        { "label": "B", "text": "$\\{1, 3, 5, 6, 7, 8\\}$" },
+        { "label": "C", "text": "$\\{5, 7\\}$" },
+        { "label": "D", "text": "$\\{1, 2, 3, 4, 6, 8\\}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "B",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Cari persilangan $P \\cap Q = \\{2, 4\\}$",
+          "expression": "$P \\cap Q = \\{2, 4\\}$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Cari pelengkap dalam $\\xi$ iaitu semua unsur selain $2$ dan $4$",
+          "expression": "$(P \\cap Q)' = \\{1, 3, 5, 6, 7, 8\\}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Simbol $\\cap$ bermaksud unsur sepunya, manakala tanda pelengkap ($'$) bermaksud unsur di luar set tersebut",
+        "common_mistake": "Pelajar sering terlupa tanda pelengkap ($'$) lalu memilih jawapan $P \\cap Q = \\{2, 4\\}$."
+      }
+    }
+  },
+  {
+    "question_id": "2021_MAT_P2_Q04",
+    "metadata": {
+      "year": 2021,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 2,
+      "section": "Bahagian B",
+      "question_number": 4,
+      "topic": "Ketaksamaan Linear dalam Dua Pemboleh Ubah",
+      "subtopic": "Model Matematik dan Penyelesaian",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stem_text": "Sebuah kedai buku membeli $x$ buah buku rujukan Sains pada harga $\\text{RM}15$ sebuah dan $y$ buah buku rujukan Matematik pada harga $\\text{RM}20$ sebuah. Jumlah perbelanjaan tidak melebihi $\\text{RM}300$ dan bilangan buku Matematik mestilah sekurang-kurangnya $4$ buah.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Tulis dua ketaksamaan linear yang mewakili kekangan tersebut.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Kekangan bajet: $15x + 20y \\le 300$ (atau $3x + 4y \\le 60$)",
+              "expression": "$15x + 20y \\le 300$"
+            },
+            {
+              "step": 2,
+              "mark_type": "F",
+              "description": "Kekangan bilangan buku Matematik: $y \\ge 4$",
+              "expression": "$y \\ge 4$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Jika kedai itu membeli $8$ buah buku Sains, cari bilangan maksimum buku Matematik yang boleh dibeli.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gantikan $x = 8$ ke dalam $15(8) + 20y \\le 300$",
+              "expression": "$120 + 20y \\le 300 \\Rightarrow 20y \\le 180$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Bilangan maksimum buku Matematik",
+              "expression": "$y = 9$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "(a) Ketaksamaan kos: $15x + 20y \\le 300$",
+          "expression": "$3x + 4y \\le 60$"
+        },
+        {
+          "step": 2,
+          "mark_type": "F",
+          "description": "(a) Ketaksamaan kuantiti minimum: $y \\ge 4$",
+          "expression": "$y \\ge 4$"
+        },
+        {
+          "step": 3,
+          "mark_type": "K1",
+          "description": "(b) Gantikan $x = 8$: $120 + 20y \\le 300$",
+          "expression": "$y \\le 9$"
+        },
+        {
+          "step": 4,
+          "mark_type": "N1",
+          "description": "(b) Nilai maksimum $y$ ialah $9$",
+          "expression": "$9\\text{ buah}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Terjemahan kata kunci: 'tidak melebihi' ($\\le$) dan 'sekurang-kurangnya' ($\\ge$)",
+        "common_mistake": "Pelajar sering terbalikkan simbol $\\le$ dan $\\ge$ bagi perkataan 'sekurang-kurangnya'."
+      }
+    }
+  },
+  {
+    "question_id": "2020_MAT_P1_Q02",
+    "metadata": {
+      "year": 2020,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Indeks",
+      "subtopic": "Persamaan Indeks",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Cari nilai $x$ jika $2^{3x} \\times 4^{x - 1} = 32$.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$x = \\frac{7}{5}$" },
+        { "label": "B", "text": "$x = \\frac{3}{5}$" },
+        { "label": "C", "text": "$x = \\frac{6}{5}$" },
+        { "label": "D", "text": "$x = 2$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "A",
+      "total_marks": 2,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Samakan asas kepada $2$: $2^{3x} \\times 2^{2(x - 1)} = 2^5$",
+          "expression": "$3x + 2x - 2 = 5$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Selesaikan persamaan linear: $5x = 7$",
+          "expression": "$x = \\frac{7}{5}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Menukarkan semua nombor ($4 = 2^2$ dan $32 = 2^5$) kepada asas yang sama sebelum menyamakan kuasa",
+        "common_mistake": "Pelajar terlupa mendarabkan $2$ dengan $-1$ semasa mengembangkan $2^{2(x-1)}$."
+      }
+    }
+  },
+  {
+    "question_id": "2020_MAT_P2_Q04",
+    "metadata": {
+      "year": 2020,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 2,
+      "section": "Bahagian B",
+      "question_number": 4,
+      "topic": "Matematik Pengguna: Insurans",
+      "subtopic": "Deduktibel dan Ko-insurans",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "table",
+        "title": "Jadual 3: Maklumat Polisi Insurans Harta Encik Hakim",
+        "headers": ["Perkara", "Nilai (RM)"],
+        "rows": [
+          ["Nilai boleh insurans rumah", "$400\\,000$"],
+          ["Peruntukan ko-insurans", "$80\\%$ daripada nilai boleh insurans"],
+          ["Jumlah insurans yang dibeli", "$240\\,000$"],
+          ["Deduktibel polisi", "$3\\,000$"]
+        ],
+        "caption": "Rumah Encik Hakim mengalami kerosakan akibat kebakaran dengan jumlah kerugian sebanyak RM40,000."
+      },
+      "stem_text": "Berdasarkan Jadual 3, hitung pampasan insurans yang akan diterima oleh Encik Hakim.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Hitung jumlah insurans yang harus dibeli mengikut peruntukan ko-insurans $80\\%$.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Darabkan $80\\%$ dengan nilai boleh insurans $\\text{RM}400\\,000$",
+              "expression": "$0.8 \\times 400\\,000$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Jumlah insurans yang harus dibeli",
+              "expression": "$\\text{RM}320\\,000$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Hitung bayaran pampasan yang diterima oleh Encik Hakim bagi kerugian $\\text{RM}40\\,000$.",
+          "marks": 3,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gunakan rumus ko-insurans: $\\frac{\\text{Insurans dibeli}}{\\text{Insurans harus dibeli}} \\times \\text{Kerugian} - \\text{Deduktibel}$",
+              "expression": "$\\frac{240\\,000}{320\\,000} \\times 40\\,000 - 3\\,000$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Bayaran pampasan bersih",
+              "expression": "$\\text{RM}27\\,000$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 5,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "(a) $80\\% \\times \\text{RM}400\\,000$",
+          "expression": "$0.8 \\times 400\\,000$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "(a) Jumlah insurans yang harus dibeli",
+          "expression": "$\\text{RM}320\\,000$"
+        },
+        {
+          "step": 3,
+          "mark_type": "K1",
+          "description": "(b) Kira pampasan berkadar: $\\frac{240\\,000}{320\\,000} \\times 40\\,000 = \\text{RM}30\\,000$",
+          "expression": "$\\text{RM}30\\,000 - \\text{RM}3\\,000$"
+        },
+        {
+          "step": 4,
+          "mark_type": "N1",
+          "description": "(b) Tolak deduktibel $\\text{RM}3\\,000$ untuk pampasan akhir",
+          "expression": "$\\text{RM}27\\,000$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Kerana jumlah insurans dibeli ($\\text{RM}240\\,000$) kurang daripada yang harus dibeli ($\\text{RM}320\\,000$), penalti ko-insurans dikenakan sebelum menolak deduktibel",
+        "common_mistake": "Pelajar menolak deduktibel terlebih dahulu sebelum mendarab nisbah ko-insurans."
+      }
+    }
+  },
+  {
+    "question_id": "2023_MAT_P1_Q02",
+    "metadata": {
+      "year": 2023,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Kebarangkalian Peristiwa Bergabung",
+      "subtopic": "Peristiwa Tidak Bersandar",
+      "difficulty": "Easy",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Sebuah kotak mengandungi $4$ biji guli merah dan $6$ biji guli biru. Dua biji guli dipilih secara rawak satu demi satu **dengan pemulangan**. Hitung kebarangkalian bahawa kedua-dua guli yang dipilih berwarna merah.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$\\frac{4}{25}$" },
+        { "label": "B", "text": "$\\frac{2}{15}$" },
+        { "label": "C", "text": "$\\frac{8}{25}$" },
+        { "label": "D", "text": "$\\frac{2}{5}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "A",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Kebarangkalian guli merah pada setiap cabutan ialah $\\frac{4}{10} = \\frac{2}{5}$. Darabkan $\\frac{2}{5} \\times \\frac{2}{5}$",
+          "expression": "$\\frac{2}{5} \\times \\frac{2}{5}$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Kebarangkalian kedua-dua merah",
+          "expression": "$\\frac{4}{25}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Dengan pemulangan bermaksud jumlah guli kekal $10$ pada cabutan kedua",
+        "common_mistake": "Pelajar mengira tanpa pemulangan ($\\frac{4}{10} \\times \\frac{3}{9} = \\frac{2}{15}$) walaupun soalan menyatakan 'dengan pemulangan'."
+      }
+    }
+  },
+  {
+    "question_id": "2023_MAT_P2_Q04",
+    "metadata": {
+      "year": 2023,
+      "subject": "Matematik",
+      "subject_code": "1449",
+      "paper": 2,
+      "section": "Bahagian A",
+      "question_number": 4,
+      "topic": "Bulatan",
+      "subtopic": "Panjang Lengkok dan Luas Sektor",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stem_text": "Sebuah sektor bulatan berpusat $O$ mempunyai jejari $14\\text{ cm}$ dan sudut pada pusat $90^\\circ$. (Guna $\\pi = \\frac{22}{7}$)",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Hitung panjang lengkok sektor tersebut dalam $\\text{cm}$.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gantikan dalam rumus panjang lengkok $\\frac{\\theta}{360^\\circ} \\times 2\\pi j$",
+              "expression": "$\\frac{90}{360} \\times 2 \\times \\frac{22}{7} \\times 14$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Panjang lengkok sektor",
+              "expression": "$22\\text{ cm}$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Hitung luas sektor tersebut dalam $\\text{cm}^2$.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Gantikan dalam rumus luas sektor $\\frac{\\theta}{360^\\circ} \\times \\pi j^2$",
+              "expression": "$\\frac{90}{360} \\times \\frac{22}{7} \\times 14^2$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Luas sektor",
+              "expression": "$154\\text{ cm}^2$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "(a) $\\frac{90}{360} \\times 2 \\times \\frac{22}{7} \\times 14$",
+          "expression": "$\\frac{1}{4} \\times 88$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "(a) Panjang lengkok",
+          "expression": "$22\\text{ cm}$"
+        },
+        {
+          "step": 3,
+          "mark_type": "K1",
+          "description": "(b) $\\frac{90}{360} \\times \\frac{22}{7} \\times 14 \\times 14$",
+          "expression": "$\\frac{1}{4} \\times 616$"
+        },
+        {
+          "step": 4,
+          "mark_type": "N1",
+          "description": "(b) Luas sektor",
+          "expression": "$154\\text{ cm}^2$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Rumus panjang lengkok ($\\frac{\\theta}{360} \\times 2\\pi j$) dan luas sektor ($\\frac{\\theta}{360} \\times \\pi j^2$)",
+        "common_mistake": "Pelajar sering tertukar antara rumus lilitan ($2\\pi j$) dengan rumus luas ($\\pi j^2$)."
+      }
+    }
+  }
+]

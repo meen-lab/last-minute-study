@@ -1,0 +1,882 @@
+[
+  {
+    "question_id": "2022_SAI_P1_Q01",
+    "metadata": {
+      "year": 2022,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 1,
+      "topic": "Kadar Tindak Balas",
+      "subtopic": "Faktor yang Mempengaruhi Kadar Tindak Balas",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Dalam satu eksperimen, $5\\text{ g}$ ketulan kalsium karbonat bertindak balas dengan asid hidroklorik cair untuk membebaskan gas karbon dioksida. Langkah manakah yang dapat meningkatkan kadar tindak balas tersebut?",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "Mengurangkan suhu asid hidroklorik" },
+        { "label": "B", "text": "Menggantikan ketulan kalsium karbonat dengan serbuk kalsium karbonat berjisim sama" },
+        { "label": "C", "text": "Menambah air suling ke dalam asid hidroklorik sebelum tindak balas" },
+        { "label": "D", "text": "Menggunakan kelalang kon yang lebih besar" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "B",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "Serbuk kalsium karbonat mempunyai jumlah luas permukaan terdedah yang lebih besar berbanding ketulan.",
+          "expression": "Saiz bahan berkurang $\\Rightarrow$ Luas permukaan meningkat"
+        },
+        {
+          "step": 2,
+          "mark_type": "H",
+          "description": "Kekerapan perlanggaran antara zarah asid dan kalsium karbonat meningkat, lalu meningkatkan kadar tindak balas.",
+          "expression": "Kadar tindak balas meningkat"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Saiz bahan tindak balas yang lebih kecil meningkatkan jumlah luas permukaan dan kadar tindak balas",
+        "common_mistake": "Pelajar menyangka saiz bekas (kelalang kon) mengubah kadar tindak balas antara pepejal dan larutan."
+      }
+    }
+  },
+  {
+    "question_id": "2022_SAI_P2_Q02",
+    "metadata": {
+      "year": 2022,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 2,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Kadar Tindak Balas",
+      "subtopic": "Eksperimen Suhu dan Masa Tindak Balas",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "table",
+        "title": "Jadual 1: Keputusan eksperimen tindak balas natrium tiosulfat dengan asid sulfurik pada suhu berbeza",
+        "headers": ["Suhu larutan ($^\\circ\\text{C}$)", "Masa untuk tanda 'X' tidak kelihatan, $t$ (s)", "Kadar tindak balas, $1/t$ ($\\text{s}^{-1}$)"],
+        "rows": [
+          ["$30$", "$50$", "$0.020$"],
+          ["$40$", "$33$", "$0.030$"],
+          ["$50$", "$20$", "$0.050$"],
+          ["$60$", "$12$", "$0.083$"]
+        ],
+        "caption": "Kepekatan dan isi padu larutan natrium tiosulfat serta asid sulfurik dimalarkan."
+      },
+      "stem_text": "Seorang murid menjalankan eksperimen untuk mengkaji kesan suhu terhadap kadar tindak balas antara larutan natrium tiosulfat dengan asid sulfurik seperti direkodkan dalam Jadual 1.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Nyatakan pemboleh ubah dimanipulasikan dan pemboleh ubah bergerak balas dalam eksperimen ini.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Pemboleh ubah dimanipulasikan: Suhu larutan natrium tiosulfat",
+              "expression": "Suhu larutan"
+            },
+            {
+              "step": 2,
+              "mark_type": "F",
+              "description": "Pemboleh ubah bergerak balas: Masa untuk tanda 'X' tidak kelihatan / kadar tindak balas",
+              "expression": "Masa / Kadar tindak balas"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Berdasarkan Jadual 1, nyatakan hubungan antara suhu larutan dengan kadar tindak balas dan berikan satu penjelasan menggunakan teori perlanggaran.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Semakin tinggi suhu larutan, semakin tinggi kadar tindak balas",
+              "expression": "Suhu $\\uparrow \\Rightarrow$ Kadar $\\uparrow$"
+            },
+            {
+              "step": 2,
+              "mark_type": "H",
+              "description": "Pada suhu lebih tinggi, tenaga kinetik zarah bertambah dan kekerapan perlanggaran berkesan meningkat",
+              "expression": "Tenaga kinetik bertambah"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "(a) Pemboleh ubah dimanipulasikan: Suhu larutan",
+          "expression": "Suhu"
+        },
+        {
+          "step": 2,
+          "mark_type": "F",
+          "description": "(a) Pemboleh ubah bergerak balas: Masa untuk tanda 'X' hilang / kadar tindak balas ($1/t$)",
+          "expression": "Masa / Kadar"
+        },
+        {
+          "step": 3,
+          "mark_type": "F",
+          "description": "(b) Semakin tinggi suhu, semakin tinggi kadar tindak balas",
+          "expression": "Hubungan langsung"
+        },
+        {
+          "step": 4,
+          "mark_type": "H",
+          "description": "(b) Zarah bergerak lebih laju dengan tenaga kinetik lebih tinggi menyebabkan lebih banyak perlanggaran berkesan",
+          "expression": "Perlanggaran berkesan meningkat"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Mengenal pasti pemboleh ubah eksperimen daripada jadual dan menghubungkan suhu dengan kadar tindak balas",
+        "common_mistake": "Pelajar menulis 'saiz bahan' sebagai pemboleh ubah atau tertinggal perkataan 'semakin... semakin...' dalam pernyataan hipotesis/hubungan."
+      }
+    }
+  },
+  {
+    "question_id": "2024_SAI_P1_Q01",
+    "metadata": {
+      "year": 2024,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 1,
+      "topic": "Nutrisi dan Teknologi Makanan",
+      "subtopic": "Nilai Kalori Makanan",
+      "difficulty": "Easy",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Sebanyak $100\\text{ g}$ nasi mengandungi $28\\text{ g}$ karbohidrat, $2.5\\text{ g}$ protein dan $0.3\\text{ g}$ lemak. Diberi nilai kalori karbohidrat ialah $17\\text{ kJ g}^{-1}$, protein $17\\text{ kJ g}^{-1}$ dan lemak $38\\text{ kJ g}^{-1}$. Hitung jumlah nilai kalori bagi hidangan nasi tersebut.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$476.0\\text{ kJ}$" },
+        { "label": "B", "text": "$518.5\\text{ kJ}$" },
+        { "label": "C", "text": "$529.9\\text{ kJ}$" },
+        { "label": "D", "text": "$612.4\\text{ kJ}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "C",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Darabkan jisim setiap kelas makanan dengan nilai kalorinya: $(28 \\times 17) + (2.5 \\times 17) + (0.3 \\times 38)$",
+          "expression": "$476 + 42.5 + 11.4$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Jumlahkan semua nilai tenaga",
+          "expression": "$529.9\\text{ kJ}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Pengiraan jumlah nilai kalori makanan berdasarkan jisim nutrien",
+        "common_mistake": "Pelajar sering terlupa bahawa lemak mempunyai nilai kalori $38\\text{ kJ g}^{-1}$, bukannya $17\\text{ kJ g}^{-1}$ seperti karbohidrat dan protein."
+      }
+    }
+  },
+  {
+    "question_id": "2024_SAI_P2_Q02",
+    "metadata": {
+      "year": 2024,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 2,
+      "section": "Bahagian B",
+      "question_number": 2,
+      "topic": "Daya dan Gerakan",
+      "subtopic": "Halaju dan Pecutan",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stem_text": "Sebuah troli bergerak dari keadaan pegun dan mencapai halaju $12\\text{ m s}^{-1}$ dalam masa $4\\text{ s}$ di atas landasan condong.",
+      "media_assets": [
+        {
+          "type": "diagram",
+          "url": "https://assets.example.com/spm/2024_sai_p2_q02_trolley.png",
+          "caption": "Rajah troli menuruni landasan condong"
+        }
+      ],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Hitung pecutan troli tersebut dengan menggunakan rumus $a = \\frac{v - u}{t}$.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Kenal pasti $u = 0\\text{ m s}^{-1}$, $v = 12\\text{ m s}^{-1}$, $t = 4\\text{ s}$ dan gantikan dalam rumus",
+              "expression": "$a = \\frac{12 - 0}{4}$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Nyatakan nilai pecutan berserta unit yang betul",
+              "expression": "$3\\text{ m s}^{-2}$"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Nyatakan satu faktor yang mempengaruhi inersia troli tersebut dan terangkan jawapan anda.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Fakta: Jisim troli",
+              "expression": "Jisim"
+            },
+            {
+              "step": 2,
+              "mark_type": "H",
+              "description": "Huraian: Semakin bertambah jisim troli, semakin bertambah inersia troli tersebut",
+              "expression": "Jisim $\\uparrow \\Rightarrow$ Inersia $\\uparrow$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "(a) Penggantian dalam rumus pecutan $a = \\frac{12 - 0}{4}$",
+          "expression": "$a = \\frac{12 - 0}{4}$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "(a) Nilai pecutan dengan unit $\\text{m s}^{-2}$",
+          "expression": "$3\\text{ m s}^{-2}$"
+        },
+        {
+          "step": 3,
+          "mark_type": "F",
+          "description": "(b) Faktor yang mempengaruhi inersia ialah jisim objek",
+          "expression": "Jisim"
+        },
+        {
+          "step": 4,
+          "mark_type": "H",
+          "description": "(b) Semakin besar jisim sesuatu objek, semakin besar inersianya untuk menentang perubahan gerakan",
+          "expression": "Hubungan berkadar terus antara jisim dan inersia"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Pecutan $a = \\frac{v - u}{t}$ dan hubungan antara jisim dengan inersia",
+        "common_mistake": "Pelajar sering lupa bahawa 'keadaan pegun' bermaksud halaju awal $u = 0$, serta tertinggal unit $\\text{m s}^{-2}$."
+      }
+    }
+  },
+  {
+    "question_id": "2023_SAI_P1_Q01",
+    "metadata": {
+      "year": 2023,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 1,
+      "topic": "Kimia Industri",
+      "subtopic": "Aloi dan Kegunaan",
+      "difficulty": "Easy",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Mengapakah keluli lebih keras dan lebih kuat berbanding besi tulen?",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "Atom besi dalam keluli mempunyai saiz yang lebih kecil daripada atom karbon" },
+        { "label": "B", "text": "Kehadiran atom karbon menghalang lapisan atom besi daripada mudah menggelongsor" },
+        { "label": "C", "text": "Keluli mengandungi lapisan atom kuprum yang bersifat tahan kakisan" },
+        { "label": "D", "text": "Atom besi dalam keluli tidak tersusun secara rapat" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "B",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "Atom asing (karbon) yang berlainan saiz mengganggu susunan teratur atom logam tulen (besi).",
+          "expression": "Susunan atom terganggu"
+        },
+        {
+          "step": 2,
+          "mark_type": "H",
+          "description": "Lapisan atom besi sukar menggelongsor apabila dikenakan daya.",
+          "expression": "Aloi lebih keras"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Prinsip pengaloian: kehadiran atom asing menghalang gelongsoran lapisan atom logam tulen",
+        "common_mistake": "Pelajar keliru antara komposisi keluli (besi + karbon) dengan gangsa/loyang (kuprum)."
+      }
+    }
+  },
+  {
+    "question_id": "2023_SAI_P2_Q03",
+    "metadata": {
+      "year": 2023,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 2,
+      "section": "Bahagian C",
+      "question_number": 3,
+      "topic": "Elektrokimia",
+      "subtopic": "Sel Kimia Ringkas",
+      "difficulty": "Hard",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "table",
+        "title": "Jadual 2: Bacaan voltmeter bagi tiga pasangan logam dalam larutan kuprum(II) sulfat",
+        "headers": ["Pasangan Logam", "Terminal Negatif", "Bacaan Voltmeter (V)"],
+        "rows": [
+          ["Magnesium dan Kuprum", "Magnesium", "$2.7$"],
+          ["Zink dan Kuprum", "Zink", "$1.1$"],
+          ["Besi dan Kuprum", "Besi", "$0.8$"]
+        ],
+        "caption": "Semua pasangan logam dicelup ke dalam elektrolit berkepekatan sama."
+      },
+      "stem_text": "Jadual 2 menunjukkan bacaan voltmeter bagi sel kimia ringkas menggunakan pasangan logam berbeza.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Susun logam Magnesium, Zink, Besi dan Kuprum mengikut tertib menurun keelektropositifan dalam Siri Elektrokimia.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Semakin besar beza keupayaan (bacaan voltmeter) dengan kuprum, semakin jauh kedudukan logam tersebut daripada kuprum",
+              "expression": "Mg > Zn > Fe > Cu"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Ramalkan bacaan voltmeter jika pasangan logam Magnesium dan Zink digunakan sebagai elektrod dalam sel kimia tersebut.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "K1",
+              "description": "Cari beza antara bacaan Mg–Cu dan Zn–Cu: $2.7 - 1.1$",
+              "expression": "$2.7 - 1.1$"
+            },
+            {
+              "step": 2,
+              "mark_type": "N1",
+              "description": "Anggaran bacaan voltmeter yang dijangka",
+              "expression": "$1.6\\text{ V}$"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "(a) Susunan menurun keelektropositifan: Magnesium, Zink, Besi, Kuprum",
+          "expression": "Mg, Zn, Fe, Cu"
+        },
+        {
+          "step": 2,
+          "mark_type": "K1",
+          "description": "(b) Kira perbezaan voltan antara (Mg–Cu) dan (Zn–Cu): $2.7\\text{ V} - 1.1\\text{ V}$",
+          "expression": "$2.7 - 1.1$"
+        },
+        {
+          "step": 3,
+          "mark_type": "N1",
+          "description": "(b) Bacaan voltmeter ramalan ialah $1.6\\text{ V}$",
+          "expression": "$1.6\\text{ V}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Jarak antara dua logam dalam Siri Elektrokimia menentukan nilai voltan sel kimia",
+        "common_mistake": "Pelajar menambah bacaan voltan ($2.7 + 1.1$) bukannya mencari perbezaan antara kedua-dua pasangan dengan logam rujukan yang sama (Kuprum)."
+      }
+    }
+  },
+  {
+    "question_id": "2021_SAI_P1_Q02",
+    "metadata": {
+      "year": 2021,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Kelestarian Alam Sekitar",
+      "subtopic": "Teknologi Hijau dan Jejak Karbon",
+      "difficulty": "Easy",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Antara amalan berikut, yang manakah paling berkesan untuk mengurangkan jejak karbon dalam sektor pengangkutan bandar?",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "Menggunakan kenderaan elektrik yang dijana oleh tenaga suria dan pengangkutan awam" },
+        { "label": "B", "text": "Membakar sisa pertanian secara terbuka bagi menjimatkan kos pelupusan" },
+        { "label": "C", "text": "Meningkatkan penggunaan penyaman udara berkuasa bahan api fosil" },
+        { "label": "D", "text": "Menggalakkan setiap pekerja memandu kereta persendirian ke pejabat" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "A",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "Penggunaan kenderaan elektrik berkuasa tenaga boleh baharu dan pengangkutan awam mengurangkan pembebasan gas karbon dioksida.",
+          "expression": "Pengurangan pelepasan CO2"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Jejak karbon merujuk jumlah gas rumah hijau (terutamanya $CO_2$) yang dibebaskan oleh aktiviti manusia",
+        "common_mistake": "Pelajar keliru antara tapak tangan karbon (langkah mengurangkan pelepasan) dengan jejak karbon."
+      }
+    }
+  },
+  {
+    "question_id": "2021_SAI_P2_Q04",
+    "metadata": {
+      "year": 2021,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 2,
+      "section": "Bahagian B",
+      "question_number": 4,
+      "topic": "Mikroorganisma",
+      "subtopic": "Antibiotik dan Kerintangan Bakteria",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "passage",
+        "title": "Petikan Sains: Penggunaan Antibiotik Secara Berhemah",
+        "text": "Antibiotik seperti penisilin digunakan untuk merawat jangkitan bakteria seperti sakit tekak akibat streptokokus. Walau bagaimanapun, pesakit yang berhenti mengambil antibiotik sebaik sahaja berasa sihat tanpa menghabiskan keseluruhan dos berisiko menyebabkan bakteria yang masih hidup menjadi rintang terhadap rawatan tersebut.",
+        "source": "Adaptasi Risalah Kesihatan Awam Sains SPM"
+      },
+      "stem_text": "Berdasarkan petikan di atas, jawab soalan-soalan berikut.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Mengapakah antibiotik tidak berkesan untuk merawat jangkitan seperti demam selesema biasa atau COVID-19?",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Fakta: Demam selesema dan COVID-19 disebabkan oleh virus, bukannya bakteria",
+              "expression": "Jangkitan virus"
+            },
+            {
+              "step": 2,
+              "mark_type": "H",
+              "description": "Huraian: Antibiotik hanya bertindak membunuh atau merencatkan pertumbuhan bakteria",
+              "expression": "Sasaran bakteria sahaja"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Terangkan kesan kepada pesakit jika mereka tidak menghabiskan keseluruhan dos antibiotik yang dipreskripsikan oleh doktor.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Fakta: Bakteria yang masih hidup boleh membiak semula dan membina kerintangan terhadap antibiotik",
+              "expression": "Kerintangan antibiotik"
+            },
+            {
+              "step": 2,
+              "mark_type": "H",
+              "description": "Huraian: Jangkitan boleh berulang dan menjadi lebih sukar dirawat pada masa hadapan",
+              "expression": "Rawatan kurang berkesan"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "(a) Selesema dan COVID-19 berpunca daripada virus",
+          "expression": "Virus"
+        },
+        {
+          "step": 2,
+          "mark_type": "H",
+          "description": "(a) Antibiotik hanya merawat jangkitan bakteria",
+          "expression": "1 markah"
+        },
+        {
+          "step": 3,
+          "mark_type": "F",
+          "description": "(b) Bakteria yang terselamat membentuk kerintangan antibiotik",
+          "expression": "Kerintangan"
+        },
+        {
+          "step": 4,
+          "mark_type": "H",
+          "description": "(b) Penyakit boleh berulang dan memerlukan antibiotik lebih kuat",
+          "expression": "1 markah"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Perbezaan rawatan bakteria (antibiotik) vs virus, serta risiko kerintangan antibiotik",
+        "common_mistake": "Pelajar menulis antibiotik membunuh 'semua mikroorganisma' sedangkan ia hanya menyasarkan bakteria."
+      }
+    }
+  },
+  {
+    "question_id": "2020_SAI_P1_Q02",
+    "metadata": {
+      "year": 2020,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Daya dan Tekanan",
+      "subtopic": "Prinsip Pascal",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Sebuah jek hidraulik mempunyai omboh kecil berluas $5\\text{ cm}^2$ dan omboh besar berluas $100\\text{ cm}^2$. Jika daya $20\\text{ N}$ dikenakan ke atas omboh kecil, hitung daya maksimum yang terhasil pada omboh besar.",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$100\\text{ N}$" },
+        { "label": "B", "text": "$200\\text{ N}$" },
+        { "label": "C", "text": "$400\\text{ N}$" },
+        { "label": "D", "text": "$1000\\text{ N}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "C",
+      "total_marks": 2,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Gunakan Prinsip Pascal: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2} \\Rightarrow \\frac{20}{5} = \\frac{F_2}{100}$",
+          "expression": "$F_2 = 4 \\times 100$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "Daya pada omboh besar",
+          "expression": "$400\\text{ N}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Prinsip Pascal: tekanan yang dipindahkan adalah seragam, iaitu $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$",
+        "common_mistake": "Pelajar mendarab silang secara terbalik ($F_2 = \\frac{20 \\times 5}{100}$)."
+      }
+    }
+  },
+  {
+    "question_id": "2020_SAI_P2_Q04",
+    "metadata": {
+      "year": 2020,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 2,
+      "section": "Bahagian C",
+      "question_number": 4,
+      "topic": "Nutrisi Tumbuhan",
+      "subtopic": "Kesan Kekurangan Makronutrien",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stimulus": {
+        "type": "table",
+        "title": "Jadual 3: Pemerhatian pertumbuhan anak benih jagung dalam larutan kultur berbeza selepas 14 hari",
+        "headers": ["Larutan Kultur", "Pemerhatian Daun", "Pertumbuhan Akar"],
+        "rows": [
+          ["Larutan kultur lengkap Knop", "Daun hijau subur", "Akar banyak dan panjang"],
+          ["Larutan tanpa nitrogen", "Daun kuning dan pertumbuhan terbantut", "Akar normal"],
+          ["Larutan tanpa fosforus", "Daun hijau tua keunguan", "Pertumbuhan akar sangat lemah"]
+        ],
+        "caption": "Semua anak benih diletakkan di bawah cahaya matahari yang sama."
+      },
+      "stem_text": "Jadual 3 menunjukkan hasil eksperimen kajian keperluan nutrien tumbuhan.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Apakah tujuan penggunaan larutan kultur lengkap Knop dalam eksperimen ini?",
+          "marks": 1,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Sebagai kawalan eksperimen untuk dibandingkan dengan anak benih dalam larutan kekurangan nutrien.",
+              "expression": "Kawalan eksperimen"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Terangkan mengapa anak benih dalam larutan tanpa nitrogen mengalami daun kekuningan (klorosis).",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Fakta: Nitrogen diperlukan untuk mensintesis klorofil dan protein tumbuhan",
+              "expression": "Sintesis klorofil"
+            },
+            {
+              "step": 2,
+              "mark_type": "H",
+              "description": "Huraian: Kekurangan nitrogen mengurangkan penghasilan klorofil lalu menyebabkan daun menjadi kuning",
+              "expression": "Klorosis daun"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 3,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "(a) Sebagai kumpulan kawalan bagi tujuan perbandingan",
+          "expression": "Kawalan"
+        },
+        {
+          "step": 2,
+          "mark_type": "F",
+          "description": "(b) Nitrogen diperlukan untuk pembentukan klorofil dan protein",
+          "expression": "Fungsi nitrogen"
+        },
+        {
+          "step": 3,
+          "mark_type": "H",
+          "description": "(b) Tanpa nitrogen, kurang klorofil terhasil menyebabkan daun kekuningan",
+          "expression": "Huraian"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Peranan larutan Knop sebagai kawalan dan fungsi nitrogen (N) untuk sintesis klorofil serta protein",
+        "common_mistake": "Pelajar sering menukar fungsi nitrogen dengan fosforus (pertumbuhan akar dan pembentukan ATP/asid nukleik)."
+      }
+    }
+  },
+  {
+    "question_id": "2023_SAI_P1_Q02",
+    "metadata": {
+      "year": 2023,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 1,
+      "section": "Bahagian A",
+      "question_number": 2,
+      "topic": "Genetik dan Pewarisan",
+      "subtopic": "Kacukan Monohibrid",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "MCQ",
+      "stem_text": "Dalam satu kacukan antara dua pokok kacang pea heterozigot tinggi ($Tt \\times Tt$), di mana $T$ mewakili alel dominan bagi tinggi dan $t$ mewakili alel resesif bagi kerdil, apakah nisbah fenotip anak yang dijangkakan?",
+      "media_assets": [],
+      "options": [
+        { "label": "A", "text": "$1\\text{ tinggi} : 1\\text{ kerdil}$" },
+        { "label": "B", "text": "$3\\text{ tinggi} : 1\\text{ kerdil}$" },
+        { "label": "C", "text": "$1\\text{ tinggi} : 2\\text{ kerdil}$" },
+        { "label": "D", "text": "$4\\text{ tinggi} : 0\\text{ kerdil}$" }
+      ],
+      "sub_questions": []
+    },
+    "solution": {
+      "correct_option": "B",
+      "total_marks": 1,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "K1",
+          "description": "Genotip anak daripada segiempat Punnett ialah $TT, Tt, Tt, tt$",
+          "expression": "$1\\,TT : 2\\,Tt : 1\\,tt$"
+        },
+        {
+          "step": 2,
+          "mark_type": "N1",
+          "description": "$TT$ dan $Tt$ menghasilkan fenotip tinggi ($3$), manakala $tt$ menghasilkan fenotip kerdil ($1$)",
+          "expression": "$3\\text{ tinggi} : 1\\text{ kerdil}$"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Nisbah genotip $1:2:1$ dan nisbah fenotip $3:1$ bagi kacukan dua induk heterozigot",
+        "common_mistake": "Pelajar sering keliru antara nisbah genotip ($1:2:1$) dengan nisbah fenotip ($3:1$)."
+      }
+    }
+  },
+  {
+    "question_id": "2023_SAI_P2_Q04",
+    "metadata": {
+      "year": 2023,
+      "subject": "Sains",
+      "subject_code": "1511",
+      "paper": 2,
+      "section": "Bahagian B",
+      "question_number": 4,
+      "topic": "Tenaga Nuklear",
+      "subtopic": "Pembelahan Nukleus",
+      "difficulty": "Medium",
+      "language": "ms"
+    },
+    "content": {
+      "question_type": "STRUCTURED",
+      "stem_text": "Stesen jana kuasa nuklear menghasilkan tenaga elektrik melalui proses pembelahan nukleus uranium-235 di dalam reaktor nuklear.",
+      "media_assets": [],
+      "options": [],
+      "sub_questions": [
+        {
+          "label": "(a)",
+          "text": "Terangkan bagaimana pembelahan nukleus uranium-235 berlaku di dalam reaktor.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Fakta: Satu nukleus berat (uranium-235) dibedil oleh satu neutron yang perlahan",
+              "expression": "Bedilan neutron"
+            },
+            {
+              "step": 2,
+              "mark_type": "H",
+              "description": "Huraian: Nukleus tersebut pecah kepada dua nukleus baharu yang lebih ringan sambil membebaskan tenaga haba dan neutron baharu",
+              "expression": "Pembebasan tenaga"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Nyatakan fungsi rod pengawal boron dan perisai konkrit tebal dalam reaktor nuklear.",
+          "marks": 2,
+          "marking_scheme": [
+            {
+              "step": 1,
+              "mark_type": "F",
+              "description": "Rod pengawal boron: Menyerap neutron berlebihan untuk mengawal kadar tindak balas berantai",
+              "expression": "Kawalan neutron"
+            },
+            {
+              "step": 2,
+              "mark_type": "F",
+              "description": "Perisai konkrit: Menghalang kebocoran sinaran radioaktif berbahaya ke persekitaran",
+              "expression": "Penghadang sinaran"
+            }
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "correct_option": null,
+      "total_marks": 4,
+      "marking_scheme": [
+        {
+          "step": 1,
+          "mark_type": "F",
+          "description": "(a) Nukleus uranium-235 dibedil oleh neutron",
+          "expression": "1 markah"
+        },
+        {
+          "step": 2,
+          "mark_type": "H",
+          "description": "(a) Membelah menjadi dua nukleus lebih ringan dan membebaskan tenaga haba yang besar",
+          "expression": "1 markah"
+        },
+        {
+          "step": 3,
+          "mark_type": "F",
+          "description": "(b) Rod pengawal boron menyerap neutron berlebihan untuk mengawal tindak balas",
+          "expression": "1 markah"
+        },
+        {
+          "step": 4,
+          "mark_type": "F",
+          "description": "(b) Perisai konkrit menyekat sinaran radioaktif daripada terlepas keluar",
+          "expression": "1 markah"
+        }
+      ],
+      "ai_hint_context": {
+        "key_concept": "Pembelahan nukleus oleh neutron serta peranan komponen reaktor (rod pengawal dan perisai konkrit)",
+        "common_mistake": "Pelajar tertukar fungsi rod pengawal (menyerap neutron) dengan moderator grafit (memperlahankan neutron)."
+      }
+    }
+  }
+]

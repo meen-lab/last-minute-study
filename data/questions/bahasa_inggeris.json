@@ -1,0 +1,620 @@
+[
+  {
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2024,
+    "mata_pelajaran": "Bahasa Inggeris",
+    "kod_kertas": "1119/1",
+    "kertas": "Paper 1",
+    "halaman": "66–78",
+    "hak_cipta": "2024 Hak Cipta Kerajaan Malaysia",
+    "bahagian": [
+      {
+        "bahagian": "Part 1",
+        "halaman": "66–69",
+        "markah": 8,
+        "arahan": "Questions 1 to 8 are based on the given stimuli. Study the information carefully and choose the best answer A, B or C. For each question, mark your answer on the answer sheet.",
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 66,
+            "bahan_rangsangan": {
+              "jenis": "ulasan_produk",
+              "pengulas": "Tina",
+              "jumlah_ulasan": 4,
+              "penarafan_bintang": "2/5",
+              "produk": "AMH Leather Jacket",
+              "saiz": "L",
+              "teks": "The jacket is lovely but a friend pointed out to me on a night out that the buttons were of different sizes. I hadn't noticed that earlier. I decided it was best to just get a refund but the shop refused because it had been a month since I bought it. I sent a response to insist but I haven't heard back yet."
+            },
+            "soalan": "The review highlights that",
+            "pilihan": {
+              "A": "the product had defects that were discovered late.",
+              "B": "the buyer had tried to discuss getting a replacement.",
+              "C": "the seller had promptly met the customer's demand."
+            }
+          },
+          {
+            "nombor": 2,
+            "halaman": 66,
+            "bahan_rangsangan": {
+              "jenis": "pengumuman",
+              "tajuk": "Altitude City Hotel",
+              "teks": "Altitude City Hotel recently revealed the first phase of its makeover with eight suite types. The work is expected to be completed next January but the hotel promises that other facilities are running as usual. Whether it's a business trip or a cosy family meet-up, these new suites offer something special to start your year."
+            },
+            "soalan": "From the text, we know that",
+            "pilihan": {
+              "A": "customers must make bookings before the year ends.",
+              "B": "there are changes being made at the hotel.",
+              "C": "some facilities are currently unavailable."
+            }
+          },
+          {
+            "nombor": 3,
+            "halaman": 67,
+            "bahan_rangsangan": {
+              "jenis": "teks_pendek",
+              "teks": "Years ago, people were unwilling to buy second-hand clothes. Today, it's increasingly popular! Do you realise that it saves not only the environment but also your money? You could get the clothes for a much lower price while spending less than you did when you bought new things. Let's be eco-friendly, money savvy and look awesome at the same time."
+            },
+            "soalan": "What is the main aim of the text?",
+            "pilihan": {
+              "A": "to show the importance of following the trend",
+              "B": "to encourage people to rethink the way they shop",
+              "C": "to compare the different approaches when shopping"
+            }
+          },
+          {
+            "nombor": 4,
+            "halaman": 67,
+            "bahan_rangsangan": {
+              "jenis": "dialog_monolog",
+              "watak": "Amad, 23",
+              "teks": "I want to stay in finance because I like how fast the industry is. However, I'm not sure if I like the pressure. I particularly enjoy analysing data but I also realise that finance is not just about numbers; it's about people too. I know I'm capable of creating a long-term relationship with my clients to ensure their financial needs are met with care."
+            },
+            "soalan": "In talking about his work, Amad knows that",
+            "pilihan": {
+              "A": "it offers job security for the future.",
+              "B": "it requires a certain kind of balance.",
+              "C": "it allows him to go at his own speed."
+            }
+          },
+          {
+            "nombor": 5,
+            "halaman": 68,
+            "bahan_rangsangan": {
+              "jenis": "teks_pendek",
+              "teks": "Some people give importance to the auto-focus feature of a phone camera. Mobile phone manufacturers are continuously competing to be the best at it, recognising it as a valuable selling point. Previously, people were not able to judge the distance of the object from the lens, but the automatic focus in phone cameras today has solved that issue."
+            },
+            "soalan": "What does the text say about the auto-focus feature in phone cameras?",
+            "pilihan": {
+              "A": "It is an aspect that companies always try to improve.",
+              "B": "It is something that people pay too much attention to.",
+              "C": "It is a reason why people take more photos than in the past."
+            }
+          },
+          {
+            "nombor": 6,
+            "halaman": 68,
+            "bahan_rangsangan": {
+              "jenis": "berita",
+              "teks": "Bandar Seri Petra: The city council has just reported the progress of their solar street lighting project. According to the council representative, solar-powered lamps provide the city with an economical way to light up the streets, sidewalks and parking areas to create better protection for pedestrians and drivers. This is part of their effort to move towards being a sustainable city."
+            },
+            "soalan": "How has the new project brought benefits to the city?",
+            "pilihan": {
+              "A": "It has encouraged road users to prioritise safety.",
+              "B": "The move has helped the city increase its income.",
+              "C": "The city is on schedule to achieve its green mission."
+            }
+          },
+          {
+            "nombor": 7,
+            "halaman": 69,
+            "bahan_rangsangan": {
+              "jenis": "petikan_pendapat",
+              "sumber": "Miss Nashra, Science teacher",
+              "teks": "“It used to be challenging to find resources that were cool for teaching Science. SIDE-L is an app that provides an interesting solution to many issues that I've had over the years. It's extremely helpful, especially when dealing with learners who are not yet ready to start with independent study. I'm already recommending it to other teachers. I look forward to exploring the application further.”"
+            },
+            "soalan": "What does the teacher say about the application?",
+            "pilihan": {
+              "A": "She has finally found something that works well for her.",
+              "B": "She likes the way her colleagues have made use of it.",
+              "C": "She thinks students will enjoy using it on their own."
+            }
+          },
+          {
+            "nombor": 8,
+            "halaman": 69,
+            "bahan_rangsangan": {
+              "jenis": "petikan_pendapat",
+              "sumber": "Fannie Masing, Writer",
+              "teks": "“I hadn't realised the power of a soundtrack until watching ‘The Star’. The music director of this film, Katerina Yong is brilliant! I've heard nothing like it. The right sounds and music can bring depth to a story. It's truly a game changer to have people like her and her team who see these aspects.”"
+            },
+            "soalan": "What does the writer suggest about Katerina Yong?",
+            "pilihan": {
+              "A": "She is the main reason why the movie is good.",
+              "B": "She understands people who work with her.",
+              "C": "She uses music in a highly original way."
+            }
+          }
+        ]
+      },
+      {
+        "bahagian": "Part 2",
+        "halaman": "70–71",
+        "markah": 10,
+        "arahan": "Questions 9 to 18 are based on the following passage. Read the passage carefully and choose the best answer A, B, C or D to fill in each blank. For each question, mark your answer on the answer sheet.",
+        "tajuk_petikan": "Becoming an influencer",
+        "petikan": [
+          "Becoming an influencer really (0) ______ on being a good digital content creator. It involves creative writing, designing and producing digital media that contain information with specific (9) ______ that can link you to your target followers. To achieve that, an influencer needs to consider content that will (10) ______ to its potential audience.",
+          "There are many (11) ______ to becoming an influencer. Many established influencers (12) ______ that you need specific writing expertise, but there is plenty of proof that this is not the case. Almost anyone can succeed if they have the drive and (13) ______ time to think through all the possibilities.",
+          "Brainstorming for ideas is the most challenging (14) ______ in creating digital content. There is nothing wrong with finding your (15) ______ in an area and learning from others in the same area. Going with the tried-and-true techniques can be effective in achieving (16) ______, but do not get too comfortable; the best content creators are always striving to be better.",
+          "While everyone's journey is different, an influencer who thinks creatively is always looking for innovative ways to (17) ______ information. Whether you are working to promote food or fashion, or something really unique, you can find (18) ______ in unexpected places. Seeing something from a completely different perspective is a great way to stand out and create engaging content."
+        ],
+        "contoh": {
+          "nombor": 0,
+          "jawapan": "A",
+          "pilihan": {
+            "A": "relies",
+            "B": "works",
+            "C": "centres",
+            "D": "requires"
+          }
+        },
+        "soalan": [
+          {
+            "nombor": 9,
+            "halaman": 70,
+            "pilihan": {
+              "A": "signs",
+              "B": "figures",
+              "C": "reasons",
+              "D": "elements"
+            }
+          },
+          {
+            "nombor": 10,
+            "halaman": 70,
+            "pilihan": {
+              "A": "direct",
+              "B": "appeal",
+              "C": "transfer",
+              "D": "connect"
+            }
+          },
+          {
+            "nombor": 11,
+            "halaman": 71,
+            "pilihan": {
+              "A": "paths",
+              "B": "forms",
+              "C": "courses",
+              "D": "journeys"
+            }
+          },
+          {
+            "nombor": 12,
+            "halaman": 71,
+            "pilihan": {
+              "A": "demand",
+              "B": "imagine",
+              "C": "focus",
+              "D": "insist"
+            }
+          },
+          {
+            "nombor": 13,
+            "halaman": 71,
+            "pilihan": {
+              "A": "bring",
+              "B": "force",
+              "C": "make",
+              "D": "get"
+            }
+          },
+          {
+            "nombor": 14,
+            "halaman": 71,
+            "pilihan": {
+              "A": "phase",
+              "B": "concept",
+              "C": "strategy",
+              "D": "responsibility"
+            }
+          },
+          {
+            "nombor": 15,
+            "halaman": 71,
+            "pilihan": {
+              "A": "presence",
+              "B": "strength",
+              "C": "ability",
+              "D": "talent"
+            }
+          },
+          {
+            "nombor": 16,
+            "halaman": 71,
+            "pilihan": {
+              "A": "missions",
+              "B": "wishes",
+              "C": "results",
+              "D": "deals"
+            }
+          },
+          {
+            "nombor": 17,
+            "halaman": 71,
+            "pilihan": {
+              "A": "reveal",
+              "B": "deliver",
+              "C": "interpret",
+              "D": "circulate"
+            }
+          },
+          {
+            "nombor": 18,
+            "halaman": 71,
+            "pilihan": {
+              "A": "inspiration",
+              "B": "promotion",
+              "C": "enjoyment",
+              "D": "encouragement"
+            }
+          }
+        ]
+      },
+      {
+        "bahagian": "Part 3",
+        "halaman": "72–74",
+        "markah": 8,
+        "arahan": "Questions 19 to 26 are based on the following passage. Read the passage carefully and choose the best answer A, B, C or D. For each question, mark your answer on the answer sheet.",
+        "petikan": [
+          "My wife, Suriya, ran a flower shop and I helped her at weekends when the shop was busiest. I did not mind that as I often enjoyed meeting people. One Saturday morning, we got an order for a bouquet of lilies to be sent to an address in my old neighbourhood. It should be an easy delivery. “Come right back,” Suriya instructed as she needed me to be in and out the whole day. I was sure I would not be long but I was wrong.",
+          "I headed out alone without turning on the GPS. I parked my car in front of the house and I saw the big mound that looked like a hill to us kids back then was still there. We would storm ‘the hill’ and loudly fire upon the ‘enemy troops’ almost every afternoon there. Yet, whenever we invaded their garden, despite all the shouting and screaming, the homeowner never came out to yell at us, which was what made it our perfect battlefield.",
+          "None of us ever saw the homeowner, except me, once, when I was about six. There used to be a white wooden fence with a narrow gap between the panels surrounding the area. One day, while climbing the fence, I slipped and fell backwards and my leg was caught in the gap between the panels. I tried to reach the ground but I failed so I was basically just hanging there, upside down. None of my friends heard my scream but I could hear them playing which somehow made me worry less.",
+          "Suddenly, a huge hand reached over and I grabbed it. It pulled me up, lifted me over the fence and put me on my feet. I hardly gave the tall, bespectacled man a glance but something on his face caught my attention. I was so small standing in front of him. Terror gripped me so I sprinted off to find my friends.",
+          "A faint sound from inside the house brought me back to the present day. As I rang the doorbell, I could hear a P. Ramlee song playing softly from inside the house. It was as if I had gone back in time. An elderly man opened the door and warmly invited me in. The ancient wooden door contrasted with the living room walls which were painted pearl white giving the room a peaceful feel. The table and chairs were made of rattan, which surprisingly did not make the room look outdated.",
+          "As I placed the lilies on the dining table, a black and white wedding photo on the wall caught my attention; a beautiful bride in a sari smiling next to a tall, handsome man. He was wearing a kurta with a scarf that looked like the one my father had. I thought I saw a faded scar on the groom's cheek so I took a closer look. That was the moment I knew that he was the man with the huge hand who had saved me.",
+          "“It would have been our fiftieth wedding anniversary today and lilies were my late wife's favourite,” the old man opened up. I was at a loss as to whether I should congratulate him or not. Awkwardly, I held out my hand for a handshake. I told him about the rescue and thanked him for letting my friends and I play there.",
+          "To my surprise, he remembered us. “It was those sounds of laughter that helped to make our days, especially for my wife, Rekha. It's safe to say that it was a break she looked forward to in her busy day. When you and your friends stopped coming, we knew you must've started secondary school and moved on to some serious learning.”",
+          "The old man caught me admiring the photo again. “Rekha and I did everything together. We never postponed anything that we wanted to do. So should you; you must celebrate life and your loved ones for as long as you can. Rekha is not with me today to appreciate these lilies, but I'm still here and I'll treasure them for as long as if she was here with me.” It was then that I decided to give him a tight hug.",
+          "Back at the shop, I told Suriya what took me so long. I told her I was grateful she made me deliver the lilies. Also, for having her in my life."
+        ],
+        "penanda_baris": {
+          "line 10": "what made it our perfect battlefield."
+        },
+        "soalan": [
+          {
+            "nombor": 19,
+            "halaman": 73,
+            "soalan": "Why was the writer told to get back to the shop quickly?",
+            "pilihan": {
+              "A": "He would usually stop to chat with others.",
+              "B": "There were other deliveries to be made.",
+              "C": "It was a regular customer's request.",
+              "D": "The customer did not live far away."
+            }
+          },
+          {
+            "nombor": 20,
+            "halaman": 73,
+            "soalan": "In line 10, why was the area a perfect battlefield for the children to play in?",
+            "pilihan": {
+              "A": "No one bothered them.",
+              "B": "It had a well-sized mound.",
+              "C": "There was a lot of space to run.",
+              "D": "They could go there at any time."
+            }
+          },
+          {
+            "nombor": 21,
+            "halaman": 74,
+            "soalan": "What made the writer run away without saying anything?",
+            "pilihan": {
+              "A": "a sense of embarrassment at what he had done",
+              "B": "a need to tell his friends about everything",
+              "C": "a fear of what might happen to him",
+              "D": "a feeling of not knowing what to do"
+            }
+          },
+          {
+            "nombor": 22,
+            "halaman": 74,
+            "soalan": "In paragraph 5, the writer felt he had returned to the past when",
+            "pilihan": {
+              "A": "he heard some familiar old music.",
+              "B": "he recognised the old man's voice.",
+              "C": "he was welcomed into the old house.",
+              "D": "he noticed how old the front door was."
+            }
+          },
+          {
+            "nombor": 23,
+            "halaman": 74,
+            "soalan": "When did the writer realise who the old man was?",
+            "pilihan": {
+              "A": "when he saw the old man's hand",
+              "B": "when he saw the mark on the old man's face",
+              "C": "when he saw the old man in the wedding photo",
+              "D": "when he saw the scarf the old man was wearing"
+            }
+          },
+          {
+            "nombor": 24,
+            "halaman": 74,
+            "soalan": "In paragraph 7, how did the writer feel?",
+            "pilihan": {
+              "A": "happy to congratulate the old man for the significant event",
+              "B": "grateful to finally meet the man who had helped him",
+              "C": "guilty about interrupting the man's special day",
+              "D": "unsure about what to say to the old man"
+            }
+          },
+          {
+            "nombor": 25,
+            "halaman": 74,
+            "soalan": "According to the old man, his wife was happy because",
+            "pilihan": {
+              "A": "she knew they could play safely near her home.",
+              "B": "she heard their joyful voices as they played.",
+              "C": "she saw them learning from their games.",
+              "D": "she was seen waiting for their visits."
+            }
+          },
+          {
+            "nombor": 26,
+            "halaman": 74,
+            "soalan": "Why did the writer hug the old man?",
+            "pilihan": {
+              "A": "The old man understood how he felt.",
+              "B": "The old man needed to feel cared for.",
+              "C": "The old man invited him to join the celebration.",
+              "D": "The old man made him realise the true value of life."
+            }
+          }
+        ]
+      },
+      {
+        "bahagian": "Part 4",
+        "halaman": "75–76",
+        "markah": 6,
+        "arahan": "Questions 27 to 32 are based on an article about jeans. Six sentences have been removed from the article. Choose from the sentences A to H the one which fits each gap (27 to 32). There are two extra sentences which you do not need to use. Mark your answer on the answer sheet.",
+        "tajuk_petikan": "Jeans",
+        "petikan": [
+          "Jeans, with their special charm, have secured a significant place in the world of fashion. They are popular in many parts of the world and worn by people of different social backgrounds.",
+          "It is difficult to find a piece of clothing as widely worn and loved as a pair of jeans. How can this special appeal be explained? 27 [ ] For some people, jeans are comfortable and easy to style, while for others they are fashionable and cool.",
+          "Many did not know that jeans were first designed as workwear for farmers and labourers because they needed suitable trousers for their tough work. 28 [ ] The trousers proved to be durable and were soon in high demand. This has continued until today.",
+          "Two types of fabrics; cotton and denim, are commonly used to make jeans since they are long-lasting. However, denim provides more comfort and the indigo dye gives it a unique colour. The colour does not go too deep into the fabric like others. 29 [ ] Because of that, many people prefer denim to cotton.",
+          "There are numerous styles of jeans available; from bootcuts to skinny jeans, making the choices endless. 30 [ ] For example, they can be paired with the most finely tailored shirt or just a plain white T-shirt and still make you look smart and trendy.",
+          "Most fashion items are for a specific season. Dresses for summer, scarves for winter, boots for autumn but jeans? 31 [ ] They also look good well-worn as well as brand new. Furthermore, jeans do not have to be washed often or ironed at all, making them easy to care for.",
+          "32 [ ] Jeans have the ability to be people's favourite and a clothing essential in everyone's wardrobe even when they grow older. Undoubtedly, they can stay fashionable for years to come.",
+          "Today, jeans remain a part of modern fashion, reflecting both personal style and cultural influences. Whether you are going for a casual look or a more polished appearance, jeans can offer you both."
+        ],
+        "pilihan_ayat": {
+          "A": "These options offer a variety of styles that can never go wrong for their wearers.",
+          "B": "It was then that people realised the potential of jeans.",
+          "C": "The love for jeans can be seen not only among youths but across all ages, no matter how old.",
+          "D": "There is no need to replace them as they can be useful all year round.",
+          "E": "In the beginning, that made jeans different from other fashion trends.",
+          "F": "They want the image of freedom, confidence and a youthful look.",
+          "G": "Over time, it fades and this gives jeans their classic look.",
+          "H": "Ask any group of people why they like wearing jeans and you will get a range of answers."
+        },
+        "nombor_soalan": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "bahagian": "Part 5",
+        "halaman": "77–78",
+        "markah": 8,
+        "arahan": "Questions 33 to 40 are based on the following texts. Read the texts carefully and answer the questions that follow.",
+        "tajuk_teks": "Time management",
+        "teks": [
+          {
+            "label": "A",
+            "penulis": "Afiz, 19 years old",
+            "teks": "I've been using an application on my phone that helps me concentrate while I study. I use my phone all the time and it's a distraction that I know I must cut down on! The application tracks the time I can use my phone and will motivate me with achievement badges for the time spent away from it."
+          },
+          {
+            "label": "B",
+            "penulis": "Beni, 40 years old",
+            "teks": "Multitasking may work for others but unfortunately, not for me. When trying to do many things at once, I can never give enough attention to anything. Going back and forth is really exhausting too. I'd rather concentrate on one, then take a break when necessary before moving on to the next. I can tick off more things on my daily to-do list that way."
+          },
+          {
+            "label": "C",
+            "penulis": "Chee, 27 years old",
+            "teks": "Growing up, I was often told to aim for the stars. Now that I'm older, I feel that it makes more sense to set achievable goals and take my time to accomplish them. That will allow me to face those challenges independently, make my own decisions and ultimately gain the confidence to accomplish them. At times, guidance from others can be helpful too."
+          },
+          {
+            "label": "D",
+            "penulis": "Daryl, 33 years old",
+            "teks": "When I first started working, I was assigned so many projects. Over time, it affected my ability to complete my work and I started making mistakes. I missed many deadlines while trying to meet others. So, what should you do? Decide which task is more important, know when to say 'no' and stick to it."
+          },
+          {
+            "label": "E",
+            "penulis": "Eshwar, 16 years old",
+            "teks": "I always make sure that I take some time out during my study sessions. Studying for too long can cause my mind to wander. I make time to check on my social media accounts, grab a cup of tea or take short walks. I believe that this strategy gives my mind a chance to recharge so I can do better in my studies."
+          },
+          {
+            "label": "F",
+            "penulis": "Fatihah, 22 years old",
+            "teks": "To me, time management involves conscious planning and thoughtful decision-making. I'll prioritise my tasks each day and set a time limit suitable for them. I also organise things in detail to avoid unnecessary issues. These help me to become more productive. Sometimes, I've got to be flexible too because there are things beyond my control."
+          }
+        ],
+        "kumpulan_soalan": [
+          {
+            "jenis": "padanan_perenggan",
+            "halaman": 78,
+            "arahan": "Using the information given, which text (A to F) describes the following statements about managing time? For each question, mark your answer on the answer sheet.",
+            "soalan": [
+              {
+                "nombor": 33,
+                "pernyataan": "Having regular breaks helps me with my studies."
+              },
+              {
+                "nombor": 34,
+                "pernyataan": "I found a way to control my obsession."
+              },
+              {
+                "nombor": 35,
+                "pernyataan": "More goals can be completed when I focus."
+              },
+              {
+                "nombor": 36,
+                "pernyataan": "I need to be able to handle unexpected situations."
+              }
+            ]
+          },
+          {
+            "jenis": "lengkapkan_ringkasan",
+            "halaman": 78,
+            "arahan": "Using words from the texts, complete the summary below. Choose no more than one word for each blank. Write your answer on the answer sheet.",
+            "tajuk_ringkasan": "Time management tips",
+            "teks_ringkasan": "If you never seem to have enough time, better time management may help you regain control of your days. The most common (37) ______ for people, especially students, is their devices. Try setting a limit on the amount of time you use your phone or when doing something so you can be (38) ______ whenever you have a long to-do list. Though working on multiple things at once can be time-saving, often, you can never give them equal (39) ______. The best way is to arrange your tasks according to the (40) ______ and decline work that you do not have the time to complete properly. Managing your time effectively can help you to perform better.",
+            "nombor_soalan": [
+              37,
+              38,
+              39,
+              40
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2024,
+    "mata_pelajaran": "Bahasa Inggeris",
+    "kod_kertas": "1119/2",
+    "kertas": "Paper 2",
+    "halaman": "80–82",
+    "hak_cipta": "2024 Hak Cipta Kerajaan Malaysia",
+    "bahagian": [
+      {
+        "bahagian": "Part 1",
+        "halaman": 80,
+        "markah": 20,
+        "arahan": "You must answer this question.",
+        "bilangan_soalan": 1,
+        "soalan_wajib_dijawab": 1,
+        "had_perkataan": {
+          "anggaran": 80
+        },
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 80,
+            "jenis_penulisan": "email",
+            "pengenalan": "You received an email from your friend, Ben, who is planning to buy a new watch.",
+            "bahan_rangsangan": {
+              "jenis": "emel",
+              "pengirim": "Ben",
+              "teks": [
+                "Hi there,",
+                "I think it's time I got myself a new watch. I know you just bought a new one. Why did you decide to buy it? How much did you pay for it? Do you think it's better to buy the watch online or from a shop? Why?",
+                "Bye!",
+                "Ben"
+              ]
+            },
+            "tugasan": "Write an email to your friend in about 80 words in the space provided. Write your answer below.",
+            "format_jawapan": {
+              "To": "ben@email.com",
+              "Subject": "A new watch"
+            }
+          }
+        ]
+      },
+      {
+        "bahagian": "Part 2",
+        "halaman": 81,
+        "markah": 20,
+        "arahan": "You must answer this question.",
+        "bilangan_soalan": 1,
+        "soalan_wajib_dijawab": 1,
+        "had_perkataan": {
+          "minimum": 125,
+          "maksimum": 150
+        },
+        "soalan": [
+          {
+            "nombor": 2,
+            "halaman": 81,
+            "jenis_penulisan": "essay",
+            "konteks": "Your class has been talking about music and its influence on teenagers. Your teacher has asked you to write an essay about it.",
+            "arahan_isi": "In your essay, you should:",
+            "nota_isi": [
+              "tell which type of music you like",
+              "say why you like that type of music",
+              "explain how important music is in your life"
+            ],
+            "tugasan": "Use all the notes above and give reasons for your point of view. Write your essay in 125 – 150 words in an appropriate style."
+          }
+        ]
+      },
+      {
+        "bahagian": "Part 3",
+        "halaman": 82,
+        "markah": 20,
+        "arahan": "There are three questions in this part. Answer one question. Write your answer in 200 – 250 words in an appropriate style in the space provided. Write the question number in the box at the top of the answer space.",
+        "bilangan_soalan": 3,
+        "soalan_wajib_dijawab": 1,
+        "had_perkataan": {
+          "minimum": 200,
+          "maksimum": 250
+        },
+        "soalan": [
+          {
+            "nombor": 3,
+            "halaman": 82,
+            "jenis_penulisan": "story",
+            "konteks": "Your teacher has asked you to write a story for your school magazine.",
+            "arahan_pembuka": "Your story must begin with the following words:",
+            "ayat_pembuka": "Henry was excited when he heard, “Good afternoon passengers...”",
+            "arahan_isi": "In your story, you must:",
+            "nota_isi": [
+              "explain why Henry's journey was interrupted",
+              "describe what Henry had to do to arrive at his destination on time"
+            ],
+            "tugasan": "Write your story"
+          },
+          {
+            "nombor": 4,
+            "halaman": 82,
+            "jenis_penulisan": "report",
+            "konteks": "Your language club has just hosted a talent show and something did not go as planned. Your teacher has assigned you to write a report on the incident.",
+            "arahan_isi": "In your report, you must include:",
+            "nota_isi": [
+              "what happened",
+              "what the club members learned from handling the incident",
+              "ways to improve future events"
+            ],
+            "tugasan": "Write your report."
+          },
+          {
+            "nombor": 5,
+            "halaman": 82,
+            "jenis_penulisan": "review",
+            "konteks": "You saw this notice on the bulletin board in your class.",
+            "bahan_rangsangan": {
+              "jenis": "notis",
+              "tajuk": "We'd like to hear from you",
+              "teks": "The official school website has just been launched. Write and tell us your thoughts.",
+              "soalan_panduan": [
+                "What do you like the most about the website?",
+                "Do you think it is user friendly? Why?",
+                "What other features should be included on the website? Give us some ideas."
+              ]
+            },
+            "tugasan": "Write your review."
+          }
+        ]
+      }
+    ]
+  }
+]

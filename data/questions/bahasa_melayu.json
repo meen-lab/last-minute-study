@@ -1,0 +1,609 @@
+[
+  {
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2024,
+    "mata_pelajaran": "Bahasa Melayu",
+    "kod_kertas": "1103/1",
+    "kertas": "Kertas 1",
+    "masa": "2 jam",
+    "pihak_berkuasa": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+    "hak_cipta": "2024 Hak Cipta Kerajaan Malaysia",
+    "jumlah_halaman_bercetak": 4,
+    "jumlah_halaman_tidak_bercetak": 4,
+    "arahan_am": [
+      "Kertas peperiksaan ini mengandungi dua bahagian: Bahagian A dan Bahagian B.",
+      "Jawapan hendaklah ditulis di dalam buku jawapan yang disediakan.",
+      "Jawapan boleh ditulis dalam tulisan Rumi atau Jawi.",
+      "Buku jawapan hendaklah diserahkan kepada pengawas peperiksaan pada akhir peperiksaan."
+    ],
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "markah": 30,
+        "arahan": "Soalan ini mesti dijawab.",
+        "bilangan_soalan": 1,
+        "soalan_wajib_dijawab": 1,
+        "had_perkataan": {
+          "minimum": 150,
+          "maksimum": 200
+        },
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 2,
+            "teks_pengenalan": "Grafik di bawah menunjukkan maklumat berkaitan dengan pengangkutan awam di Malaysia.",
+            "tugasan": "Berdasarkan maklumat tersebut, huraikan pendapat anda tentang usaha-usaha untuk menggalakkan masyarakat menggunakan pengangkutan awam.",
+            "arahan_panjang": "Panjangnya huraian anda hendaklah antara 150 hingga 200 patah perkataan",
+            "bahan_rangsangan": {
+              "jenis": "grafik",
+              "elemen": [
+                {
+                  "posisi": "atas",
+                  "jenis": "ilustrasi",
+                  "penerangan": "Ilustrasi pelbagai jenis pengangkutan awam di Malaysia termasuk kapal terbang, kereta api elektrik/LRT/MRT, feri, bas ekspres, dan kereta api penumpang."
+                },
+                {
+                  "posisi": "bawah_kiri",
+                  "jenis": "poster_promosi",
+                  "teks": [
+                    "DISKAUN BERGANDA",
+                    "GEMAS <-> BUTTERWORTH",
+                    "50% + 20%",
+                    "70%"
+                  ],
+                  "penerangan": "Poster promosi tambang diskaun kereta api bagi laluan Gemas - Butterworth dengan ilustrasi seorang wanita bertopi dan bertudung bersama bagasi."
+                },
+                {
+                  "posisi": "bawah_kanan",
+                  "jenis": "poster_kempen",
+                  "teks": [
+                    "PENGANGKUTAN AWAM",
+                    "Jom, Guna Pengangkutan Awam!"
+                  ],
+                  "penerangan": "Poster kempen menggalakkan penggunaan pengangkutan awam berlatarbelakangkan ilustrasi kapal terbang, kereta api, bas, dan teksi."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "markah": 70,
+        "arahan": "Bahagian ini mengandungi empat soalan. Jawab satu soalan.",
+        "bilangan_soalan": 4,
+        "soalan_wajib_dijawab": 1,
+        "had_perkataan": {
+          "minimum": 350,
+          "maksimum": 500
+        },
+        "arahan_panjang": "Tulis sebuah karangan yang panjangnya antara 350 hingga 500 patah perkataan.",
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 3,
+            "petikan": "Pembelajaran digital merupakan satu alternatif untuk menyediakan sumber pembelajaran yang mudah dan dapat diakses oleh semua orang. Pembelajaran ini bertumpu pada penggunaan teknologi seperti telefon bimbit dan penyediaan bahan secara digital. Namun begitu, terdapat cabaran untuk melaksanakan pembelajaran digital iaitu capaian Internet yang lemah.",
+            "sumber": "Dewan Siswa, Bil. 07/2022",
+            "tugasan": "Huraikan cabaran yang terdapat dalam petikan di atas berserta cabaran-cabaran lain untuk melaksanakan pembelajaran tersebut."
+          },
+          {
+            "nombor": 2,
+            "halaman": 3,
+            "petikan": "KUALA LUMPUR: Majlis Paralimpik Malaysia (MPM) menyasarkan untuk melahirkan sekurang-kurangnya 1000 atlet paralimpik yang baharu pada hujung tahun 2021 menerusi Program Pengenalpastian Bakat Sukan Orang Kurang Upaya (OKU). Presidennya Dato’ Sri Megat D. Shahriman bin Dato’ Zaharudin berkata, MPM giat mencari atlet pelapis berkelas dunia seperti Muhammad Ziyad Zolkefli dan Mohamad Ridzuan Mohamad Puzi agar Malaysia tidak ketandusan atlet paralimpik yang berbakat.",
+            "sumber": "www.astroawani.com",
+            "tugasan": "Selain usaha yang dinyatakan dalam petikan di atas, huraikan usaha-usaha untuk melahirkan lebih ramai atlet dalam sukan tersebut."
+          },
+          {
+            "nombor": 3,
+            "halaman": 4,
+            "petikan": "Menurut Ketua Polis Pahang, Dato’ Sri Rosli Ab Rahman, dalam tempoh enam bulan pertama tahun 2018, seramai 26 orang murid ditahan atas pelbagai kesalahan penyalahgunaan dadah. Antara faktor yang menyebabkan berlakunnya masalah ini ialah pengaruh rakan sebaya, keinginan untuk mencuba dan kurang pengawasan daripada ibu bapa.",
+            "sumber": "www.bharian.com.my",
+            "tugasan": "Berdasarkan petikan, huraikan faktor-faktor berlakunya masalah tersebut."
+          },
+          {
+            "nombor": 4,
+            "halaman": 4,
+            "petikan": "Kemasukan warga asing yang berleluasa dan tidak terkawal akan menyebabkan berlakunya lambakan warga asing dalam negara. Masalah ini dikatakan boleh mendatangkan pelbagai kesan negatif seperti peningkatan kadar jenayah, peningkatan kadar pengangguran dalam kalangan warga tempatan dan penularan penyakit berjangkit.",
+            "sumber": "www.academia.edu",
+            "tugasan": "Huraikan kesan-kesan tersebut."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2024,
+    "mata_pelajaran": "Bahasa Melayu",
+    "kod_kertas": "1103/2",
+    "kertas": "Kertas 2",
+    "masa": "2 jam 30 minit",
+    "pihak_berkuasa": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+    "hak_cipta": "2024 Hak Cipta Kerajaan Malaysia",
+    "jumlah_halaman_bercetak": 12,
+    "jumlah_halaman_tidak_bercetak": 4,
+    "nota_penerbit": "Bilangan halaman dalam buku ini telah diubah suai.",
+    "arahan_am": [
+      "Kertas peperiksaan ini mengandungi tiga bahagian: Bahagian A, Bahagian B dan Bahagian C.",
+      "Jawab semua soalan.",
+      "Jawapan hendaklah ditulis di dalam buku jawapan yang disediakan.",
+      "Jawapan boleh ditulis dalam tulisan Rumi atau Jawi.",
+      "Buku jawapan hendaklah diserahkan kepada pengawas peperiksaan pada akhir peperiksaan."
+    ],
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "tajuk": "Sistem dan Aplikasi Bahasa",
+        "markah": 35,
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 2,
+            "markah": 8,
+            "arahan": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata adjektif. Kemudian, bina satu ayat anda sendiri daripada setiap kata adjektif tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menambahkan imbuhan dan menggunakan perkataan itu sebagai peribahasa, kata ganda atau nama khas.",
+            "petikan": "Perkembangan industri pembukuan negara agak lesu sejak belakangan ini. Kelesuan industri pembukuan termasuklah jumlah buku yang kurang diterbitkan oleh penerbit tempatan. Hal ini semakin membimbangkan kerana buku-buku ini diperlukan oleh generasi muda yang bakal menjadi pemimpin negara. Penerbitan buku untuk kanak-kanak dan remaja tidak mencapai 1000 judul setahun. Jumlah tersebut sangat kecil jika dibandingkan dengan jumlah kanak-kanak dan remaja kini. Akibat sukar mencari bahan bacaan tempatan, mereka terpaksa mencari bahan bacaan alternatif, khususnya dari luar negara. Buku-buku tersebut berkemungkinan turut mempengaruhi pemikiran, budaya dan tidak sesuai dengan amalan hidup masyarakat kita.",
+            "sumber": "Dipetik dan diubah suai daripada ‘Kota Ilmu, Buku dan Sastera Kita’ oleh Anwar Ridhwan, Dewan Sastera, Bil. 4/2019"
+          },
+          {
+            "nombor": 2,
+            "halaman": 2,
+            "markah": 6,
+            "arahan": "Baca petikan di bawah dengan teliti. Kemudian, tukarkan cakap ajuk yang bergaris di bawah kepada cakap pindah tanpa mengubah maksud asalnya.",
+            "petikan": [
+              "Kami meredah kedinginan, kelembapan dan kabus bagaikan melalui terowong masa dalam filem Lord of the Rings dan Alice in Wonderland. Aakif menghentikan langkah. Seronok melihat wap berterbangan dari bahu hingga ke kepalanya. Di tengah-tengah hutan lumut ini, dia seperti berada di alam fantasi.",
+              "“Ayah, mengapa puncak Gunung Irau dipenuhi lumut?” Tanya Aakif. Ayah menghentikan langkahnya sambil berpaling ke arah Aakif.",
+              "“Awan rendah dan angin dingin yang lembap sesuai untuk lumut, paku pakis, periuk kera, lichen dan orkid.” Jelas ayah. Ayah dapat menangkap riak kagum pada wajah Aakif. “Cantik?”",
+              "Aakif menjawab pertanyaan itu dengan senyuman yang menggambarkan kepuasan. Aakif mengusap banir dan batang pokok condong di sisi yang bersalut lumut hingga ke rantingnya.",
+              "Pinta Aakif, “Ayah, kita datang lagi ketika cuti sekolah pada hujung tahun.” Aakif benar-benar mengharap.",
+              "“Trek licin waktu itu. Bahaya. Jika ada masa yang sesuai, kita datang lagi.” Janji ayah. Aakif mengangguk setuju"
+            ],
+            "cakap_ajuk_bergaris": [
+              "“Ayah, mengapa puncak Gunung Irau dipenuhi lumut?” Tanya Aakif.",
+              "“Awan rendah dan angin dingin yang lembap sesuai untuk lumut, paku pakis, periuk kera, lichen dan orkid.” Jelas ayah.",
+              "Pinta Aakif, “Ayah, kita datang lagi ketika cuti sekolah pada hujung tahun.”"
+            ],
+            "sumber": "Dipetik daripada cerpen ‘Nabatah di Pohon Kasih’ oleh M. Arif"
+          },
+          {
+            "nombor": 3,
+            "halaman": [
+              3,
+              4
+            ],
+            "arahan": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut. Anda perlu menulis kesalahan-kesalahan yang dikenal pasti dan membuat pembetulannya. Anda tidak perlu menyalin bahan-bahan tersebut",
+            "bahan": [
+              {
+                "label": "Bahan 1",
+                "halaman": 3,
+                "markah": 5,
+                "jenis": "resume",
+                "tajuk": "RESUME",
+                "kandungan": {
+                  "pemohon": {
+                    "nama": "Nurain Sofia binti Kamarul Azman",
+                    "alamat": "21, Jalan Permai 3, 83000 Batu Pahat, Johor Darul Takzim"
+                  },
+                  "butiran": [
+                    {
+                      "nombor": 1,
+                      "tajuk": "PEKERJAAN YANG DIPOHON",
+                      "teks": "Guru Tadika Perpaduan"
+                    },
+                    {
+                      "nombor": 2,
+                      "tajuk": "OBJEKTIF DAN MATLAMAT KERJAYA",
+                      "teks": "Membina kerjaya dalam bidang pendidikan dan memberikan sumbangan kepada kemajuan masyarakat. Seterusnya, saya berhasrat untuk bantu pembangunan modal insan."
+                    },
+                    {
+                      "nombor": 3,
+                      "tajuk": "MAKLUMAT PERIBADI",
+                      "teks": [
+                        "Nama: Nurain Sofia binti Kamarul Azman",
+                        "Umur: 25 tahun",
+                        "Tarikh lahir: 30 June 1999",
+                        "Nombor telefon: 0187743222"
+                      ]
+                    },
+                    {
+                      "nombor": 4,
+                      "tajuk": "PENDIDIKAN",
+                      "teks": [
+                        "Institut: Universiti Pendidikan Sultan Idris (UPSI)",
+                        "Bidang Pengajian: Diploma Pendidikan Awal Kanak-kanak"
+                      ]
+                    },
+                    {
+                      "nombor": 5,
+                      "tajuk": "POTENSI DIRI",
+                      "teks": [
+                        "mesra dan mudah bekerjasama dalam kumpulan.",
+                        "boleh berinteraktif dengan semua lapisan masyarakat."
+                      ]
+                    },
+                    {
+                      "nombor": 6,
+                      "tajuk": "KEMAHIRAN",
+                      "teks": [
+                        "mampu menghasilkan video kreatif.",
+                        "menguasai kemahiran rekabentuk grafik.",
+                        "mahir bermain beberapa alat muzik moden dan tradisional.",
+                        "berkebolehan dalam pengucapan awam."
+                      ]
+                    },
+                    {
+                      "nombor": 7,
+                      "tajuk": "HARAPAN",
+                      "teks": "Saya tersangat berharap agar diterima sebagai guru tadika ini. Saya yakin dapat menunaikan tanggungjawab ini dengan baik. Selain daripada itu, saya juga berhasrat agar dapat menarik minat ibu bapa untuk menghantar anak-anak mereka ke tadika ini."
+                    },
+                    {
+                      "nombor": 8,
+                      "tajuk": "RUJUKAN",
+                      "teks": [
+                        "Puan Fatimah binti Daud",
+                        "Pengetua SMK Sri Cemerlang,",
+                        "83000 Batu Pahat,",
+                        "Johor Darul Takzim",
+                        "Nombor telefon: 074448888"
+                      ]
+                    }
+                  ]
+                },
+                "sumber": "Dipetik dan diubah suai daripada ‘Buku Teks Bahasa Melayu Tingkatan 4’ Kementerian Pendidikan Malaysia"
+              },
+              {
+                "label": "Bahan 2",
+                "halaman": 4,
+                "markah": 5,
+                "jenis": "petikan",
+                "teks": "Minat dan cita-cita menjadi faktor utama yang mempengaruh pemilihan kerjaya dalam kalangan remaja. Minat menjadikan seseorang bersemangat demi untuk melaksanakan tugas yang diamanahkan. Sebagai contoh, Allahyarham Sudirman bin Haji Arshad merupakan penyanyi terkenal dan penghibur termashur negara yang amat disegani. Beliau merupakan siswa undang-undang tetapi meninggalkan bidang guaman untuk memilih bidang seni sebagai kerjaya pilihan kerana minat dan cita-citanya yang tinggi. Di ketika itu, allahyarham dapat mengikat hati hampir seluruh rakyat Malaysia dengan lagu-lagu nyanyian beliau sehingga digelar sebagai ‘Penghibur Nombor 1’ di Asia.",
+                "sumber": "Dipetik dan diubah suai daripada ‘Faktor-faktor Pemilihan Kerjaya bagi Seseorang Remaja’ www.ipendidikan.my"
+              }
+            ]
+          },
+          {
+            "nombor": 4,
+            "halaman": 4,
+            "markah": 5,
+            "arahan": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+            "petikan": "Telah kedengaran ke benua Siam bahawa Melaka negeri besar yang tiada takluk kepadanya, maka Paduka Bubunnya pun menyuruh ke Melaka hendak minta surat sembah. Maka Sultan Muzaffar Syah tiada mahu menyembah ke benua Siam. Maka Raja Benua Siam terlalu marah, lalu menyuruh berlengkap akan menyerang Melaka; Awi Cakri nama panglimanya, membawa rakyat terlalu banyak tiada terpermanai lagi.",
+            "sumber": "Dipetik daripada ‘Burung Terbang Dipipiskan Lada’ dalam antologi Sejadah Rindu, Kementerian Pendidikan Malaysia"
+          },
+          {
+            "nombor": 5,
+            "halaman": 4,
+            "markah": 6,
+            "arahan": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan tersebut. Kemudian, berikan peribahasa lain yang berlawanan maksud dengan peribahasa tersebut.",
+            "petikan": "Ibu bapa hendaklah sentiasa mendidik anak-anak supaya menjaga hubungan sesama adik-beradik seperti isi dengan kuku. Mereka diingatkan agar sentiasa ringan tulang membantu ahli keluarga membuat kerja rumah. Di sekolah pula, guru-guru telah berkorban masa dan tenaga untuk mendidik dan mengajar anak-anak bagi memastikan anak didik mereka berjaya dalam kehidupan ibarat genggam bara api biar sampai jadi arang. Oleh itu, ibu bapa dan guru perlu sentiasa bekerjasama bagai aur dengan tebing supaya dapat membantu anak-anak mendapat pendidikan yang berkesan sama ada di rumah atau sekolah."
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "tajuk": "Pemahaman",
+        "markah": 35,
+        "soalan": [
+          {
+            "nombor": 6,
+            "halaman": [
+              5,
+              6
+            ],
+            "arahan": "Baca Bahan 1, Bahan 2 dan Bahan 3 yang diberikan dengan teliti. Kemudian jawab soalan-soalan yang berikutnya dengan menggunakan ayat anda sendiri.",
+            "bahan": [
+              {
+                "label": "Bahan 1",
+                "halaman": 5,
+                "jenis": "petikan",
+                "teks": [
+                  "Jika diteliti dari segi sejarah, kain songket yang diberikan jolokan ‘kain berpakan emas’ hanya dipakai oleh golongan bangsawan, keluarga kerabat diraja dan orang-orang besar di Tanah Melayu. Penggunaan songket dalam pemakaian golongan bangsawan dan istana adalah untuk menunjukkan kedudukan pangkat dan kebesaran individu yang memakainya. Hal ini dikatakan demikian kerana kehalusan tenunan, keunikan motif dan warna songket pada ketika itu sangat sesuai dengan golongan berkenaan.",
+                  "Kain songket ini secara tradisinya ditenun dengan menggunakan benang sutera halus. Selain itu, benang emas juga sering digunakan dalam tenunan songket. Pada zaman dahulu hanya pihak istana yang dikatakan mampu dan dibenarkan untuk memiliki songket. Sejajar dengan perubahan masa, songket kini turut digayakan oleh orang kebanyakan. Songket jenis ini ditenun dengan menggunakan benang kapas dan dipakai oleh golongan rakyat jelata sebagai pakaian rasmi majlis tertentu."
+                ],
+                "sumber": "Dipetik dan diubah suai daripada ‘Songket di Persada Dunia’ oleh Amirah Syazwani Baderol Sham, Dewan Budaya, Bil. 3/2022"
+              },
+              {
+                "label": "Bahan 2",
+                "halaman": 5,
+                "jenis": "petikan",
+                "teks": "Menurut Pak Andak, pada era 1960-an, beliau sering didedahkan dengan pakaian tradisional seperti songket oleh ayahnya untuk berurusan dengan pihak istana. “Saya dibesarkan dalam keluarga yang sering menggunakan pelbagai jenis pakaian tradisional yang berasaskan songket. Dalam setiap majlis dan acara, pasti ada penggunaan songket walaupun pada kain samping.” Ujar Pak Andak ketika menceritakan pengalamannya sebelum mula mengumpulkan pakaian tradisional seperti songket, kebaya dan kebarung. Sejak itu, Pak Andak mula mengumpulkan pakaian tradisional, termasuklah songket milik keluarganya dan kenalan terdekat untuk dijadikan koleksi. Selain itu, songket juga digunakan untuk menyerikan raja sehari ketika majlis perkahwinan.",
+                "sumber": "Dipetik dan diubah suai daripada ‘Si Jantung Hati – Raja Andak Raja Hussin’ oleh Muhammad Lutfi dan Syaza Wardina Abd Khalik, Dewan Budaya, Bil. 3/2022"
+              },
+              {
+                "label": "Bahan 3",
+                "halaman": 6,
+                "jenis": "grafik",
+                "tajuk": "SONGKET",
+                "elemen_teks": [
+                  "Songket yang dipakai bertujuan untuk melambangkan gaya hidup berbudaya tinggi. Seni tenunan songket bukan sahaja tergambar pada luaran malah termasuk juga nilai estetik yang sangat tinggi.",
+                  "Salah satu unsur yang menjadi jati diri sesuatu bangsa ialah pakaian. Pemakaian kain songket dalam budaya Melayu dapat menggambarkan jati diri seseorang yang berbangga dengan warisan budayanya",
+                  "Aspek kekukuhan dan keindahan songket bukan sahaja terletak pada tatacara pembikinan terhadap reka coraknya yang halus dan bermutu tinggi tetapi turut terarah pada motif-motifnya yang sarat dengan kepelbagaian makna dan falsafahnya,"
+                ],
+                "penerangan_visual": "Gambar pakaian tradisional songket di bahagian tengah disertai tiga kotak maklumat berkaitan nilai budaya, jati diri bangsa, serta kekukuhan dan keindahan motif songket.",
+                "sumber": "Dipetik dan diubah suai daripada ‘Songket Melayu: Serumpun Bangsa Sesantun Budaya’ oleh Arba’iyah Ab Aziz, Jurnal Pengajian Melayu – JOMAS, Jilid 32(2), 2021"
+              }
+            ],
+            "pecahan_soalan": [
+              {
+                "subnombor": "(i)",
+                "halaman": 6,
+                "markah": 2,
+                "soalan": "Berdasarkan Bahan 1, apakah jenis bahan yang digunakan untuk menenun songket?"
+              },
+              {
+                "subnombor": "(ii)",
+                "halaman": 6,
+                "markah": 4,
+                "soalan": "Dengan merujuk Bahan 1, Bahan 2 dan Bahan 3 terdapat pelbagai tujuan penggunaan pakaian berasaskan songket. Nyatakan tujuan-tujuan tersebut."
+              },
+              {
+                "subnombor": "(iii)",
+                "halaman": 6,
+                "markah": 3,
+                "soalan": "Songket mengalami perubahan sejajar dengan peredaran masa. Pelbagai fesyen pakaian baharu mempengaruhi perkembangan pakaian tradisional terutamanya songket tenunan asli. Namun, dikatakan tidak ramai yang gemar memakai songket tenunan asli sebagai pakaian harian. Pada pendapat anda, apakah sebab-sebabnya?"
+              },
+              {
+                "subnombor": "(iv)",
+                "halaman": 6,
+                "markah": 4,
+                "soalan": "Anda dan rakan kongsi telah membuka sebuah kedai pakaian tradisional. Akan tetapi, jualan berkurang dan mengalami kerugian. Selaku pengurus, anda perlu melaksanakan pelbagai langkah untuk meningkatkan hasil jualan. Cadangkan langkah-langkah tersebut."
+              }
+            ]
+          },
+          {
+            "nombor": 7,
+            "halaman": [
+              7,
+              8
+            ],
+            "arahan": "Baca bahan-bahan di bawah dengan teliti. Kemudian, jawab soalan-soalan yang berikutnya dengan menggunakan ayat anda sendiri",
+            "bahan": [
+              {
+                "label": "Bahan 1",
+                "halaman": 7,
+                "jenis": "drama",
+                "korus": [
+                  "Pemimpin harus berani",
+                  "Berhadapan dengan kenyataan",
+                  "Musuh ditentang dengan tabah hati",
+                  "Demi menegak kebenaran."
+                ],
+                "latar_dan_arahan": [
+                  "Rakaman video ditayangkan. Di pejabat ONN.",
+                  "Kelihatan TUAN CAMPBELL meletakkan surat di atas meja ONN. ONN membuka surat itu dan membacanya. CAMPBELL memerhatikannya."
+                ],
+                "dialog": [
+                  {
+                    "watak": "ONN",
+                    "teks": "Apakah ertinya ini? Inggeris mahu merampas tanah saya di Bukit Senyum?"
+                  },
+                  {
+                    "watak": "D.J. CAMPBELL",
+                    "teks": "Yes ... sebab anda gagal menyempurnakan hutang keluarga anda dengan state government."
+                  },
+                  {
+                    "watak": "ONN",
+                    "teks": "Tapi, itu tidak bererti Inggeris dengan sewenang-wenangnya boleh merampas tanah saya. Itu tanah pusaka ayah saya, Menteri Besar negeri Johor ini. Dan, itulah tanah anugerah Sultan kepadanya. Inggeris tidak boleh sesuka hati merampas tanah anak negeri."
+                  }
+                ],
+                "sumber": "Dipetik daripada drama ‘Dato’ Onn’ oleh Othman Haji Zainuddin, dalam antologi Dirgahayu Bahasaku, Dewan Bahasa dan Pustaka"
+              },
+              {
+                "label": "Bahan 2",
+                "halaman": 8,
+                "jenis": "sajak",
+                "tajuk": "APABILA BERGELAR YANG BERHORMAT",
+                "rangkap": [
+                  [
+                    "Apabila kau bersumpah,",
+                    "Bertaat setia di istana indah,",
+                    "Prinsip perjuangan tak boleh goyah,",
+                    "Itulah sikap pemimpin dipangkah,",
+                    "Bukannya cepat berubah arah,",
+                    "Walau disogok dunia yang mewah."
+                  ],
+                  [
+                    "Apabila kau menjadi pemimpin,",
+                    "Berbahas membela jelata marhaen,",
+                    "Agar mereka makmur sejahtera,",
+                    "Tanpa mengira agama dan bangsa."
+                  ],
+                  [
+                    "Apabila kau bergelar Yang Berhormat,",
+                    "Berkhidmat tiada penamat."
+                  ]
+                ],
+                "pengarang": "Ara Maisarah",
+                "lokasi": "Kampung Sri Damai, Kuantan"
+              }
+            ],
+            "pecahan_soalan": [
+              {
+                "subnombor": "(i)",
+                "halaman": 8,
+                "markah": 2,
+                "soalan": "Berdasarkan Bahan 1, mengapakah Inggeris tidak boleh sewenang-wenangnya merampas tanah Onn?"
+              },
+              {
+                "subnombor": "(ii)",
+                "halaman": 8,
+                "markah": 3,
+                "soalan": "Dengan merujuk semua bahan, nyatakan sikap yang seharusnya ada pada seorang pemimpin."
+              },
+              {
+                "subnombor": "(iii)",
+                "halaman": 8,
+                "markah": 3,
+                "soalan": "Seorang pemimpin yang bertanggungjawab sangat penting dalam pembentukan sebuah negara bangsa. Pada pendapat anda, apakah kesan-kesan terhadap rakyat jika pemimpinnya seorang yang bertanggungjawab?"
+              },
+              {
+                "subnombor": "(iv)",
+                "halaman": 8,
+                "markah": 4,
+                "soalan": "Anda merupakan guru penasihat persatuan di sekolah. Sepanjang pemerhatian anda, tidak banyak murid yang berani menjadi ketua atau pemimpin dalam apa-apa program, persatuan atau kelab. Cadangkan program-program yang perlu dilaksanakan oleh pihak sekolah bagi membentuk pemimpin dalam kalangan murid."
+              }
+            ]
+          },
+          {
+            "nombor": 8,
+            "halaman": 9,
+            "arahan": "Jawapan bagi soalan berikut hendaklah berdasarkan teks novel Tingkatan 4 dan Tingkatan 5.",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(i)",
+                "halaman": 9,
+                "markah": 4,
+                "arahan": "Baca petikan novel di bawah dengan teliti. Kemudian, jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri.",
+                "petikan": [
+                  "Tidak disangka-sangka, kereta Doktor Sadiz merapati sebuah lori tangki minyak, merempuh belakang lori tersebut yang terhenti secara mendadak di kawasan lampu trafik.",
+                  "“Astaghfirullah. Doktor Sadiz kemalangan!”",
+                  "Dari jarak yang agak jauh itu, mereka semua dapat menyaksikan kereta baharu Doktor Sadiz terperosok di bawah lori tangki minyak itu. Mereka menyaksikan pemandu dan kelindan lori itu sempat terjun, sebelum lori itu meledak disambar api. Doktor Sadiz yang masih terhimpit di dalam kereta baharunya itu, tergamam dan terkapai-kapai apabila dia mula diserbu oleh lidah api yang berwarna merah, ungu, kuning, putih dan kebiru-biruan itu. Banyak orang cuba membantunya, tetapi tidak seorang pun dapat menghampiri kereta dan pemiliknya yang hangus rentung dijilat api itu."
+                ],
+                "sumber": "Dipetik daripada novel Pantai Kasih oleh Azmah Nordin, Kementerian Pendidikan Malaysia",
+                "soalan": "Apakah yang berlaku pada kereta Doktor Sadiz?"
+              },
+              {
+                "subnombor": "(ii)",
+                "halaman": 9,
+                "markah": 6,
+                "arahan": "Jawab soalan di bawah berdasarkan novel-novel yang berikut:",
+                "senarai_novel": [
+                  {
+                    "kod": "a",
+                    "judul": "Leftenan Adnan Wira Bangsa",
+                    "pengarang": "Abdul Latip Talib"
+                  },
+                  {
+                    "kod": "b",
+                    "judul": "Di Sebalik Dinara",
+                    "pengarang": "Dayang Noor"
+                  },
+                  {
+                    "kod": "c",
+                    "judul": "Jendela Menghadap Jalan",
+                    "pengarang": "Ruhaini Matdarin"
+                  },
+                  {
+                    "kod": "d",
+                    "judul": "Pantai Kasih",
+                    "pengarang": "Azmah Nordin"
+                  },
+                  {
+                    "kod": "e",
+                    "judul": "Songket Berbenang Emas",
+                    "pengarang": "Khairuddin Ayip"
+                  },
+                  {
+                    "kod": "f",
+                    "judul": "Tirani",
+                    "pengarang": "Beb Sabariah"
+                  },
+                  {
+                    "kod": "g",
+                    "judul": "Bimasakti Menari",
+                    "pengarang": "Sri Rahayu Mohd Yusop"
+                  },
+                  {
+                    "kod": "h",
+                    "judul": "Silir Daksina",
+                    "pengarang": "Nizar Parman"
+                  }
+                ],
+                "soalan": "Berdasarkan dua buah novel yang anda kaji, huraikan satu peristiwa yang tidak sepatutnya berlaku dalam kalangan masyarakat dan cadangkan penyelesaian terhadap masalah tersebut bagi setiap novel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "C",
+        "tajuk": "Rumusan",
+        "markah": 30,
+        "had_perkataan": {
+          "maksimum": 120
+        },
+        "soalan": [
+          {
+            "nombor": 9,
+            "halaman": [
+              10,
+              11,
+              12
+            ],
+            "arahan": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+            "bahan": [
+              {
+                "label": "Bahan 1",
+                "halaman": 10,
+                "jenis": "petikan",
+                "teks": [
+                  "Ledakan teknologi digital menunjukkan bahawa pengguna media sosial kini dihidangkan dengan maklumat berbentuk produk, iaitu barangan dan perkhidmatan serta pelbagai isu lain. Maklumat tersebut disebarkan oleh pempengaruh media sosial (PMS) atau influencer. Setiap PMS perlu sedar bahawa peranan mereka sangat besar dalam pemilihan maklumat yang bermanfaat untuk disebarkan kepada pengguna. Oleh itu, maklumat yang dianggap sia-sia dan tidak memberikan nilai tambah kepada kehidupan hendaklah dielakkan. Seterusnya, PMS dapat melahirkan generasi berilmu pengetahuan luas melalui maklumat yang disebarkan selagi tidak bertentangan dengan adat dan nilai agama. Generasi berilmu inilah yang bakal menjadikan negara kita makmur dan harmoni.",
+                  "PMS terdedah kepada teguran atau kritikan daripada netizen. Maklum balas daripada segelintir netizen tidak semuanya berupa pujian tetapi mungkin berbentuk kritikan pedas yang boleh menjejaskan reputasi pempengaruh. PMS haruslah menjadi seorang yang bersedia untuk menerima teguran daripada pengguna media sosial. Dalam hal ini, PMS yang berfikiran terbuka akan menjadikan teguran itu sebagai penambahbaikan kandungan bahannya. Dari sudut lain pula, PMS hendaklah meningkatkan kepercayaan pengikut agar mereka berpuas hati dan semakin setia kepadanya. Pada masa yang sama, PMS mestilah seorang yang menghargai kesetiaan pengikutnya supaya mendapat sokongan berterusan dan bilangan pengikut kian bertambah.",
+                  "Sungguhpun kemunculan kelompok PMS umpama cendawan tumbuh selepas hujan tetapi masih terdapat PMS yang menyampaikan maklumat palsu. Sepatutnya, mereka menjadi seorang yang telus terhadap penyampaiannya. Jangan menyembunyikan fakta sebenar semata-mata untuk meraih keuntungan dan populariti. Secara tidak langsung, PMS dapat mempengaruhi perubahan corak pemikiran individu. Hal ini bergantung pada perkara yang ditonton dan diikuti di media sosial. Tegasnya, sebaran maklumat daripada PMS semakin dinanti-nantikan oleh pengguna media sosial. Namun, PMS perlu ingat bahawa sebaran maklumat yang bertentangan dengan etika boleh dikenakan tindakan undang-undang oleh pihak berkuasa."
+                ],
+                "sumber": "Dipetik dan diubah suai daripada ‘Pempengaruh Media Sosial: Dampak Positif atau Sebaliknya’ oleh Harlina Halizah Siraj, Dewan Masyarakat, Bil. 3/2022"
+              },
+              {
+                "label": "Bahan 2",
+                "halaman": 11,
+                "jenis": "poster",
+                "tajuk": "KURSUS PROFESIONAL PEMPENGARUH MEDIA SOSIAL",
+                "kandungan": {
+                  "soalan_promosi": [
+                    "Adakah anda ingin terkenal?",
+                    "Adakah anda ingin menjana kewangan?",
+                    "ANDA MEMILIKI WATAK YANG MENARIK?"
+                  ],
+                  "syarat_kelayakan": [
+                    "Anda layak mengikuti kursus ini jika anda mempunyai penampilan diri yang menarik.",
+                    "Anda layak jika anda mempunyai keyakinan diri untuk berkomunikasi dengan baik."
+                  ],
+                  "kelebihan": "SIJIL KURSUS DISEDIAKAN",
+                  "seruan": [
+                    "ANDA INGIN MEREALISASIKAN IMPIAN – SERTAILAH KAMI",
+                    "DAFTAR SEKARANG – TEMPAT TERHAD"
+                  ],
+                  "maklumat_hubungan": {
+                    "pegawai": "Dr. Zainur Aman bin Murad Arif",
+                    "nombor_telefon": "015-1234567",
+                    "laman_sesawang": "http://drzainuramanmuradarif.com.my"
+                  }
+                },
+                "penerangan_visual": "Poster iklan kursus profesional pempengaruh media sosial dengan ilustrasi seorang lelaki memegang pembesar suara di dalam skrin telefon pintar dikelilingi ikon media sosial dan digital."
+              },
+              {
+                "label": "Bahan 3",
+                "halaman": 12,
+                "jenis": "dialog",
+                "dialog": [
+                  {
+                    "watak": "Mak Long Siah",
+                    "teks": "Engkau tahu ke, anak Roziah yang tinggal di blok hujung tu kerjanya sebagai pempengaruh media sosial?"
+                  },
+                  {
+                    "watak": "Mak Ngah Nora",
+                    "teks": "Kerja yang cakap-cakap macam dalam TikTok tu ke? Apalah sangat kerja macam tu ... ."
+                  },
+                  {
+                    "watak": "Mak Long Siah",
+                    "teks": "Engkau jangan kata gitu, Nora. Mereka bukan sahaja kaya, malah mereka boleh menjadi suara pendesak kepada mana-mana pihak pun."
+                  },
+                  {
+                    "watak": "Mak Ngah Nora",
+                    "teks": "Macam mana? Aku tak faham."
+                  },
+                  {
+                    "watak": "Mak Long Siah",
+                    "teks": "Anak aku kata, mereka yang pandai bercakap macam anak Roziah tu, ada banyak pengikut, dia boleh desak pihak berkenaan untuk baiki kelemahan sistem atau perkhidmatan. Tambahan pula, orang kerja macam tu dapat menyampaikan masalah masyarakat kepada pihak berkuasa."
+                  },
+                  {
+                    "watak": "Mak Ngah Nora",
+                    "teks": "Ooo ... baru aku faham. Hebat rupanya!"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

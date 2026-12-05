@@ -1,0 +1,1173 @@
+{
+  "peperiksaan": "Sijil Pelajaran Malaysia",
+  "tahun": 2024,
+  "mata_pelajaran": "Bahasa Melayu",
+  "kod_mata_pelajaran": "1103",
+  "jenis_dokumen": "Skema / Cadangan Jawapan",
+  "halaman_sumber": "J61–J74",
+  "nota_sumber": "Kandungan yang tidak berkaitan dengan SPM 2024 Kertas 1 dan Kertas 2 pada halaman J61 (bahagian akhir soalan wayang kulit) dan halaman J74 (Kertas Model SPM 2025 Set 1 Kertas 3) tidak dimasukkan.",
+  "kertas_1": {
+    "kod_kertas": "1103/1",
+    "kertas": "Kertas 1",
+    "halaman": "J61–J67",
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "halaman": "J61–J62",
+        "arahan_cadangan": "Calon dikehendaki menghuraikan usaha-usaha menggalakkan masyarakat menggunakan pengangkutan awam yang terdapat dalam bahan",
+        "pendahuluan": [
+          "Pengangkutan awam merupakan kemudahan yang disediakan oleh kerajaan bagi memudahkan orang ramai bergerak dari satu tempat ke tempat yang lain.",
+          "Pengangkutan awam yang ada di Malaysia antaranya ialah bas, kereta api, MRT dan kapal terbang.",
+          "Kemudahan tersebut boleh digunakan oleh orang ramai ke destinasi yang dituju.",
+          "Persoalannya apakah usaha-usaha menggalakkan masyarakat menggunakan pengangkutan awam?"
+        ],
+        "isi_isi_penting": [
+          {
+            "nombor": 1,
+            "isi": "Syarikat pengangkutan awam memberikan diskaun berganda",
+            "huraian": [
+              "Masyarakat akan lebih tertarik untuk menggunakan pengangkutan awam.",
+              "Contonya, syarikat kereta api membuat potongan harga tiket sebanyak 70 peratus bagi perjalanan dari Gemas ke Butterworth.",
+              "Pengguna pengangkutan awam dapat menjimatkan kos tambang perjalanan.",
+              "Pemberian diskaun berganda mampu mendorong lebih ramai pengguna menggunakan pengangkutan awam."
+            ]
+          },
+          {
+            "nombor": 2,
+            "isi": "Pihak kerajaan mengadakan kempen mempromosikan pengangkutan awam dengan berkolaborasi syarikat pengangkutan awam di Malaysia.",
+            "huraian": [
+              "Masyarakat akan lebih cakna dengan kewujudan pengangkutan awam ini.",
+              "Sebagai contoh, syarikat penerbangan MAS perlu mempromosikan pakej penerbangan mereka melalui media sosial dengan kapsyen ‘Jom, Guna Pengangkutan Awam’.",
+              "Terutamanya ketika musim cuti persekolahan atau musim perayaan.",
+              "Promosi yang dilaksanakan mampu menarik minat pengguna supaya cenderung menggunakan pengangkutan awam."
+            ]
+          }
+        ],
+        "kesimpulan": [
+          "Terdapat pelbagai usaha oleh pelbagai pihak dalam menggalakkan masyarakat menggunakan pengangkutan awam.",
+          "Pihak kerajaan melalui Kementerian Pengangkutan perlu teliti dan melakukan tindakan proaktif bagi menyediakan kemudahan yang terbaik dan berterusan kepada masyarakat.",
+          "Sekiranya kemudahan awam seperti pengangkutan awam ini dimanfaatkan sebaiknya, sudah pasti pelbagai kebaikan akan diperolehi masyarakat di negara ini."
+        ]
+      },
+      {
+        "bahagian": "B",
+        "halaman": "J62–J67",
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": "J62–J63",
+            "arahan_cadangan": "Calon dikehendaki menghuraikan cabaran pembelajaran digital yang terdapat dalam petikan dan cabaran-cabaran lain",
+            "isi_dalam_petikan": [
+              "Capaian internet yang lemah"
+            ],
+            "isi_tambahan": [
+              "Tahap literasi digital yang rendah dalam kalangan murid dan guru",
+              "Tidak berkemampuan untuk membeli peranti digital"
+            ],
+            "pendahuluan": [
+              "Pembelajaran digital merujuk kepada kaedah pembelajaran yang menggunakan teknologi seperti internet, peranti elektronik dan aplikasi pendidikan untuk menyampaikan ilmu pengetahuan.",
+              "Seiring dengan perkembangan teknologi dan ledakan maklumat, pembelajaran digital telah menjadi satu keperluan dalam sistem pendidikan, terutamanya selepas penularan pandemik COVID-19 yang menyebabkan institusi pendidikan beralih kepada pembelajaran dalam talian.",
+              "Tanpa disedari, pembelajaran digital ini memberikan pelbagai cabaran apabila dilaksanakan di negara kita."
+            ],
+            "isi_isi_penting": [
+              {
+                "nombor": 1,
+                "isi": "Capaian internet yang lemah",
+                "huraian": [
+                  "Salah satu cabaran utama pembelajaran digital ialah capaian internet yang lemah.",
+                  "Hal ini dikatakan demikian kerana proses penyampian ilmu dan mendapatkan maklumat tidak dapat disampaikan dengan sempurna khususnya di kawasan luar bandar dan pedalaman.",
+                  "Internet merupakan tunjang utama dalam pembelajaran digital kerana semua bahan dan komunikasi berlaku secara dalam talian.",
+                  "Sekiranya capaian internet lemah, pelajar tidak dapat mengikuti kelas secara langsung, menonton video pembelajaran atau memuat naik tugasan dengan sempurna.",
+                  "Sebagai contoh, ramai pelajar di kawasan pedalaman seperti di Sabah dan Sarawak terpaksa keluar dari rumah dan mencari tempat tinggi seperti bukit semata-mata untuk mendapatkan sambungan internet.",
+                  "Situasi ini menyebabkan mereka ketinggalan dalam pelajaran dan tidak dapat bersaing dengan rakan-rakan dari kawasan bandar.",
+                  "Kesan jangka panjangnya, jurang pendidikan antara pelajar bandar dan luar bandar akan semakin melebar."
+                ]
+              },
+              {
+                "nombor": 2,
+                "isi": "Tahap literasi digital yang rendah dalam kalangan murid dan guru",
+                "huraian": [
+                  "Tidak semua pelajar mahir menggunakan aplikasi pembelajaran digital seperti Google Classroom, Zoom atau Microsoft Teams. Malah, terdapat guru yang masih belum bersedia sepenuhnya untuk mengendalikan kelas secara digital kerana kekangan usia dan kurang pendedahan kepada teknologi.",
+                  "Sebagai contoh, seorang pelajar mungkin menghadapi kesukaran untuk menghantar tugasan melalui platform tertentu kerana tidak faham cara penggunaannya, manakala guru pula mungkin gagal mengawal interaksi pelajar dalam talian dengan berkesan.",
+                  "Keadaan ini menjejaskan kelancaran proses pengajaran dan pembelajaran.",
+                  "Sudah pastinya penyampian ilmu menjadi tidak berkesan, dan pelajar mungkin merasa bosan serta kurang faham terhadap isi pelajaran.",
+                  "Hasilnya, murid kebarangkalian akan menghadapi masalah pembelajaran yang berlanjutan akibat ketinggalan dalam aspek teknologi."
+                ]
+              },
+              {
+                "nombor": 3,
+                "isi": "Tidak berkemampuan untuk membeli peranti digital",
+                "huraian": [
+                  "Peranti ini amat penting bagi membolehkan pelajar mengikuti kelas dalam talian, mengakses bahan pembelajaran dan menghantar tugasan.",
+                  "Namun, tidak semua keluarga mampu menyediakan peranti kerana kekangan kewangan, terutamanya mereka yang berpendapatan rendah.",
+                  "Sebagai contoh, ada keluarga yang terpaksa berkongsi satu telefon pintar untuk beberapa orang anak yang belajar secara dalam talian.",
+                  "Situasi ini menyukarkan pelajar untuk mengikuti kelas secara serentak dan akhirnya menjejaskan prestasi akademik mereka.",
+                  "Tambahan pula memberi masalah kepada mereka yang kais pagi makan pagi, kais petang makan petang."
+                ]
+              }
+            ],
+            "kesimpulan": [
+              "Pembelajaran digital membawa seribu satu manfaat, namun tidak dinafikan turut disertai pelbagai cabaran yang perlu ditangani secara bijaksana.",
+              "Usaha bersepadu daripada kerajaan, pihak sekolah, ibu bapa dan pelajar amat penting untuk memastikan jurang digital dapat dirapatkan demi kelangsungan pendidikan berkualiti.",
+              "Dalam mendepani era teknologi yang serba mencabar ini, semua pihak harus bersikap proaktif, berdaya saing dan berfikiran terbuka agar transformasi pendidikan digital tidak sekadar menjadi retorik.",
+              "Sesungguhnya, pelajar cemerlang bukan sahaja celik ilmu, malah cekal menghadapi cabaran bak kata peribahasa di mana ada kemahuan, di situ ada jalan."
+            ]
+          },
+          {
+            "nombor": 2,
+            "halaman": "J63–J64",
+            "arahan_cadangan": "Calon dikehendaki menghuraikan usaha-usaha melahirkan ramai atlet paralimpik selain yang terdapat dalam petikan",
+            "pendahuluan": [
+              "Atlet paralimpik ialah individu luar biasa yang membuktikan bahawa kecacatan bukan penghalang untuk berjaya dalam bidang sukan.",
+              "Mereka bukan sahaja mencabar keupayaan fizikal dan mental sendiri, malah turut mengharumkan nama negara di pentas antarabangsa.",
+              "Seiring dengan kemajuan dunia sukan moden, usaha melahirkan lebih ramai atlet paralimpik perlu diberi keutamaan agar golongan orang kurang upaya (OKU) tidak terus terpinggir dalam pembangunan negara.",
+              "Oleh itu, pelbagai langkah proaktif perlu dilaksanakan oleh semua pihak untuk memastikan potensi golongan ini digilap sepenuhnya dalam bidang sukan.",
+              "Persoalannya, apakah cara-cara untuk melahirkan ramai atlet paralimpik dalam kalangan masyarakat?"
+            ],
+            "isi_isi_penting": [
+              {
+                "nombor": 1,
+                "isi": "Menyediakan kemudahan sukan yang mesra OKU",
+                "huraian": [
+                  "Antara usaha utama adalah pihak kerajaan perlu menyediakan kemudahan sukan yang mesra orang kurang upaya (OKU) di sekolah, pusat komuniti dan institusi sukan.",
+                  "Kemudahan seperti trek khas, kolam renang dengan akses mudah, serta peralatan latihan yang sesuai dapat memberi peluang kepada mereka untuk berlatih dengan selamat dan efektif.",
+                  "Sebagai contoh, Majlis Paralimpik Malaysia bekerjasama dengan Kementerian Belia dan Sukan untuk membina Pusat Kecemerlangan Sukan Paralimpik Negara di Kampung Pandan yang lengkap dengan fasiliti mesra OKU.",
+                  "Kesan daripada usaha ini, lebih ramai individu OKU berani melibatkan diri dalam aktiviti sukan secara aktif. Malahan, mereka dapat melatih diri menjadi atlet yang kompetitif sejak usia muda.",
+                  "Justeru, penyediaan kemudahan sukan yang inklusif merupakan asas utama dalam mencungkil bakat atlet paralimpik."
+                ]
+              },
+              {
+                "nombor": 2,
+                "isi": "Sokongan moral dan emosi daripada keluarga serta masyarakat",
+                "huraian": [
+                  "Sokongan moral dan emosi daripada keluarga serta masyarakat turut memainkan peranan penting dalam pembentukan jati diri atlet paralimpik.",
+                  "Kata-kata dorongan, kehadiran semasa pertandingan dan sokongan psikologi amat membantu mereka menghadapi cabaran fizikal dan mental.",
+                  "Contohnya, kejayaan atlet paralimpik negara seperti Muhammad Ziyad Zolkefli dan Mohamad Ridzuan Mohamad Puzi banyak didorong oleh sokongan moral daripada ahli keluarga dan komuniti setempat.",
+                  "Kesan daripada sokongan ini, atlet berasa lebih yakin dan tidak mudah berputus asa walaupun berdepan dengan kecacatan atau kekurangan.",
+                  "Sokongan berterusan ini akan menjadikan mereka lebih tabah, berdikari dan berdedikasi. Jelaslah bahawa kekuatan dalaman dan emosi seorang atlet banyak bergantung kepada sistem sokongan yang kukuh di sekeliling mereka terutamanya ibu bapa."
+                ]
+              },
+              {
+                "nombor": 3,
+                "isi": "Menyediakan insentif dan penghargaan setimpal",
+                "huraian": [
+                  "Satu lagi usaha penting ialah pihak kerajaan melalui Kementerian Belia dan Sukan perlu menyediakan insentif dan penghargaan setimpal kepada atlet paralimpik sebagai tanda pengiktirafan terhadap usaha dan pencapaian mereka.",
+                  "Insentif seperti elaun bulanan, ganjaran kemenangan dan peluang pekerjaan selepas persaraan dapat meningkatkan motivasi mereka untuk terus berjuang.",
+                  "Sebagai contoh, kerajaan Malaysia memberikan imbuhan sama rata kepada atlet paralimpik dan olimpik yang memenangi pingat dalam temasya sukan antarabangsa.",
+                  "Kesan daripada langkah ini, atlet berasa dihargai dan lebih bersemangat untuk mengharumkan nama negara. Malahan, persepsi masyarakat terhadap kemampuan atlet paralimpik juga akan berubah secara positif.",
+                  "Jelaslah, penghargaan yang sewajarnya mampu mencetuskan lonjakan semangat kepada atlet paralimpik yang bakal dilahirkan."
+                ]
+              }
+            ],
+            "kesimpulan": [
+              "Sebagai intihanya, usaha melahirkan lebih ramai atlet paralimpik memerlukan komitmen menyeluruh daripada semua pihak seperti kerajaan, institusi pendidikan, keluarga dan masyarakat.",
+              "Jika usaha-usaha ini dilaksanakan dengan konsisten dan penuh keikhlasan, Malaysia bukan sahaja mampu melahirkan lebih ramai atlet paralimpik yang cemerlang, malah akan menjadi negara contoh dalam memperjuangkan kesamarataan dalam sukan seperti kata pepatah, kalau tidak dipecahkan ruyung, manakan dapat sagunya.",
+              "Usaha yang gigih ini sudah pastinya akan membuahkan kejayaan pada masa hadapan."
+            ]
+          },
+          {
+            "nombor": 3,
+            "halaman": "J64–J66",
+            "arahan_cadangan": "Calon dikehendaki menghuraikan faktor-faktor berlakunya penyalahgunaan dadah seperti yang terdapat dalam petikan",
+            "isi_dalam_petikan": [
+              "Pengaruh rakan sebaya",
+              "Keinginan untuk mencuba",
+              "Kurang pengawasan daripada ibu bapa"
+            ],
+            "pendahuluan": [
+              "Dadah merupakan musuh utama negara yang membawa pelbagai kesan buruk kepada individu, masyarakat dan negara.",
+              "Penyalahgunaan dadah sering dikaitkan dengan keruntuhan akhlak, jenayah, serta kehancuran masa depan generasi muda.",
+              "Walaupun pelbagai langkah pencegahan telah diambil, penyalahgunaan dadah masih berleluasa dalam kalangan remaja. Hal ini menimbulkan persoalan tentang punca sebenar yang mendorong seseorang terjerumus dalam kancah najis dadah ini.",
+              "Sungguhpun begitu, statistik daripada Polis Diraja Malaysia (PDRM) menunjukkan bilangan kes penyalahgunaan dadah khususnya dalam kalangan murid masih tinggi.",
+              "Persoalannya, apakah faktor-faktor berlakunya penyalahgunaan dadah dalam kalangan murid?"
+            ],
+            "isi_isi_penting": [
+              {
+                "nombor": 1,
+                "isi": "Pengaruh rakan sebaya",
+                "huraian": [
+                  "Salah satu faktor utama yang menyebabkan penyalahgunaan dadah ialah pengaruh rakan sebaya.",
+                  "Remaja pada peringkat usia ini mudah terpengaruh dengan ajakan rakan kerana ingin diterima dalam kumpulan dan takut disisihkan.",
+                  "Apabila mereka berkawan dengan individu yang terlibat dengan dadah, besar kemungkinan mereka juga akan terikut-ikut mencubanya.",
+                  "Sebagai contoh, seorang pelajar yang sering melepak bersama rakan yang menagih dadah akhirnya terjebak sama apabila diajak mencuba ‘sekali sahaja’.",
+                  "Kesan daripada pengaruh ini, seseorang itu boleh menjadi ketagih dan mula meninggalkan pelajaran serta tanggungjawabnya. Selain itu, hubungan dengan keluarga turut menjadi renggang dan kehidupannya akan mula hancur.",
+                  "Oleh itu, pengaruh rakan sebaya ini sememangnya menjadi faktor seseorang itu terlibat dengan penyalahgunaan dadah tanpa disedari."
+                ]
+              },
+              {
+                "nombor": 2,
+                "isi": "Keinginan untuk mencuba",
+                "huraian": [
+                  "Faktor kedua ialah keinginan untuk mencuba akibat rasa ingin tahu yang tinggi bagi seseorang murid yang beralih umur.",
+                  "Remaja khususnya sering digoda oleh rasa ingin tahu terhadap perkara yang dilarang, termasuklah penggunaan bahan terlarang seperti dadah.",
+                  "Perasaan ingin mencuba ini mungkin tercetus selepas mendengar cerita rakan-rakan, melihat filem atau mendengar lagu yang menggambarkan dadah secara glamor.",
+                  "Sebagai contoh, ada remaja yang mencuba dadah jenis sintetik di parti sosial hanya untuk merasai ‘keseronokan’ yang sering digembar-gemburkan.",
+                  "Kesan daripada cubaan ini, otak mereka akan mengalami perubahan kimia dan menyebabkan ketagihan yang sukar dikawal. Malah, banyak kes penagihan dadah bermula daripada hanya satu cubaan kecil.",
+                  "Oleh itu, sifat ingin mencuba tanpa pengetahuan yang betul boleh membawa padah dan menghancurkan masa depan seseorang."
+                ]
+              },
+              {
+                "nombor": 3,
+                "isi": "Kurang pengawasan daripada ibu bapa",
+                "huraian": [
+                  "Jika diteliti dengan lebih mendalam, kurangnya pengawasan daripada ibu bapa terhadap anak-anak merupakan punca utama pennyalahgunaan dadah ini.",
+                  "Dalam era moden yang serba sibuk, ramai ibu bapa terlalu fokus kepada kerjaya sehingga mengabaikan perhatian terhadap anak-anak mereka.",
+                  "Hal ini menyebabkan remaja mencari kasih sayang, perhatian atau tempat mengadu di luar rumah, termasuk dalam kalangan rakan yang salah.",
+                  "Sebagai contoh, seorang pelajar sekolah menengah yang berasa terabai mula melepak di luar rumah hingga larut malam dan akhirnya terjebak dengan geng yang terlibat dalam penyalahgunaan dadah.",
+                  "Kesan daripada pengabaian ini, anak-anak tidak memiliki panduan yang jelas dalam membuat keputusan dan mudah terpesong haluan.",
+                  "Tambahan pula, kurangnya komunikasi yang berkesan antara ibu bapa dan anak menyebabkan remaja menyimpan masalah sendiri dan mencari jalan penyelesaian yang salah.",
+                  "Oleh itu, pengabaian terhadap anak-anak dengan mementingkan kebendaan menyebabkan anak-anak terjebak dalam najis dadah."
+                ]
+              }
+            ],
+            "kesimpulan": [
+              "Terdapat pelbagai faktor yang mempengaruhi penyalahgunaan dadah.",
+              "Sekiranya gejala ini dibiarkan membarah, maka tergugatlah kesejahteraan masyarakat di negara ini serta memberi kesan yang buruk terhadap kestabilan dan kemakmuran negara lantaran peningkatan kes jenayah yang drastik.",
+              "Pelbagai agensi seperti Kementerian Kesihatan Malaysia, Kementerian Pendidikan Malaysia dan Kementerian Dalam Negeri serta ibu bapa perlu berganding bahu dalam melaksanakan langkah pencegahan dan pemulihan yang sebaiknya.",
+              "Besarlah harapan saya yang terbuku di sanubari agar murid-murid ini dijaga dan dilindungi agar membesar dengan sihat sepertimana Falsafah Pendidikan Kebangsaan bagi melahirkan murid yang seimbang dari intelek, rohani, emosi dan jasmani."
+            ]
+          },
+          {
+            "nombor": 4,
+            "halaman": "J66–J67",
+            "arahan_cadangan": "Calon dikehendaki menghuraikan kesan-kesan kemasukan warga asing yang terdapat dalam petikan.",
+            "isi_dalam_petikan": [
+              "Peningkatan kadar jenayah",
+              "Peningkatan kadar pengangguran dalam kalangan warga tempatan",
+              "Penularan penyakit berjangkit"
+            ],
+            "pendahuluan": [
+              "Malaysia merupakan sebuah negara yang pesat membangun dan sering menjadi destinasi utama warga asing untuk mencari pekerjaan atau menetap sementara.",
+              "Kemasukan warga asing secara sah atau haram semakin meningkat dari tahun ke tahun, terutamanya dalam sektor pembinaan, perladangan dan perkhidmatan.",
+              "Walaupun kehadiran mereka menyumbang kepada pertumbuhan ekonomi negara, kemasukan yang tidak terkawal turut menimbulkan pelbagai kesan negatif kepada masyarakat dan negara.",
+              "Oleh itu, terdapat beberapa kesan buruk kemasukan warga asing ke negara kita."
+            ],
+            "isi_isi_penting": [
+              {
+                "nombor": 1,
+                "isi": "Peningkatan kadar jenayah",
+                "huraian": [
+                  "Sebagai cetusan minda yang pertama, antara kesan kemasukan warga asing ialah peningkatan kadar jenayah.",
+                  "Warga asing yang masuk secara haram sering kali tidak mempunyai pekerjaan tetap, lalu terlibat dalam kegiatan jenayah untuk menyara hidup.",
+                  "Ada antara mereka terbabit dalam jenayah seperti rompakan, penyeludupan, penyalahgunaan dadah dan pergaduhan.",
+                  "Sebagai contoh, laporan media pernah mendedahkan sindiket jenayah yang melibatkan warga asing di kawasan ibu kota yang menjalankan kegiatan pelacuran dan pencurian motosikal.",
+                  "Kesan daripada situasi ini, masyarakat tempatan berasa tidak selamat dan suasana harmoni tergugat.",
+                  "Oleh itu, kemasukan warga asing yang tidak dikawal boleh mencetuskan pelbagai masalah jenayah dalam negara."
+                ]
+              },
+              {
+                "nombor": 2,
+                "isi": "Peningkatan kadar pengangguran dalam kalangan warga tempatan",
+                "huraian": [
+                  "Pada hemat saya, kemasukan warga asing secara besar-besaran turut menyebabkan peningkatan kadar pengangguran dalam kalangan rakyat tempatan.",
+                  "Warga asing sanggup bekerja dengan gaji yang rendah dan waktu kerja yang panjang, menyebabkan majikan lebih cenderung menggajikan mereka berbanding pekerja tempatan.",
+                  "Hal ini menjejaskan peluang pekerjaan rakyat Malaysia, khususnya dalam sektor tidak formal seperti perkilangan, perladangan dan pembinaan.",
+                  "Sebagai contoh, ramai belia tempatan mengadu sukar mendapat kerja kerana sektor pekerjaan tertentu sudah dipenuhi oleh pekerja asing.",
+                  "Kesan daripada keadaan ini, kadar pengangguran meningkat dan boleh menyebabkan masalah sosial seperti gejala vandalisme, lepak dan jenayah kecil-kecilan. Malah, ketidakseimbangan dalam pasaran buruh ini juga menjejaskan ekonomi dalam jangka panjang.",
+                  "Jelaslah bahawa kehadiran warga asing secara berlebihan boleh menjejaskan sumber pendapatan rakyat sendiri."
+                ]
+              },
+              {
+                "nombor": 3,
+                "isi": "Penularan penyakit berjangkit.",
+                "huraian": [
+                  "Sudah terang lagi bersuluh kemasukan warga asing ini mengundang penularan penyakit berjangkit yang dibawa oleh warga asing dari negara asal mereka.",
+                  "Ramai antara mereka tidak menjalani pemeriksaan kesihatan yang menyeluruh, terutamanya jika masuk secara haram.",
+                  "Hal ini meningkatkan risiko penularan penyakit seperti tuberkulosis seperti batuk kering, HIV atau AIDS, demam denggi dan baru-baru ini, COVID-19.",
+                  "Sebagai contoh, ketika pandemik COVID-19 melanda negara, terdapat beberapa kluster jangkitan yang berpunca daripada penempatan warga asing yang padat dan tidak terkawal.",
+                  "Kesan daripada situasi ini, sistem kesihatan awam menjadi terbeban, dan masyarakat tempatan terdedah kepada risiko penyakit berjangkit. Lebih membimbangkan, kos rawatan untuk merawat pesakit warga asing ditanggung oleh kerajaan, sekali gus meningkatkan perbelanjaan negara.",
+                  "Maka, kemasukan warga asing tanpa saringan kesihatan yang rapi mampu menggugat kesihatan awam secara keseluruhannya."
+                ]
+              }
+            ],
+            "kesimpulan": [
+              "Kesimpulannya, kemasukan warga asing secara tidak terkawal memberikan pelbagai kesan negatif kepada pelbagai dimensi.",
+              "Walaupun mereka membantu memenuhi permintaan tenaga kerja dalam sektor tertentu, pengurusan yang lemah boleh membawa lebih banyak keburukan daripada kebaikan.",
+              "Oleh itu, kerajaan perlu memperketat kawalan sempadan, memperkemas proses pemantauan pekerja asing dan meningkatkan kesedaran masyarakat tentang risiko yang terlibat.",
+              "Jika isu ini dibiarkan berlarutan, keselamatan, ekonomi dan kesihatan negara akan terus terancam. Tegasnya, kemasukan warga asing perlu dikawal secara bijak agar kepentingan rakyat dan kestabilan negara sentiasa terpelihara."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kertas_2": {
+    "kod_kertas": "1103/2",
+    "kertas": "Kertas 2",
+    "halaman": "J68–J74",
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "tajuk": "Sistem dan Aplikasi Bahasa",
+        "soalan": [
+          {
+            "nombor": 1,
+            "fokus": "Morfologi",
+            "halaman": "J68",
+            "markah_maksimum": 8,
+            "jawapan": [
+              {
+                "perkataan": "muda",
+                "maksud": "belum tua (orang dan lain-lain), masih remaja",
+                "markah_maksud": 1,
+                "ayat_contoh": "Buah mempelam masih muda dan rasanya agak masam.",
+                "markah_ayat": 1
+              },
+              {
+                "perkataan": "kecil",
+                "maksud": "tidak besar atau kurang besarnya daripada yang biasanya (seharusnya, selalunya, dan sebagainya)",
+                "markah_maksud": 1,
+                "ayat_contoh": "Bayi itu menangis kerana digigit oleh semut kecil.",
+                "markah_ayat": 1
+              },
+              {
+                "perkataan": "sukar",
+                "maksud": "tidak mudah (senang), payah, sulit, susah",
+                "markah_maksud": 1,
+                "ayat_contoh": "Soalan peperiksaan itu sangat sukar untuk dijawab oleh calon-calon SMK Batu 8.",
+                "markah_ayat": 1
+              },
+              {
+                "perkataan": "lesu",
+                "maksud": "lemah (kerana tidak puas tidur, kurang makan dan sebagainya), tidak cergas, letih",
+                "markah_maksud": 1,
+                "ayat_contoh": "Murid-murid sekolah itu kelihatan lesu ketika di tapak perhimpunan.",
+                "markah_ayat": 1
+              },
+              {
+                "perkataan": "kurang",
+                "maksud": "tidak atau belum sampai kepada angka (ukuran, takat, dan lain-lain) yang tertentu, tidak atau belum cukup (genap, lengkap, sampai, tepat, dan lain-lain)",
+                "markah_maksud": 1,
+                "ayat_contoh": "Rasa gulai kawah itu kurang garam setelah ditambah air yang banyak.",
+                "markah_ayat": 1
+              },
+              {
+                "perkataan": "sesuai",
+                "maksud": "padan benar (keadaan, rupa, dan lain-lain), cocok benar.",
+                "markah_maksud": 1,
+                "ayat_contoh": "Busana tarian itu sangat sesuai dengan tema yang dipilih.",
+                "markah_ayat": 1
+              }
+            ]
+          },
+          {
+            "nombor": 2,
+            "fokus": "Sintaksis",
+            "halaman": "J68",
+            "markah_maksimum": 6,
+            "jawapan": [
+              {
+                "bil": 1,
+                "ayat": "Aakif bertanya kepada ayahnya tentang punca-punca puncak Gunung Irau dipenuhi oleh lumut.",
+                "markah": 2
+              },
+              {
+                "bil": 2,
+                "ayat": "Ayah menjelaskan bahawa awan rendah dan angin dingin yang lembap sesuai untuk lumut, paku pakis, periuk kera, lichen dan orkid.",
+                "markah": 2
+              },
+              {
+                "bil": 3,
+                "ayat": "Aakif memohon kepada ayahnya agar mereka datang lagi ketika cuti sekolah pada hujung tahun.",
+                "markah": 2
+              }
+            ]
+          },
+          {
+            "nombor": 3,
+            "fokus": "Penyuntingan",
+            "halaman": "J68–J69",
+            "bahan": [
+              {
+                "label": "Bahan 1",
+                "halaman": "J68",
+                "markah_maksimum": 5,
+                "pembetulan": [
+                  {
+                    "bil": 1,
+                    "salah": "bantu",
+                    "betul": "membantu",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 2,
+                    "salah": "June",
+                    "betul": "Jun",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 3,
+                    "salah": "berinteraktif",
+                    "betul": "berinteraksi",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 4,
+                    "salah": "rekabentuk",
+                    "betul": "reka bentuk",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 5,
+                    "salah": "tersangat",
+                    "betul": "sangat",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 6,
+                    "salah": "Selain daripada itu",
+                    "betul": "Selain itu",
+                    "markah": 1
+                  }
+                ]
+              },
+              {
+                "label": "Bahan 2",
+                "halaman": "J69",
+                "markah_maksimum": 5,
+                "pembetulan": [
+                  {
+                    "bil": 1,
+                    "salah": "mempengaruh",
+                    "betul": "mempengaruhi",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 2,
+                    "salah": "demi untuk",
+                    "betul": "demi/untuk",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 3,
+                    "salah": "termashur",
+                    "betul": "termasyhur",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 4,
+                    "salah": "siswa",
+                    "betul": "siswazah/lulusan/lepasan",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 5,
+                    "salah": "di",
+                    "betul": "pada",
+                    "markah": 1
+                  },
+                  {
+                    "bil": 6,
+                    "salah": "mengikat",
+                    "betul": "menambat",
+                    "markah": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 4,
+            "fokus": "Bahasa Melayu Standard",
+            "halaman": "J69",
+            "markah_maksimum": 5,
+            "jawapan": "Telah diketahui sehingga ke benua Siam bahawa Melaka sebuah negeri besar yang tidak tunduk kepada Siam, lalu Paduka Bubunnya menyuruh pergi ke Melaka untuk meminta surat menyerah diri. Namun, Sultan Muzaffar Syah tidak mahu menyerah diri kepada benua Siam. Raja Benua Siam sangat marah sehingga memerintahkan untuk bersiap sedia bagi menyerang Melaka; Panglimanya yang bernama Awi Cakri, membawa rakyat yang terlalu banyak sehingga tidak terkira."
+          },
+          {
+            "nombor": 5,
+            "fokus": "Peribahasa",
+            "halaman": "J69",
+            "markah_maksimum": 6,
+            "jawapan": [
+              {
+                "bil": 1,
+                "peribahasa": "seperti isi dengan kuku",
+                "markah_peribahasa": 1,
+                "peribahasa_berlawanan": "seperti anjing dengan kucing",
+                "markah_berlawanan": 1
+              },
+              {
+                "bil": 2,
+                "peribahasa": "ringan tulang",
+                "markah_peribahasa": 1,
+                "peribahasa_berlawanan": "berat tulang",
+                "markah_berlawanan": 1
+              },
+              {
+                "bil": 3,
+                "peribahasa": "genggam bara api biar sampai jadi arang",
+                "markah_peribahasa": 1,
+                "peribahasa_berlawanan": "hangat-hangat tahi ayam.",
+                "markah_berlawanan": 1
+              },
+              {
+                "bil": 4,
+                "peribahasa": "bagai aur dengan tebing",
+                "markah_peribahasa": 1,
+                "peribahasa_berlawanan": "bagai enau dalam belukar, melepaskan pucuk masing-masing",
+                "markah_berlawanan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "tajuk": "Pemahaman",
+        "soalan": [
+          {
+            "nombor": 6,
+            "fokus": "Petikan Umum",
+            "halaman": "J69–J70",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(i)",
+                "halaman": "J69",
+                "tajuk": "Jenis bahan",
+                "markah_maksimum": 2,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "benang sutera halus",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "benang emas",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "benang kapas",
+                    "markah": 1
+                  }
+                ]
+              },
+              {
+                "subnombor": "(ii)",
+                "halaman": "J69",
+                "tajuk": "Tujuan penggunaan pakaian berasaskan songket.",
+                "isi_cukup": "3 isi (1 isi daripada setiap bahan)",
+                "markah_maksimum": 4,
+                "isi_mengikut_bahan": [
+                  {
+                    "bahan": "Bahan 1",
+                    "isi": [
+                      {
+                        "kod": "P1",
+                        "jawapan": "menunjukkan kedudukan pangkat dan kebesaran individu yang memakainya",
+                        "markah": 1
+                      },
+                      {
+                        "kod": "P2",
+                        "jawapan": "sebagai pakaian rasmi majlis tertentu",
+                        "markah": 1
+                      }
+                    ]
+                  },
+                  {
+                    "bahan": "Bahan 2",
+                    "isi": [
+                      {
+                        "kod": "P1",
+                        "jawapan": "berurusan dengan pihak istana",
+                        "markah": 1
+                      },
+                      {
+                        "kod": "P2",
+                        "jawapan": "menyerikan raja sehari ketika majlis perkahwinan",
+                        "markah": 1
+                      }
+                    ]
+                  },
+                  {
+                    "bahan": "Bahan 3",
+                    "isi": [
+                      {
+                        "kod": "P1",
+                        "jawapan": "melambangkan gaya hidup berbudaya tinggi",
+                        "markah": 1
+                      },
+                      {
+                        "kod": "P2",
+                        "jawapan": "menggambarkan jati diri seseorang",
+                        "markah": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "subnombor": "(iii)",
+                "halaman": "J70",
+                "tajuk": "Sebab-sebab ramai yang tidak gemar memakai songket tenunan asli sebagai pakaian harian",
+                "isi_cukup": "2 isi",
+                "markah_maksimum": 3,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "pengaruh budaya luar",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "harga yang mahal",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "sukar dijaga",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P4",
+                    "jawapan": "kurang selesa",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P5",
+                    "jawapan": "dianggap ketinggalan zaman",
+                    "markah": 1
+                  }
+                ]
+              },
+              {
+                "subnombor": "(iv)",
+                "halaman": "J70",
+                "tajuk": "Langkah-langkah untuk meningkatkan hasil jualan",
+                "isi_cukup": "3 isi",
+                "markah_maksimum": 4,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "memberikan potongan harga pada musim tertentu",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "promosi melalui media sosial",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "meningkatkan hasil kualiti produk",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P4",
+                    "jawapan": "memilih tempat niaga yang strategik",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P5",
+                    "jawapan": "sentiasa mencari jaringan luar yang berpengalaman",
+                    "markah": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 7,
+            "fokus": "Petikan Sastera",
+            "halaman": "J70–J71",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(i)",
+                "halaman": "J70",
+                "tajuk": "Sebab-sebab Inggeris tidak boleh sewenang-wenangnya merampas tanah Onn",
+                "markah_maksimum": 2,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "Itu tanah pusaka ayah saya",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "Itulah tanah anugerah Sultan",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "Inggeris tidak boleh sesuka hati merampas tanah anak negeri",
+                    "markah": 1
+                  }
+                ]
+              },
+              {
+                "subnombor": "(ii)",
+                "halaman": "J70",
+                "tajuk": "Sikap yang seharusnya ada pada seorang pemimpin",
+                "isi_cukup": "3 isi (1 isi daripada setiap bahan)",
+                "catatan": "Tidak menyalin bulat-bulat daripada teks puisi",
+                "markah_maksimum": 3,
+                "isi_mengikut_bahan": [
+                  {
+                    "bahan": "Bahan 1",
+                    "isi": [
+                      {
+                        "kod": "P1",
+                        "jawapan": "Pemimpin mestilah berani",
+                        "markah": 1
+                      },
+                      {
+                        "kod": "P2",
+                        "jawapan": "Musuh mesti ditentang dengan hati yang tabah",
+                        "markah": 1
+                      }
+                    ]
+                  },
+                  {
+                    "bahan": "Bahan 2",
+                    "isi": [
+                      {
+                        "kod": "P1",
+                        "jawapan": "Tetap pendirian kepada prinsip perjuangan",
+                        "rujukan_puisi": "Prinsip perjuangan tak boleh goyah",
+                        "markah": 1
+                      },
+                      {
+                        "kod": "P2",
+                        "jawapan": "Menyuarakan masalah yang dihadapi oleh rakyat",
+                        "rujukan_puisi": "Berbahas membela jelata marhaen",
+                        "markah": 1
+                      },
+                      {
+                        "kod": "P3",
+                        "jawapan": "Memberikan perkhidmatan secara konsisten",
+                        "rujukan_puisi": "Berkhidmat tiada penamat",
+                        "markah": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "subnombor": "(iii)",
+                "halaman": "J70",
+                "tajuk": "Kesan-kesan terhadap rakyat jika pemimpinnya seorang yang bertanggungjawab",
+                "isi_cukup": "2 isi",
+                "markah_maksimum": 3,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "rakyat hidup dalam keadaan harmoni",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "rakyat mempunyai peluang pekerjaan yang bersesuaian",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "masalah sosial dalam kalangan rakyat berkurangan",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P4",
+                    "jawapan": "melahirkan modal insan kelas pertama",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P5",
+                    "jawapan": "pendapatan rakyat akan bertambah baik",
+                    "markah": 1
+                  }
+                ]
+              },
+              {
+                "subnombor": "(iv)",
+                "halaman": "J71",
+                "tajuk": "Program-program yang perlu dilaksanakan oleh pihak sekolah bagi membentuk pemimpin dalam kalangan murid.",
+                "isi_cukup": "3 isi",
+                "markah_maksimum": 4,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "program kem kepimpinan",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "program kerohanian",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "program pengukuhan pasukan",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P4",
+                    "jawapan": "program penampilan diri/rupa diri",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P5",
+                    "jawapan": "program pengucapan awam",
+                    "markah": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 8,
+            "fokus": "Novel",
+            "halaman": "J71–J73",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(i)",
+                "halaman": "J71",
+                "tajuk": "Apakah yang berlaku pada kereta Doktor Sadiz",
+                "isi_cukup": "3 isi",
+                "catatan": "Jawapan perlu disalin bulat-bulat daripada petikan",
+                "markah_maksimum": 4,
+                "isi": [
+                  {
+                    "kod": "P1",
+                    "jawapan": "Merapati sebuah lori tangki minyak",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P2",
+                    "jawapan": "Merempuh belakang lori",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P3",
+                    "jawapan": "Terperosok di bawah lori tangki minyak",
+                    "markah": 1
+                  },
+                  {
+                    "kod": "P4",
+                    "jawapan": "Hangus rentung dijilat api",
+                    "markah": 1
+                  }
+                ]
+              },
+              {
+                "subnombor": "(ii)",
+                "halaman": "J71–J73",
+                "tajuk": "Peristiwa yang tidak sepatutnya berlaku dalam kalangan masyarakat dan cadangkan penyelesaian terhadap masalah tersebut bagi setiap novel.",
+                "markah_maksimum": 6,
+                "novel": [
+                  {
+                    "kod": "a",
+                    "judul": "Leftenan Adnan Wira Bangsa",
+                    "pengarang": "Abdul Latip Talib",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Kawan-kawan sekelas Adnan mengejek Adnan kerana mahu masuk pertandingan syarahan dalam bahasa Inggeris.",
+                        "huraian": "Sepatutnya, mereka bersama-sama menyertai pertandingan syarahan tersebut walaupun tidak fasih bahasa Inggeris.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Penduduk kampung mahu menghalau keluarga Pak Saidi kerana beliau menghantar anak-anaknya ke sekolah Inggeris.",
+                        "huraian": "Sepatutnya, penduduk kampung perlu berbincang untuk mendapatkan penjelasan terlebih dahulu sebab utama memilih aliran Inggeris.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Nordin mengerat tayar basikal Pak Saidi kerana marah akan Pak Saidi yang mengadu kepada bapanya bahawa dia mencuri buah rambutan penduduk kampung.",
+                        "huraian": "Sepatutnya beliau perlu mengakui kesalahan yang dilakukan serta terus memohon maaf bagi meredakan keadaan.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "b",
+                    "judul": "Di Sebalik Dinara",
+                    "pengarang": "Dayang Noor",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Medina sanggup menculik anaknya, Farisha dengan mengupah Farid dan Amin.",
+                        "huraian": "Sepatutnya perbincangan perlu dilakukan agar tidak melakukan kesalahan yang luar kawalan sehingga menyalahi undang-undang.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Karl tidak menjalankan tanggungjawab sebagai seorang suami dengan baik kerana memaksa isterinya, Rusmina untuk meninggalkan agama Islam.",
+                        "huraian": "Sepatutnya Sebagai seorang suami perlu bertanggungjawab untuk membimbing isteri atau keluarganya ke arah kebaikan.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Seorang wanita di Lapangan Terbang Senai telah bercakap menggunakan telefon dengan suara yang kuat sehingga mengganggu orang yang berada di sekelilingnya.",
+                        "huraian": "Kita perlu menghormati hak orang lain ketika berada di tempat awam.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "c",
+                    "judul": "Jendela Menghadap Jalan",
+                    "pengarang": "Rohaini Matdarin",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Seman yang bersifat baran sering melakukan keganasan rumah tangga dengan memukul dan menyepak isterinya sendiri.",
+                        "huraian": "Sepatutnya sebagai masyarakat yang bertanggungjawab kita perlu membuat aduan kepada pihak berkuasa.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Datuk Lili menghisap rokok tembakau ketika berada bersama-sama Lili dan nenek.",
+                        "huraian": "Sepatutnya, sebagai seorang yang telah lanjut usia perlu berhenti merokok demi kesihatan yang baik.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Golongan tua di Kampung Sentosa masih mempercayai perkara karut seperti surau di kampung itu tidak boleh diubah suai sepanjang tempoh 50 tahun.",
+                        "huraian": "Sepatutnya masyarakat perlu membuat aduan kepada Majlis Agama bagi memberikan penjelasan yang baik.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "d",
+                    "judul": "Pantai Kasih",
+                    "pengarang": "Azmah Nordin",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Doktor Uwang gagal melakukan pembedahan terhadap Unong Siron sebanyak 5 kali kerana mementingkan keuntungan.",
+                        "huraian": "Sepatutnya waris perlu mendapatkan penjelasan sebaiknya dan menggantikan dengan doktor pakar.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Doktor Raiha dituduh di mahkamah oleh Doktor Sadiz sebagai punca kematian Ayu padahal dia yang menyebabkan kematian anaknya.",
+                        "huraian": "Sepatutnya Doktor Raiha perlu mendapatkan khidmat peguam bagi membela diri sekiranya tidak bersalah.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Doktor Uwang menghabiskan masa dengan berfoya-foya di kelab malam walaupun telah beristeri.",
+                        "huraian": "Sepatutnya, Doktor Uwang perlu mengamalkan gaya hidup sihat dan bermoral sebagai teladan dalam keluarga.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "e",
+                    "judul": "Songket Berbenang Emas",
+                    "pengarang": "Kairuddin Ayip",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Mak Aton menyindir Dahlia apabila dia melihat Azhari menghantar Dahlia pulang dari sekolah.",
+                        "huraian": "Sepatutnya, kita perlu menasihati seseorang sekiranya terdapat kesalahan yang dilakukan.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Nek Kiah dan penduduk Kampung Parit Haji Rais menuduh Saleha macam orang gila kerana sering berkelakuan ganjil dan bercakap seorang diri.",
+                        "huraian": "Sepatutnya, penduduk kampung perlu berbincang untuk mengatasi masalah mental.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Seman memujuk ibunya untuk menjual tanah tempat tinggal Embong sekeluarga untuk kepentingan peribadinya.",
+                        "huraian": "Sepatutnya, demi kepentingan bersama, tindakan tegas perlu dilakukan bagi kepentingan masa yang akan datang.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "f",
+                    "judul": "Tirani",
+                    "pengarang": "Beb Sabariah",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Zahid tidak memberi nafkah kepada anaknya Izzati selepas bercerai dengan Waheeda selama 20 tahun.",
+                        "huraian": "Sepatutnya sebagai seorang bapa perlu melaksanakan tanggungjawab memberi nafkah kepada anaknya.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Zahid menceraikan Waheeda di hadapan ibu bapanya tanpa usul periksa.",
+                        "huraian": "Sepatutnya, sebagai seorang lelaki yang baik perlu mendapatkan pandangan orang lain yang lebih berpengalaman sebelum membuat keputusan.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Waheeda tidak memaafkan kesalahan Zahid walaupun Zahid sudah menyesal.",
+                        "huraian": "Sepatutnya sebagai seorang insan kita perlu memaafkan kesalahan orang lain supaya hidup lebih tenang.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "g",
+                    "judul": "Bimasakti Menari",
+                    "pengarang": "Sri Rahayu Mohd Yusop",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Tan Sri Muhaimin dan Puan Maryam Wickham bercerai kerana mereka lebih mementingkan kerjaya masing-masing.",
+                        "huraian": "Sepatutnya, sebagai seorang anak kita perlu berusaha menyatukan ibu bapa yang dilanda masalah rumah tangga.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Muhammad Taufik mengambil tindakan sendiri untuk membebaskan Nurul Hafsa dengan mengikut arahan penculik berjumpa mereka di stesen minyak Petronas.",
+                        "huraian": "Sepatutnya kita perlu berfikir terdahulu sebelum bertindak dengan membuat laporan polis.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Dato’ Johann Arlington-Majid berdendam terhadap Tan Sri Muhaimin sejak muda kerana berebutkan Maryam Wickham.",
+                        "huraian": "Sepatutnya kita perlu mencari jodoh yang lain selagi ada pilihan.",
+                        "markah": 3
+                      }
+                    ]
+                  },
+                  {
+                    "kod": "h",
+                    "judul": "Silar Daksina",
+                    "pengarang": "Nizar Parman",
+                    "jawapan": [
+                      {
+                        "peristiwa": "Umi tidak menyokong Haiqal terlibat bidang kesenian dan kesusasteraan kerana Umi tidak mahu anaknya mengikuti jejak ayahnya.",
+                        "huraian": "Sepatutnya sebagai seorang ibu perlu menyokong segala kecenderungan minat anak dalam sesuatu perkara yang baik.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Abang Tauke Lim suka berjudi sehingga menyebabkan semua harta keluarga Tauke Lim habis digadai.",
+                        "huraian": "Sepatutnya seseorang perlu berhijrah ke tempat yang baik untuk mengubah masa depan.",
+                        "markah": 3
+                      },
+                      {
+                        "peristiwa": "Sekumpulan remaja di kampung Seri Purnama yang suka duduk melepak tanpa melakukan perkara-perkara yang berfaedah.",
+                        "huraian": "Sepatutnya pihak Jawatankuasa Keselamatan dan Kawalan Kampung perlu merancang program-program kemasyarakatan terutamanya kepada golongan remaja agar masa mereka dimanfaatkan sebaiknya.",
+                        "markah": 3
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "C",
+        "tajuk": "Rumusan",
+        "soalan": [
+          {
+            "nombor": 9,
+            "fokus": "Rumusan",
+            "halaman": "J73–J74",
+            "pendahuluan": [
+              {
+                "kod": "P1",
+                "teks": "... membincangkan ciri-ciri/kriteria-kriteria pempengaruh media sosial dan peranan-peranan/tanggungjawab-tanggungjawab/tugas-tugas pempengaruh media sosial",
+                "markah": 2
+              },
+              {
+                "kod": "P2",
+                "teks": "... membincangkan ciri-ciri/kriteria-kriteria pempengaruh media sosial",
+                "markah": 1
+              },
+              {
+                "kod": "P3",
+                "teks": "... membincangkan peranan-peranan/tanggungjawab-tanggungjawab/tugas-tugas pempengaruh media sosial",
+                "markah": 1
+              }
+            ],
+            "isi_isi_penting": [
+              {
+                "fokus": "FOKUS 1: Ciri-ciri/kriteria-kriteria pempengaruh media sosial",
+                "bahan": [
+                  {
+                    "bahan": "Bahan 1",
+                    "isi": [
+                      {
+                        "kod": "A1",
+                        "teks": "Seorang yang bersedia menerima teguran daripada pengguna media sosial",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "A2",
+                        "teks": "Seorang yang menghargai kesetiaan pengikutnya",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "A3",
+                        "teks": "Seorang yang telus terhadap penyampaiannya",
+                        "markah": 2
+                      }
+                    ]
+                  },
+                  {
+                    "bahan": "Bahan 2",
+                    "isi": [
+                      {
+                        "kod": "B1",
+                        "teks": "Mempunyai penampilan diri yang menarik",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "B2",
+                        "teks": "Mempunyai keyakinan diri untuk berkomunikasi dengan baik",
+                        "markah": 2
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "fokus": "FOKUS 2: Peranan-peranan/tanggungjawab-tanggungjawab/tugas-tugas pempengaruh media sosial",
+                "bahan": [
+                  {
+                    "bahan": "Bahan 1",
+                    "isi": [
+                      {
+                        "kod": "C1",
+                        "teks": "Pemilihan maklumat yang bermanfaat untuk disebarkan kepada pengguna",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "C2",
+                        "teks": "Melahirkan generasi berilmu pengetahuan luas",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "C3",
+                        "teks": "Meningkatkan kepercayaan pengikut",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "C4",
+                        "teks": "Mempengaruhi perubahan corak pemikiran individu",
+                        "markah": 2
+                      }
+                    ]
+                  },
+                  {
+                    "bahan": "Bahan 3",
+                    "isi": [
+                      {
+                        "kod": "D1",
+                        "teks": "Menjadi suara pendesak kepada mana-mana pihak",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "D2",
+                        "teks": "Desak pihak berkenaan untuk baiki kelemahan sistem atau perkhidmatan",
+                        "markah": 2
+                      },
+                      {
+                        "kod": "D3",
+                        "teks": "Menyampaikan masalah masyarakat kepada pihak berkuasa",
+                        "markah": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "kesimpulan": [
+              {
+                "kod": "K1",
+                "teks": "Kesimpulannya, pempengaruh media sosial perlu telus menyampaikan maklumat agar keharmonian rakyat terjamin",
+                "markah": 2
+              },
+              {
+                "kod": "K2",
+                "teks": "Kesimpulannya, pempengaruh media sosial perlu telus menyampaikan maklumat",
+                "markah": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
