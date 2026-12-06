@@ -1,904 +1,1694 @@
 [
   {
-    "question_id": "2022_MAT_P1_Q01",
-    "metadata": {
-      "year": 2022,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Ubahan",
-      "subtopic": "Ubahan Langsung dan Songsang",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Diberi bahawa $y$ berubah secara langsung dengan kuasa dua $x$ dan secara songsang dengan $z$. Jika $y = 12$ apabila $x = 2$ dan $z = 3$, ungkapkan $y$ dalam sebutan $x$ dan $z$.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$y = \\frac{9x^2}{z}$" },
-        { "label": "B", "text": "$y = \\frac{4x^2}{z}$" },
-        { "label": "C", "text": "$y = \\frac{9x}{z^2}$" },
-        { "label": "D", "text": "$y = \\frac{36x^2}{z}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Tulis persamaan ubahan $y = \\frac{kx^2}{z}$ dan gantikan $y = 12, x = 2, z = 3$",
-          "expression": "$12 = \\frac{k(2)^2}{3} \\Rightarrow k = 9$"
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2022,
+    "sesi": "September (SPMU)",
+    "mata_pelajaran": "Matematik",
+    "kod_kertas": "1449/1",
+    "kertas": "Kertas 1",
+    "masa": "1 jam 30 minit",
+    "pihak_berkuasa": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+    "jumlah_halaman_bercetak": 31,
+    "jumlah_halaman_tidak_bercetak": 1,
+    "nota_penerbit": "Bilangan halaman dalam buku ini telah diubah suai",
+    "halaman_sumber": "38–44",
+    "arahan_am": [
+      "Kertas peperiksaan ini mengandungi 40 soalan.",
+      "Jawab semua soalan.",
+      "Bagi setiap soalan, pilih satu jawapan sahaja. Hitamkan jawapan anda pada kertas jawapan objektif yang disediakan.",
+      "Kertas peperiksaan ini adalah dalam dwibahasa.",
+      "Rajah yang mengiringi soalan tidak dilukis mengikut skala kecuali dinyatakan.",
+      "Kertas jawapan objektif hendaklah diserahkan kepada pengawas peperiksaan pada akhir peperiksaan."
+    ],
+    "arahan": "Jawab semua soalan.",
+    "bilangan_soalan": 40,
+    "soalan": [
+      {
+        "nombor": 1,
+        "halaman": 38,
+        "soalan": {
+          "bm": "$16\\left(\\frac{1}{\\sqrt{64}}\\right)^{-1} =$",
+          "en": "$16\\left(\\frac{1}{\\sqrt{64}}\\right)^{-1} =$"
         },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Ungkapkan persamaan penuh bagi $y$",
-          "expression": "$y = \\frac{9x^2}{z}$"
+        "pilihan": {
+          "A": "128",
+          "B": "64",
+          "C": "$\\frac{1}{4}$",
+          "D": "$\\frac{1}{2}$"
         }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Ubahan bergabung: $y \\propto \\frac{x^2}{z}$ ditulis sebagai $y = \\frac{kx^2}{z}$",
-        "common_mistake": "Pelajar sering terlupa mengkuasaduakan $x$ apabila mencari nilai pemalar $k$."
-      }
-    }
-  },
-  {
-    "question_id": "2022_MAT_P2_Q02",
-    "metadata": {
-      "year": 2022,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Sukatan Serakan Data Terkumpul",
-      "subtopic": "Min dan Varians",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "table",
-        "title": "Jadual 1: Jisim beg sekolah bagi 20 orang murid",
-        "headers": ["Jisim (kg)", "Titik Tengah ($x$)", "Kekerapan ($f$)"],
-        "rows": [
-          ["$2.0 - 2.9$", "$2.45$", "$4$"],
-          ["$3.0 - 3.9$", "$3.45$", "$10$"],
-          ["$4.0 - 4.9$", "$4.45$", "$6$"]
-        ],
-        "caption": "Sumber: Data Sampel Ujian Kertas 2 Matematik SPM"
       },
-      "stem_text": "Jadual 1 di atas menunjukkan taburan kekerapan bagi jisim beg sekolah sekumpulan $20$ orang murid Tingkatan 5.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan kelas mod bagi taburan data tersebut.",
-          "marks": 1,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "N1",
-              "description": "Kelas dengan kekerapan tertinggi ($f = 10$)",
-              "expression": "$3.0 - 3.9\\text{ kg}$"
-            }
-          ]
+      {
+        "nombor": 2,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Diberi bahawa $p = 5.4 \\times 10^3$ dan $q = 4.7 \\times 10^2$. Hitung $p + q$.",
+          "en": "It is given that $p = 5.4 \\times 10^3$ and $q = 4.7 \\times 10^2$. Calculate $p + q$."
         },
-        {
-          "label": "(b)",
-          "text": "Hitung min anggaran bagi jisim beg sekolah tersebut menggunakan rumus $\\bar{x} = \\frac{\\sum fx}{\\sum f}$.",
-          "marks": 3,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Hitung $\\sum fx = (4 \\times 2.45) + (10 \\times 3.45) + (6 \\times 4.45)$",
-              "expression": "$9.8 + 34.5 + 26.7 = 71.0$"
-            },
-            {
-              "step": 2,
-              "mark_type": "K1",
-              "description": "Bahagikan $\\sum fx$ dengan jumlah kekerapan $20$",
-              "expression": "$\\bar{x} = \\frac{71.0}{20}$"
-            },
-            {
-              "step": 3,
-              "mark_type": "N1",
-              "description": "Nyatakan nilai min anggaran yang tepat",
-              "expression": "$3.55\\text{ kg}$"
-            }
-          ]
+        "pilihan": {
+          "A": "$1.01 \\times 10^6$",
+          "B": "$1.01 \\times 10^5$",
+          "C": "$5.87 \\times 10^3$",
+          "D": "$5.87 \\times 10^2$"
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "N1",
-          "description": "(a) Kelas mod ialah selang kelas yang mempunyai kekerapan tertinggi",
-          "expression": "$3.0 - 3.9\\text{ kg}$"
-        },
-        {
-          "step": 2,
-          "mark_type": "K1",
-          "description": "(b) Jumlahkan hasil darab kekerapan dan titik tengah $\\sum fx$",
-          "expression": "$71.0$"
-        },
-        {
-          "step": 3,
-          "mark_type": "K1",
-          "description": "(b) Bahagikan $\\sum fx$ dengan $\\sum f = 20$",
-          "expression": "$\\frac{71.0}{20}$"
-        },
-        {
-          "step": 4,
-          "mark_type": "N1",
-          "description": "(b) Min anggaran jisim beg sekolah",
-          "expression": "$3.55\\text{ kg}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Kelas mod merujuk selang kekerapan tertinggi dan min anggaran ialah $\\frac{\\sum fx}{\\sum f}$",
-        "common_mistake": "Pelajar sering membahagi dengan bilangan baris jadual ($3$) bukannya jumlah kekerapan ($20$)."
-      }
-    }
-  },
-  {
-    "question_id": "2024_MAT_P1_Q01",
-    "metadata": {
-      "year": 2024,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Fungsi Kuadratik",
-      "subtopic": "Punca Persamaan",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Selesaikan persamaan kuadratik $x^2 - 5x + 6 = 0$.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$x = 2, 3$" },
-        { "label": "B", "text": "$x = -2, -3$" },
-        { "label": "C", "text": "$x = 1, 6$" },
-        { "label": "D", "text": "$x = -1, -6$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 2,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Faktorkan persamaan: $(x - 2)(x - 3) = 0$",
-          "expression": "$(x - 2)(x - 3) = 0$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Nyatakan punca-punca persamaan",
-          "expression": "$x = 2, 3$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Pemfaktoran ungkapan kuadratik",
-        "common_mistake": "Pelajar sering terlupa menukar tanda positif/negatif selepas memfaktorkan."
-      }
-    }
-  },
-  {
-    "question_id": "2024_MAT_P2_Q02",
-    "metadata": {
-      "year": 2024,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Garis Lurus",
-      "subtopic": "Kecerunan dan Pintasan",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Diberi garis lurus $PQ$ melalui titik $P(2, 5)$ dan titik $Q(6, 13)$ pada suatu satah Cartes.",
-      "media_assets": [
-        {
-          "type": "diagram",
-          "url": "https://assets.example.com/spm/2024_mat_p2_q02_plane.png",
-          "caption": "Rajah satah Cartes menunjukkan titik P dan Q"
-        }
-      ],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Hitung kecerunan garis lurus $PQ$.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gantikan koordinat ke dalam rumus kecerunan $m = \\frac{y_2 - y_1}{x_2 - x_1}$",
-              "expression": "$m = \\frac{13 - 5}{6 - 2}$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Nilai kecerunan yang betul",
-              "expression": "$m = 2$"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Tentukan persamaan garis lurus $PQ$ dalam bentuk $y = mx + c$.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gantikan $m = 2$ dan titik $P(2, 5)$ untuk mencari pintasan-$y$, $c$",
-              "expression": "$5 = 2(2) + c \\Rightarrow c = 1$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Tulis persamaan garis lurus lengkap",
-              "expression": "$y = 2x + 1$"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "(a) Guna rumus kecerunan $m = \\frac{13 - 5}{6 - 2}$",
-          "expression": "$m = \\frac{8}{4}$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "(a) Kecerunan garis lurus $PQ$",
-          "expression": "$m = 2$"
-        },
-        {
-          "step": 3,
-          "mark_type": "K1",
-          "description": "(b) Cari nilai $c$ dengan menggantikan $(2, 5)$ dan $m = 2$",
-          "expression": "$5 = 2(2) + c \\Rightarrow c = 1$"
-        },
-        {
-          "step": 4,
-          "mark_type": "N1",
-          "description": "(b) Persamaan garis lurus $PQ$",
-          "expression": "$y = 2x + 1$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Rumus kecerunan $m = \\frac{y_2 - y_1}{x_2 - x_1}$ dan persamaan garis lurus $y = mx + c$",
-        "common_mistake": "Pelajar kerap terbalikkan pengangka dan penyebut dalam rumus kecerunan ($\\Delta x / \\Delta y$)."
-      }
-    }
-  },
-  {
-    "question_id": "2023_MAT_P1_Q01",
-    "metadata": {
-      "year": 2023,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Matriks",
-      "subtopic": "Matriks Songsang",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Diberi matriks $A = \\begin{pmatrix} 5 & 3 \\\\ 2 & 2 \\end{pmatrix}$. Cari matriks songsang $A^{-1}$.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$\\frac{1}{4}\\begin{pmatrix} 2 & -3 \\\\ -2 & 5 \\end{pmatrix}$" },
-        { "label": "B", "text": "$\\frac{1}{4}\\begin{pmatrix} 5 & -3 \\\\ -2 & 2 \\end{pmatrix}$" },
-        { "label": "C", "text": "$\\frac{1}{16}\\begin{pmatrix} 2 & -3 \\\\ -2 & 5 \\end{pmatrix}$" },
-        { "label": "D", "text": "$\\frac{1}{4}\\begin{pmatrix} 2 & 3 \\\\ 2 & 5 \\end{pmatrix}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Hitung penentu $ad - bc = (5)(2) - (3)(2) = 4$",
-          "expression": "$ad - bc = 10 - 6 = 4$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Tukar kedudukan $a$ dengan $d$, dan tukar tanda $b$ serta $c$",
-          "expression": "$A^{-1} = \\frac{1}{4}\\begin{pmatrix} 2 & -3 \\\\ -2 & 5 \\end{pmatrix}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Rumus matriks songsang $2 \\times 2$: $\\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$",
-        "common_mistake": "Pelajar terlupa menukar tanda negatif pada unsur $b$ dan $c$, atau tersalah kira $ad + bc$."
-      }
-    }
-  },
-  {
-    "question_id": "2023_MAT_P2_Q03",
-    "metadata": {
-      "year": 2023,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 3,
-      "topic": "Graf Gerakan",
-      "subtopic": "Laju-Masa",
-      "difficulty": "Hard",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "table",
-        "title": "Jadual 2: Rekod laju sebuah bas ekspres dalam tempoh 12 saat",
-        "headers": ["Masa, $t$ (s)", "$0$", "$4$", "$9$", "$12$"],
-        "rows": [
-          ["Laju, $v$ ($\\text{m s}^{-1}$)", "$0$", "$16$", "$16$", "$0$"]
-        ],
-        "caption": "Bas bergerak dengan pecutan seragam dari $t = 0$ hingga $t = 4\\text{ s}$, laju seragam dari $t = 4$ hingga $t = 9\\text{ s}$, dan nyahpecutan seragam hingga berhenti."
       },
-      "stem_text": "Berdasarkan Jadual 2, jawab soalan-soalan berikut mengenai gerakan bas ekspres tersebut.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Hitung kadar perubahan laju bagi $4$ saat pertama.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gunakan kecerunan graf laju-masa $\\frac{16 - 0}{4 - 0}$",
-              "expression": "$\\frac{16}{4}$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Nyatakan nilai pecutan",
-              "expression": "$4\\text{ m s}^{-2}$"
-            }
-          ]
+      {
+        "nombor": 3,
+        "halaman": 38,
+        "soalan": {
+          "bm": "$615_x - 46_x = 536_x$\nApakah nilai $x$?",
+          "en": "$615_x - 46_x = 536_x$\nWhat is the value of $x$?"
         },
-        {
-          "label": "(b)",
-          "text": "Hitung jumlah jarak, dalam $\\text{m}$, yang dilalui oleh bas itu dalam tempoh $12$ saat.",
-          "marks": 3,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Kenal pasti luas di bawah graf laju-masa berbentuk trapezium dengan sisi selari $5\\text{ s}$ ($9 - 4$) dan $12\\text{ s}$",
-              "expression": "$\\frac{1}{2}(5 + 12)(16)$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Jumlah jarak yang dilalui",
-              "expression": "$136\\text{ m}$"
-            }
-          ]
+        "pilihan": {
+          "A": "10",
+          "B": "9",
+          "C": "8",
+          "D": "7"
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 5,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "(a) Kadar perubahan laju = $\\frac{16 - 0}{4 - 0}$",
-          "expression": "$4$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "(a) Pecutan pada 4 saat pertama",
-          "expression": "$4\\text{ m s}^{-2}$"
-        },
-        {
-          "step": 3,
-          "mark_type": "K1",
-          "description": "(b) Luas trapezium di bawah graf laju-masa: $\\frac{1}{2}(5 + 12) \\times 16$",
-          "expression": "$\\frac{1}{2}(17)(16)$"
-        },
-        {
-          "step": 4,
-          "mark_type": "N1",
-          "description": "(b) Jumlah jarak keseluruhan",
-          "expression": "$136\\text{ m}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Kecerunan graf laju-masa ialah pecutan, manakala luas di bawah graf ialah jarak",
-        "common_mistake": "Pelajar sering mengambil selang laju seragam sebagai $9\\text{ s}$ dan bukannya $9 - 4 = 5\\text{ s}$."
-      }
-    }
-  },
-  {
-    "question_id": "2021_MAT_P1_Q02",
-    "metadata": {
-      "year": 2021,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Operasi Set",
-      "subtopic": "Pelengkap dan Persilangan Set",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Diberi set semesta $\\xi = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, set $P = \\{2, 4, 6, 8\\}$ dan set $Q = \\{1, 2, 3, 4\\}$. Cari unsur-unsur bagi set $(P \\cap Q)'$.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$\\{2, 4\\}$" },
-        { "label": "B", "text": "$\\{1, 3, 5, 6, 7, 8\\}$" },
-        { "label": "C", "text": "$\\{5, 7\\}$" },
-        { "label": "D", "text": "$\\{1, 2, 3, 4, 6, 8\\}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "B",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Cari persilangan $P \\cap Q = \\{2, 4\\}$",
-          "expression": "$P \\cap Q = \\{2, 4\\}$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Cari pelengkap dalam $\\xi$ iaitu semua unsur selain $2$ dan $4$",
-          "expression": "$(P \\cap Q)' = \\{1, 3, 5, 6, 7, 8\\}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Simbol $\\cap$ bermaksud unsur sepunya, manakala tanda pelengkap ($'$) bermaksud unsur di luar set tersebut",
-        "common_mistake": "Pelajar sering terlupa tanda pelengkap ($'$) lalu memilih jawapan $P \\cap Q = \\{2, 4\\}$."
-      }
-    }
-  },
-  {
-    "question_id": "2021_MAT_P2_Q04",
-    "metadata": {
-      "year": 2021,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 4,
-      "topic": "Ketaksamaan Linear dalam Dua Pemboleh Ubah",
-      "subtopic": "Model Matematik dan Penyelesaian",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Sebuah kedai buku membeli $x$ buah buku rujukan Sains pada harga $\\text{RM}15$ sebuah dan $y$ buah buku rujukan Matematik pada harga $\\text{RM}20$ sebuah. Jumlah perbelanjaan tidak melebihi $\\text{RM}300$ dan bilangan buku Matematik mestilah sekurang-kurangnya $4$ buah.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Tulis dua ketaksamaan linear yang mewakili kekangan tersebut.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Kekangan bajet: $15x + 20y \\le 300$ (atau $3x + 4y \\le 60$)",
-              "expression": "$15x + 20y \\le 300$"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Kekangan bilangan buku Matematik: $y \\ge 4$",
-              "expression": "$y \\ge 4$"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Jika kedai itu membeli $8$ buah buku Sains, cari bilangan maksimum buku Matematik yang boleh dibeli.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gantikan $x = 8$ ke dalam $15(8) + 20y \\le 300$",
-              "expression": "$120 + 20y \\le 300 \\Rightarrow 20y \\le 180$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Bilangan maksimum buku Matematik",
-              "expression": "$y = 9$"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Ketaksamaan kos: $15x + 20y \\le 300$",
-          "expression": "$3x + 4y \\le 60$"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Ketaksamaan kuantiti minimum: $y \\ge 4$",
-          "expression": "$y \\ge 4$"
-        },
-        {
-          "step": 3,
-          "mark_type": "K1",
-          "description": "(b) Gantikan $x = 8$: $120 + 20y \\le 300$",
-          "expression": "$y \\le 9$"
-        },
-        {
-          "step": 4,
-          "mark_type": "N1",
-          "description": "(b) Nilai maksimum $y$ ialah $9$",
-          "expression": "$9\\text{ buah}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Terjemahan kata kunci: 'tidak melebihi' ($\\le$) dan 'sekurang-kurangnya' ($\\ge$)",
-        "common_mistake": "Pelajar sering terbalikkan simbol $\\le$ dan $\\ge$ bagi perkataan 'sekurang-kurangnya'."
-      }
-    }
-  },
-  {
-    "question_id": "2024_MAT_P1_Q02",
-    "metadata": {
-      "year": 2024,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Indeks",
-      "subtopic": "Persamaan Indeks",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Cari nilai $x$ jika $2^{3x} \\times 4^{x - 1} = 32$.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$x = \\frac{7}{5}$" },
-        { "label": "B", "text": "$x = \\frac{3}{5}$" },
-        { "label": "C", "text": "$x = \\frac{6}{5}$" },
-        { "label": "D", "text": "$x = 2$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 2,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Samakan asas kepada $2$: $2^{3x} \\times 2^{2(x - 1)} = 2^5$",
-          "expression": "$3x + 2x - 2 = 5$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Selesaikan persamaan linear: $5x = 7$",
-          "expression": "$x = \\frac{7}{5}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Menukarkan semua nombor ($4 = 2^2$ dan $32 = 2^5$) kepada asas yang sama sebelum menyamakan kuasa",
-        "common_mistake": "Pelajar terlupa mendarabkan $2$ dengan $-1$ semasa mengembangkan $2^{2(x-1)}$."
-      }
-    }
-  },
-  {
-    "question_id": "2024_MAT_P2_Q04",
-    "metadata": {
-      "year": 2024,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 4,
-      "topic": "Matematik Pengguna: Insurans",
-      "subtopic": "Deduktibel dan Ko-insurans",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "table",
-        "title": "Jadual 3: Maklumat Polisi Insurans Harta Encik Hakim",
-        "headers": ["Perkara", "Nilai (RM)"],
-        "rows": [
-          ["Nilai boleh insurans rumah", "$400\\,000$"],
-          ["Peruntukan ko-insurans", "$80\\%$ daripada nilai boleh insurans"],
-          ["Jumlah insurans yang dibeli", "$240\\,000$"],
-          ["Deduktibel polisi", "$3\\,000$"]
-        ],
-        "caption": "Rumah Encik Hakim mengalami kerosakan akibat kebakaran dengan jumlah kerugian sebanyak RM40,000."
       },
-      "stem_text": "Berdasarkan Jadual 3, hitung pampasan insurans yang akan diterima oleh Encik Hakim.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Hitung jumlah insurans yang harus dibeli mengikut peruntukan ko-insurans $80\\%$.",
-          "marks": 2,
-          "marking_scheme": [
+      {
+        "nombor": 4,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Pulangan tunai sebanyak 2.5% untuk pembelian runcit akan diberi kepada pengguna kad kredit. Jimmy telah melakukan transaksi sebanyak RM156.25 di sebuah pasar raya. Berapakah pulangan tunai yang akan diperoleh oleh Jimmy, betul kepada tiga angka bererti?",
+          "en": "2.5% cashback for retail purchases will be rewarded to credit card users. Jimmy has made a transaction of RM156.25 in a supermarket. How much of cashback will Jimmy get, correct to three significant figures?"
+        },
+        "pilihan": {
+          "A": "RM391",
+          "B": "RM390",
+          "C": "RM3.91",
+          "D": "RM3.90"
+        }
+      },
+      {
+        "nombor": 5,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Rajah 1 menunjukkan jujukan suatu nombor. Tentukan nilai $Q$.",
+          "en": "Diagram 1 shows the sequence of numbers. Determine the value of $Q$."
+        },
+        "rajah": {
+          "label": "Rajah 1 / Diagram 1",
+          "jenis": "jujukan_nombor",
+          "elemen": [
+            "53770",
+            "54320",
+            "Q",
+            "55420"
+          ]
+        },
+        "pilihan": {
+          "A": "$5.49 \\times 10^{-4}$",
+          "B": "$5.48 \\times 10^{-3}$",
+          "C": "$5.48 \\times 10^3$",
+          "D": "$5.49 \\times 10^4$"
+        }
+      },
+      {
+        "nombor": 6,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Azhar, Baba, Chew dan Dolly telah mengeluarkan modal untuk suatu perniagaan. Modal Azhar ialah sebanyak RM$(5.3 \\times 10^4)$ manakala modal Baba adalah kurang RM5 000 daripada modal Azhar. Modal Chew pula adalah sama dengan modal Baba. Jumlah keseluruhan modal mereka ialah sebanyak RM$(1.7 \\times 10^5)$. Berapakah, dalam RM, modal Dolly?",
+          "en": "Azhar, Baba, Chew and Dolly have invested capital for a business. Azhar's capital is RM$(5.3 \\times 10^4)$ while Baba's capital is RM5 000 less than Azhar's capital. Chew's capital is the same as Baba's capital. Their total amount of capital is RM$(1.7 \\times 10^5)$. How much, in RM, is Dolly's capital?"
+        },
+        "pilihan": {
+          "A": "$2.1 \\times 10^4$",
+          "B": "$4.8 \\times 10^4$",
+          "C": "$6.9 \\times 10^4$",
+          "D": "$7.4 \\times 10^4$"
+        },
+        "catatan": "Pada cetakan asal pilihan D tertera '7.4 × 104⁴' (salah cetak bagi '7.4 × 10⁴')."
+      },
+      {
+        "nombor": 7,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Diberi bahawa $m = \\frac{1 + n}{3 - 2n}$. Ungkapkan $n$ dalam sebutan $m$.",
+          "en": "It is given that $m = \\frac{1 + n}{3 - 2n}$. Express $n$ in terms of $m$."
+        },
+        "pilihan": {
+          "A": "$n = \\frac{3m + 1}{3}$",
+          "B": "$n = \\frac{3m - 1}{3}$",
+          "C": "$n = \\frac{3m + 1}{1 + 2m}$",
+          "D": "$n = \\frac{3m - 1}{1 + 2m}$"
+        }
+      },
+      {
+        "nombor": 8,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Diberi bahawa $2m + 5 = 7(1 - m)$. Cari nilai $m$.",
+          "en": "It is given that $2m + 5 = 7(1 - m)$. Find the value of $m$."
+        },
+        "pilihan": {
+          "A": "$\\frac{12}{5}$",
+          "B": "$\\frac{2}{5}$",
+          "C": "$\\frac{2}{9}$",
+          "D": "$\\frac{12}{9}$"
+        }
+      },
+      {
+        "nombor": 9,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Selesaikan ketaksamaan linear $y - 6 < 2(2y + 3)$.",
+          "en": "Solve the linear inequality $y - 6 < 2(2y + 3)$."
+        },
+        "pilihan": {
+          "A": "$y > 1$",
+          "B": "$y > 0$",
+          "C": "$y > -3$",
+          "D": "$y > -4$"
+        }
+      },
+      {
+        "nombor": 10,
+        "halaman": 38,
+        "soalan": {
+          "bm": "Selesaikan:\n$-3x + 5 \\leqslant 6 + x$",
+          "en": "Solve:\n$-3x + 5 \\leqslant 6 + x$"
+        },
+        "pilihan": {
+          "A": "$x \\geqslant -\\frac{1}{4}$",
+          "B": "$x \\leqslant \\frac{1}{4}$",
+          "C": "$x \\geqslant -\\frac{1}{2}$",
+          "D": "$x \\leqslant \\frac{1}{2}$"
+        }
+      },
+      {
+        "nombor": 11,
+        "halaman": 39,
+        "soalan": {
+          "bm": "Jisim sebuah motosikal ialah 120 kg dan pecutan motosikal itu ialah $6.5\\text{ m s}^{-2}$. Diberi jisim, $j$ berubah secara songsang dengan pecutan, $p$. Ungkapkan $j$ dalam sebutan $p$.",
+          "en": "The mass of a motorcycle is 120 kg and the acceleration of the motorcycle is $6.5\\text{ m s}^{-2}$. Given the mass, $j$ varies inversely with the acceleration, $p$. Express $j$ in terms of $p$."
+        },
+        "pilihan": {
+          "A": "$j = \\frac{240}{13}p$",
+          "B": "$p = \\frac{240}{13}j$",
+          "C": "$j = \\frac{780}{p}$",
+          "D": "$p = \\frac{780}{j}$"
+        }
+      },
+      {
+        "nombor": 12,
+        "halaman": 39,
+        "soalan": {
+          "bm": "Diberi bahawa $p$ berubah secara langsung dengan punca kuasa dua $w$. Antara jadual berikut, yang manakah mewakili hubungan antara $p$ dan $w$?",
+          "en": "It is given that $p$ varies directly with the square root of $w$. Which of the following table, represents the relationship between $p$ and $w$?"
+        },
+        "pilihan": {
+          "A": {
+            "w": [9, 16, 25, 36],
+            "p": [4, 3, 5, 6]
+          },
+          "B": {
+            "w": [9, 16, 25, 36],
+            "p": [3, 4, 5, 6]
+          },
+          "C": {
+            "w": [9, 16, 25, 36],
+            "p": [3, 5, 6, 4]
+          },
+          "D": {
+            "w": [9, 16, 25, 36],
+            "p": [4, 6, 5, 3]
+          }
+        }
+      },
+      {
+        "nombor": 13,
+        "halaman": 39,
+        "soalan": {
+          "bm": "$\\begin{bmatrix} -7 & 4 \\\\ 0 & 8 \\end{bmatrix} + 3\\begin{bmatrix} 2 & 6 \\\\ 1 & -1 \\end{bmatrix} =$",
+          "en": "$\\begin{bmatrix} -7 & 4 \\\\ 0 & 8 \\end{bmatrix} + 3\\begin{bmatrix} 2 & 6 \\\\ 1 & -1 \\end{bmatrix} =$"
+        },
+        "pilihan": {
+          "A": "$\\begin{bmatrix} -1 & 10 \\\\ 1 & 7 \\end{bmatrix}$",
+          "B": "$\\begin{bmatrix} -1 & 10 \\\\ 3 & 7 \\end{bmatrix}$",
+          "C": "$\\begin{bmatrix} -1 & 22 \\\\ 3 & 5 \\end{bmatrix}$",
+          "D": "$\\begin{bmatrix} -1 & 22 \\\\ 1 & 7 \\end{bmatrix}$"
+        }
+      },
+      {
+        "nombor": 14,
+        "halaman": 39,
+        "soalan": {
+          "bm": "Dalam Rajah 2, $PQRST$ ialah sebuah pentagon dan $UVS$ ialah sebuah segi tiga sama kaki. $VTP$ ialah garis lurus. Cari nilai $x + y$.",
+          "en": "In Diagram 2, $PQRST$ is a pentagon and $UVS$ is an isosceles triangle. $VTP$ is a straight line. Find the value of $x + y$."
+        },
+        "rajah": {
+          "label": "Rajah 2 / Diagram 2",
+          "jenis": "geometri_poligon",
+          "penerangan": "Pentagon PQRST bersambung dengan segi tiga sama kaki UVS (UV = VS) yang berkongsi bucu S; garis lurus VTP memotong garis US di T. Sudut yang dilabel: ∠VUS = 25°, ∠VTS = 30°, ∠QRS = 100°, ∠PQR = y°, dan ∠TSR = x°."
+        },
+        "pilihan": {
+          "A": "225",
+          "B": "235",
+          "C": "250",
+          "D": "260"
+        }
+      },
+      {
+        "nombor": 15,
+        "halaman": 39,
+        "soalan": {
+          "bm": "Dalam Rajah 3, $PQRS$ ialah sebuah segi empat sama bersisi 10 cm. Diberi bahawa $QM = \\frac{1}{4}MR$. Cari $\\tan x^\\circ$.",
+          "en": "In Diagram 3, $PQRS$ is a square with sides of 10 cm. It is given that $QM = \\frac{1}{4}MR$. Find $\\tan x^\\circ$."
+        },
+        "rajah": {
+          "label": "Rajah 3 / Diagram 3",
+          "jenis": "trigonometri",
+          "penerangan": "Segi empat sama PQRS (bucu P kiri atas, S kanan atas, R kanan bawah, Q kiri bawah). Titik M terletak pada sisi QR dan titik N terletak pada sisi SR dengan SN = 4 cm. Garis MN disambungkan dan ∠QMN = x°."
+        },
+        "pilihan": {
+          "A": "$-\\frac{2}{3}$",
+          "B": "$-\\frac{3}{4}$",
+          "C": "$-\\frac{4}{3}$",
+          "D": "$-\\frac{3}{2}$"
+        }
+      },
+      {
+        "nombor": 16,
+        "halaman": 40,
+        "soalan": {
+          "bm": "Rajah 4 menunjukkan sebuah bulatan $PQM$ dengan pusat $O$. $LMN$ ialah tangen kepada bulatan di $M$ dan $LPO$ ialah garis lurus. Cari nilai bagi $x$.",
+          "en": "Diagram 4 shows a circle $PQM$ with centre $O$. $LMN$ is the tangent to the circle at $M$ and $LPO$ is a straight line. Find the value of $x$."
+        },
+        "rajah": {
+          "label": "Rajah 4 / Diagram 4",
+          "jenis": "bulatan_tangen",
+          "penerangan": "Bulatan PQM berpusat O dengan garis tangen LMN di M. Garis lurus LPO bertemu tangen di L dengan ∠OLM = x°. Titik Q pada lilitan disambung ke P dan M dengan ∠PQM = 34°, dan jejari OM dilukis."
+        },
+        "pilihan": {
+          "A": "17",
+          "B": "22",
+          "C": "56",
+          "D": "68"
+        }
+      },
+      {
+        "nombor": 17,
+        "halaman": 40,
+        "soalan": {
+          "bm": "Antara berikut, yang manakah mewakili suatu teselasi?",
+          "en": "Which of the following represents a tessellation?"
+        },
+        "pilihan": {
+          "A": "Grid 4×4 petak dengan garis pepenjuru dan titik hitam tidak simetri/tidak sekata di dalam beberapa petak.",
+          "B": "Grid 4×4 petak dengan corak berulang sekata (setiap lajur dan baris mempunyai corak garis pepenjuru yang sama dan titik hitam pada kedudukan berulang yang seragam).",
+          "C": "Grid 4×4 petak dengan garis pepenjuru berselang-seli tetapi susunan titik hitam tidak seragam.",
+          "D": "Grid 4×4 petak dengan garis pepenjuru tetapi kedudukan titik hitam bercampur dan tidak membentuk pola berulang sekata."
+        }
+      },
+      {
+        "nombor": 18,
+        "halaman": 40,
+        "soalan": {
+          "bm": "Rajah 5 ialah gambar rajah Venn yang menunjukkan set $P$, set $Q$ dan set $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$. Antara rantau A, B, C dan D, yang manakah mewakili set $P' \\cap Q' \\cap R$?",
+          "en": "Diagram 5 is a Venn diagram which shows sets $P$, $Q$ and $R$ such that the universal set, $\\xi = P \\cup Q \\cup R$. Which of the region A, B, C or D, represents the set $P' \\cap Q' \\cap R$?"
+        },
+        "rajah": {
+          "label": "Rajah 5 / Diagram 5",
+          "jenis": "gambar_rajah_venn",
+          "penerangan": "Segi tiga P bertindih dengan segi empat sama R, manakala bulatan Q terletak sepenuhnya di dalam R (tidak bertindih dengan P). Rantau A: dalam P di luar R; Rantau B: P ∩ R di luar Q; Rantau C: dalam R di luar P dan Q; Rantau D: dalam Q."
+        },
+        "pilihan": {
+          "A": "Rantau A",
+          "B": "Rantau B",
+          "C": "Rantau C",
+          "D": "Rantau D"
+        }
+      },
+      {
+        "nombor": 19,
+        "halaman": 40,
+        "soalan": {
+          "bm": "Cikgu Anita telah menimbang beg sekolah yang dibawa oleh Ali, Ben, Cindy, Daud dan Emrey. Jisim beg mereka masing-masing ialah 2.3 kg, 4.5 kg, 5.7 kg, 5.7 kg dan 3.8 kg. Hitung min.",
+          "en": "Cikgu Anita has weighed the school bags brought by Ali, Ben, Cindy, Daud and Emrey. The mass of their bags are 2.3 kg, 4.5 kg, 5.7 kg, 5.7 kg and 3.8 kg respectively. Calculate the mean."
+        },
+        "pilihan": {
+          "A": "4.4",
+          "B": "4.5",
+          "C": "5.5",
+          "D": "5.7"
+        }
+      },
+      {
+        "nombor": 20,
+        "halaman": [40, 41],
+        "soalan": {
+          "bm": "Rajah 6 menunjukkan jualan cendol dan susu soya dalam masa lima hari. Jumlah jualan cendol dan susu soya dalam lima hari ialah RM834. Harga sebungkus susu soya ialah RM1.20. Berapakah harga, dalam RM, sebungkus cendol?",
+          "en": "Diagram 6 shows the sales of cendol and soy milk in five days. The total sales of cendol and soy milk in five days is RM834. The price of a packet of soy milk is RM1.20. What is the price, in RM, of a packet of cendol?"
+        },
+        "rajah": {
+          "label": "Rajah 6 / Diagram 6",
+          "jenis": "graf_garis",
+          "paksi_x": "Hari / Day (Isnin/Monday, Selasa/Tuesday, Rabu/Wednesday, Khamis/Thursday, Jumaat/Friday)",
+          "paksi_y": "Bilangan bungkusan / Number of packet (0 hingga 80)",
+          "siri": [
             {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Darabkan $80\\%$ dengan nilai boleh insurans $\\text{RM}400\\,000$",
-              "expression": "$0.8 \\times 400\\,000$"
+              "nama": "Cendol / Cendol",
+              "penerangan": "Garis atas merentasi lima hari (Isnin hingga Jumaat)."
             },
             {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Jumlah insurans yang harus dibeli",
-              "expression": "$\\text{RM}320\\,000$"
+              "nama": "Susu soya / Soy milk",
+              "penerangan": "Garis bawah merentasi lima hari (Isnin hingga Jumaat)."
             }
           ]
         },
-        {
-          "label": "(b)",
-          "text": "Hitung bayaran pampasan yang diterima oleh Encik Hakim bagi kerugian $\\text{RM}40\\,000$.",
-          "marks": 3,
-          "marking_scheme": [
+        "pilihan": {
+          "A": "1.55",
+          "B": "1.80",
+          "C": "1.95",
+          "D": "2.00"
+        }
+      },
+      {
+        "nombor": 21,
+        "halaman": 41,
+        "soalan": {
+          "bm": "Permudahkan:\n$m^3 \\times n \\times p^7 \\times m^3 \\times n^{-2} \\times p^3$",
+          "en": "Simplify:\n$m^3 \\times n \\times p^7 \\times m^3 \\times n^{-2} \\times p^3$"
+        },
+        "pilihan": {
+          "A": "$\\frac{m^6 \\times p^{10}}{n}$",
+          "B": "$\\frac{m^6 \\times p^{10}}{n^2}$",
+          "C": "$\\frac{m^9 \\times p^{21}}{n}$",
+          "D": "$\\frac{m^9 \\times p^{21}}{n^2}$"
+        }
+      },
+      {
+        "nombor": 22,
+        "halaman": 41,
+        "soalan": {
+          "bm": "Diberi suatu persamaan ialah $y = ax^n - x + c$ dengan keadaan $a = 0$ dan $c = 3$. Tentukan kecerunan dan pintasan-$y$ bagi persamaan itu.",
+          "en": "Given an equation is $y = ax^n - x + c$ such that $a = 0$ and $c = 3$. Determine the gradient and the $y$-intercept of the equation."
+        },
+        "pilihan": {
+          "A": {
+            "kecerunan": "-1",
+            "pintasan_y": "-3"
+          },
+          "B": {
+            "kecerunan": "-1",
+            "pintasan_y": "3"
+          },
+          "C": {
+            "kecerunan": "1",
+            "pintasan_y": "-3"
+          },
+          "D": {
+            "kecerunan": "1",
+            "pintasan_y": "3"
+          }
+        }
+      },
+      {
+        "nombor": 23,
+        "halaman": 41,
+        "soalan": {
+          "bm": "Rajah 7 menunjukkan graf laju-masa motosikal Jamal untuk tempoh 45 minit. Nyatakan laju seragam, dalam $\\text{km j}^{-1}$, motosikal itu.",
+          "en": "Diagram 7 shows a speed-time graph of Jamal's motorcycle for a period of 45 minutes. State the uniform speed, in $\\text{km h}^{-1}$, of the motorcycle."
+        },
+        "rajah": {
+          "label": "Rajah 7 / Diagram 7",
+          "jenis": "graf_laju_masa",
+          "paksi_x": "Masa (minit) / Time (minute)",
+          "paksi_y": "Laju (km j⁻¹) / Speed (km h⁻¹)",
+          "titik": [
+            [0, 20],
+            [10, 60],
+            [40, 60],
+            [45, 90]
+          ]
+        },
+        "pilihan": {
+          "A": "90",
+          "B": "60",
+          "C": "40",
+          "D": "30"
+        }
+      },
+      {
+        "nombor": 24,
+        "halaman": 41,
+        "soalan": {
+          "bm": "Antara rantau berikut, yang manakah memuaskan ketaksamaan linear $y \\geqslant 2x + 4$?",
+          "en": "Which of the following region satisfies the linear inequality $y \\geqslant 2x + 4$?"
+        },
+        "pilihan": {
+          "A": "Garis padu $y = 2x + 4$ (pintasan-$y$ pada 4, pintasan-$x$ pada -2) dengan rantau berlorek di sebelah atas/kiri garis.",
+          "B": "Garis sempang $y = 2x + 4$ (pintasan-$y$ pada 4, pintasan-$x$ pada -2) dengan rantau berlorek di sebelah atas/kiri garis.",
+          "C": "Garis padu $y = 2x + 4$ (pintasan-$y$ pada 4, pintasan-$x$ pada -2) dengan rantau berlorek di sebelah bawah/kanan garis.",
+          "D": "Garis sempang $y = 2x + 4$ (pintasan-$y$ pada 4, pintasan-$x$ pada -2) dengan rantau berlorek di sebelah bawah/kanan garis."
+        }
+      },
+      {
+        "nombor": 25,
+        "halaman": 41,
+        "soalan": {
+          "bm": "Diberi $M$ ialah matriks $2 \\times 2$ dan $M^{-1} = \\frac{1}{10(1) - q(-3)}\\begin{pmatrix} p & 3 \\\\ 2 & 10 \\end{pmatrix}$. Tentukan nilai bagi $p$ dan $q$.",
+          "en": "Given that $M$ is a $2 \\times 2$ matrix and $M^{-1} = \\frac{1}{10(1) - q(-3)}\\begin{pmatrix} p & 3 \\\\ 2 & 10 \\end{pmatrix}$. Determine the value of $p$ and of $q$."
+        },
+        "pilihan": {
+          "A": "$p = 1, q = -2$",
+          "B": "$p = 1, q = 2$",
+          "C": "$p = 10, q = -2$",
+          "D": "$p = 10, q = 2$"
+        }
+      },
+      {
+        "nombor": 26,
+        "halaman": 42,
+        "soalan": {
+          "bm": "Tempoh ayunan, $T$ bagi sebuah bandul ringkas berubah secara langsung dengan punca kuasa dua panjang bandul, $L$. Diberi bahawa $T = 3\\text{ s}$ apabila $L = 36\\text{ cm}$. Ungkapkan $T$ dalam sebutan $L$.",
+          "en": "The duration, $T$ of a pendulum swing varies directly with the square root of the length of the pendulum, $L$. It is given that $T = 3\\text{ s}$ when $L = 36\\text{ cm}$. Express $T$ in terms of $L$."
+        },
+        "pilihan": {
+          "A": "$T = \\frac{18}{\\sqrt{L}}$",
+          "B": "$T = \\frac{2}{\\sqrt{L}}$",
+          "C": "$T = \\frac{\\sqrt{L}}{2}$",
+          "D": "$T = \\frac{\\sqrt{L}}{4}$"
+        }
+      },
+      {
+        "nombor": 27,
+        "halaman": 42,
+        "soalan": {
+          "bm": "Rajah 8 menunjukkan sebuah segi tiga bersudut tegak $XYZ$. Diberi bahawa $\\tan \\theta = \\frac{5}{12}$, hitung panjang, dalam cm, $YZ$.",
+          "en": "Diagram 8 shows a right angled triangle $XYZ$. It is given that $\\tan \\theta = \\frac{5}{12}$, calculate the length, in cm, of $YZ$."
+        },
+        "rajah": {
+          "label": "Rajah 8 / Diagram 8",
+          "jenis": "segi_tiga_bersudut_tegak",
+          "penerangan": "Segi tiga bersudut tegak XYZ dengan sudut tegak di Y, hipotenus XZ = 26 cm, dan ∠XZY = θ."
+        },
+        "pilihan": {
+          "A": "10",
+          "B": "12",
+          "C": "13",
+          "D": "24"
+        }
+      },
+      {
+        "nombor": 28,
+        "halaman": 42,
+        "soalan": {
+          "bm": "Rajah 9 menunjukkan suatu bulatan berpusat $O$. Garis lurus $PQR$ ialah tangen kepada bulatan di $Q$ dan $PST$ ialah garis lurus. Hitung nilai $x$.",
+          "en": "Diagram 9 shows a circle with centre $O$. The straight line $PQR$ is the tangent to the circle at $Q$ and $PST$ is a straight line. Calculate the value of $x$."
+        },
+        "rajah": {
+          "label": "Rajah 9 / Diagram 9",
+          "jenis": "bulatan_tangen",
+          "penerangan": "Bulatan berpusat O dengan garis tangen PQR di Q dan garis lurus PST memotong bulatan di S. Titik U pada lilitan disambung ke Q dan S. Sudut yang dilabel: ∠QPS = x°, ∠OQU = 20°, ∠QUS = 52°, dan ∠OSU = 60°."
+        },
+        "pilihan": {
+          "A": "46",
+          "B": "58",
+          "C": "66",
+          "D": "76"
+        }
+      },
+      {
+        "nombor": 29,
+        "halaman": 42,
+        "soalan": {
+          "bm": "Dalam Rajah 10, $P'Q'R'S'$ ialah suatu lukisan berskala bagi sekeping papan lapis yang berbentuk segi empat tepat, dilukis dengan skala $1 : 8$. Luas papan lapis itu ialah $4\\,000\\text{ cm}^2$. Hitung perimeter, dalam cm, papan lapis tersebut.",
+          "en": "In Diagram 10, $P'Q'R'S'$ is a scaled drawing for a piece of plywood in the shape of a rectangle, drawn with the scale $1 : 8$. The area of the plywood is $4\\,000\\text{ cm}^2$. Calculate the perimeter, in cm, of the plywood."
+        },
+        "rajah": {
+          "label": "Rajah 10 / Diagram 10",
+          "jenis": "lukisan_berskala",
+          "penerangan": "Segi empat tepat P'Q'R'S' (Lukisan berskala / Scaled drawing) dengan panjang S'R' = 10 cm, dan segi empat tepat PQRS (Papan lapis / Plywood) yang lebih besar."
+        },
+        "pilihan": {
+          "A": "360",
+          "B": "260",
+          "C": "200",
+          "D": "130"
+        }
+      },
+      {
+        "nombor": 30,
+        "halaman": 42,
+        "soalan": {
+          "bm": "Rajah 11 menunjukkan sebuah segi empat tepat $JKLM$. Terdapat tiga sukuan bulatan yang masing-masing berpusat di $J$, $M$ dan $L$. Antara titik A, B, C dan D berikut, yang manakah mempunyai jarak kurang daripada 4 cm dari setiap titik $J$, titik $M$ dan titik $L$?",
+          "en": "Diagram 11 shows a rectangle $JKLM$. There are three sectors of circle centre at $J$, $M$ and $L$ respectively. Which of the following points A, B, C or D, is less than 4 cm from each of the points $J$, $M$ and $L$?"
+        },
+        "rajah": {
+          "label": "Rajah 11 / Diagram 11",
+          "jenis": "lokus",
+          "penerangan": "Segi empat tepat JKLM dengan panjang JK = 6 cm dan lebar KL = 4 cm. Tiga lengkok sukuan bulatan berjejari 4 cm berpusat di J, M dan L dilukis di dalam JKLM. Titik A berada di luar sukuan berpusat M, titik B berada di dalam persilangan ketiga-tiga sukuan, titik C berada di luar sukuan berpusat L, dan titik D berada di luar sukuan berpusat J."
+        },
+        "pilihan": {
+          "A": "Titik A",
+          "B": "Titik B",
+          "C": "Titik C",
+          "D": "Titik D"
+        }
+      },
+      {
+        "nombor": 31,
+        "halaman": [42, 43],
+        "soalan": {
+          "bm": "Rajah 12 menunjukkan set $P$, set $Q$ dan set $R$. Antara berikut, yang manakah mewakili rantau berlorek?",
+          "en": "Diagram 12 shows sets $P$, $Q$ and $R$. Which of the following represents the shaded region?"
+        },
+        "rajah": {
+          "label": "Rajah 12 / Diagram 12",
+          "jenis": "gambar_rajah_venn",
+          "penerangan": "Set semesta ξ mengandungi set P dan set Q yang bersilang, serta set R yang berada di dalam Q (tidak bersilang dengan P). Rantau berlorek ialah persilangan P dan Q (P ∩ Q) serta seluruh set R."
+        },
+        "pilihan": {
+          "A": "$(P \\cap Q) \\cap R$",
+          "B": "$(P \\cup Q) \\cup R$",
+          "C": "$(P \\cap Q) \\cup R$",
+          "D": "$(P \\cup Q) \\cap R$"
+        }
+      },
+      {
+        "nombor": 32,
+        "halaman": 43,
+        "soalan": {
+          "bm": "Rajah 13 menunjukkan tinggi, dalam cm, bagi sekumpulan pemain futsal di sebuah sekolah. Diberi nilai $x$ adalah lebih besar daripada mod. Tentukan nilai $x$.",
+          "en": "Diagram 13 shows the height, in cm, for a group of futsal players in a school. Given that the value of $x$ is greater than the mode. Determine the value of $x$."
+        },
+        "rajah": {
+          "label": "Rajah 13 / Diagram 13",
+          "jenis": "jadual_data",
+          "data": [
+            [170, 158, 170, 169, 142, 170],
+            [171, 169, 165, "x", 172, 150],
+            [153, 165, 168, 163, 158, 149]
+          ]
+        },
+        "pilihan": {
+          "A": "168",
+          "B": "169",
+          "C": "170",
+          "D": "171"
+        }
+      },
+      {
+        "nombor": 33,
+        "halaman": 43,
+        "soalan": {
+          "bm": "Puan Mary bercadang untuk menyimpan RM10 000 pada awal tahun di sebuah institusi kewangan. Institusi kewangan tersebut telah menawarkan kadar faedah 5% setahun untuk simpanan tetap. Berapakah jumlah faedah yang akan diterima oleh Puan Mary selama 2 tahun jika faedah dikompaun setiap 3 bulan.",
+          "en": "Puan Mary is planning to deposit RM10 000 at the beginning of the year at a finance institution. The finance institution has offered an interest of 5% per annum for a fixed deposit. How much is the total interest will be received by Puan Mary for 2 years if compounded for every 3 months."
+        },
+        "pilihan": {
+          "A": "RM1 044.86",
+          "B": "RM1 042.60",
+          "C": "RM861.58",
+          "D": "RM773.83"
+        }
+      },
+      {
+        "nombor": 34,
+        "halaman": 43,
+        "soalan": {
+          "bm": "Rajah 14 menunjukkan dua skim pinjaman peribadi. Tentukan skim pinjaman yang akan dipilih oleh Encik Fredy dengan perbezaan jumlah faedah antara dua skim tersebut yang lebih menjimatkan bagi Encik Fredy?",
+          "en": "Diagram 14 shows two personal loan schemes. Determine the loan scheme that will be chosen by Encik Fredy with the difference in total interest of those two schemes with better saving option for Encik Fredy?"
+        },
+        "rajah": {
+          "label": "Rajah 14 / Diagram 14",
+          "jenis": "perbandingan_skim",
+          "skim": [
             {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gunakan rumus ko-insurans: $\\frac{\\text{Insurans dibeli}}{\\text{Insurans harus dibeli}} \\times \\text{Kerugian} - \\text{Deduktibel}$",
-              "expression": "$\\frac{240\\,000}{320\\,000} \\times 40\\,000 - 3\\,000$"
+              "nama_bm": "Skim pinjaman emas",
+              "nama_en": "Gold loan scheme",
+              "butiran": [
+                {
+                  "bm": "1. Pinjaman : RM10 000",
+                  "en": "1. Loan : RM10 000"
+                },
+                {
+                  "bm": "2. Kadar faedah sama rata : 6%",
+                  "en": "2. Flat interest rate : 6%"
+                },
+                {
+                  "bm": "3. Tempoh bayaran balik : 7 tahun",
+                  "en": "3. Repayment period : 7 years"
+                }
+              ]
             },
             {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Bayaran pampasan bersih",
-              "expression": "$\\text{RM}27\\,000$"
+              "nama_bm": "Skim pinjaman premium",
+              "nama_en": "Premium loan scheme",
+              "butiran": [
+                {
+                  "bm": "1. Pinjaman : RM10 000",
+                  "en": "1. Loan : RM10 000"
+                },
+                {
+                  "bm": "2. Kadar faedah atas baki : 6%",
+                  "en": "2. Reducing balance interest rate : 6%"
+                },
+                {
+                  "bm": "3. Tempoh bayaran balik : 7 tahun",
+                  "en": "3. Repayment period : 7 years"
+                },
+                {
+                  "bm": "4. Ansuran bulanan : RM150",
+                  "en": "4. Monthly installment : RM150"
+                }
+              ]
             }
           ]
+        },
+        "pilihan": {
+          "A": {
+            "skim_pinjaman": "Emas / Gold",
+            "penjimatan": "RM3 150"
+          },
+          "B": {
+            "skim_pinjaman": "Emas / Gold",
+            "penjimatan": "RM1 600"
+          },
+          "C": {
+            "skim_pinjaman": "Premium / Premium",
+            "penjimatan": "RM3 150"
+          },
+          "D": {
+            "skim_pinjaman": "Premium / Premium",
+            "penjimatan": "RM1 600"
+          }
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 5,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "(a) $80\\% \\times \\text{RM}400\\,000$",
-          "expression": "$0.8 \\times 400\\,000$"
+      },
+      {
+        "nombor": 35,
+        "halaman": 43,
+        "soalan": {
+          "bm": "Terdapat enam buah hamper telah disediakan untuk dijadikan hadiah. Kos hamper yang pertama bernilai RM30. Nilai kos hamper yang berikutnya adalah dua kali nilai kos hamper sebelumnya. Sebanyak 6 buah hamper telah disediakan. Berapakah kos keseluruhan hamper-hamper tersebut?",
+          "en": "There are six hampers prepared as gifts. The first hamper costs RM30. The cost value of the following hamper is two times the previous hamper. A total of 6 hampers have been prepared. How much is the total cost for the whole hampers?"
         },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "(a) Jumlah insurans yang harus dibeli",
-          "expression": "$\\text{RM}320\\,000$"
-        },
-        {
-          "step": 3,
-          "mark_type": "K1",
-          "description": "(b) Kira pampasan berkadar: $\\frac{240\\,000}{320\\,000} \\times 40\\,000 = \\text{RM}30\\,000$",
-          "expression": "$\\text{RM}30\\,000 - \\text{RM}3\\,000$"
-        },
-        {
-          "step": 4,
-          "mark_type": "N1",
-          "description": "(b) Tolak deduktibel $\\text{RM}3\\,000$ untuk pampasan akhir",
-          "expression": "$\\text{RM}27\\,000$"
+        "pilihan": {
+          "A": "RM1 920",
+          "B": "RM1 890",
+          "C": "RM960",
+          "D": "RM930"
         }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Kerana jumlah insurans dibeli ($\\text{RM}240\\,000$) kurang daripada yang harus dibeli ($\\text{RM}320\\,000$), penalti ko-insurans dikenakan sebelum menolak deduktibel",
-        "common_mistake": "Pelajar menolak deduktibel terlebih dahulu sebelum mendarab nisbah ko-insurans."
+      },
+      {
+        "nombor": 36,
+        "halaman": 43,
+        "soalan": {
+          "bm": "Rajah 15 menunjukkan graf bagi $y = \\sin x$. Diberi $\\sin \\theta = \\sin 212^\\circ = -m$, tentukan nilai $\\theta$.",
+          "en": "Diagram 15 shows a graph of $y = \\sin x$. Given $\\sin \\theta = \\sin 212^\\circ = -m$, determine the value of $\\theta$."
+        },
+        "rajah": {
+          "label": "Rajah 15 / Diagram 15",
+          "jenis": "graf_trigonometri",
+          "penerangan": "Graf y = sin x dari x = 0° hingga x = 360° (julat y dari -1 ke 1). Pada y = -m, nilai x yang ditanda ialah 212° dan θ (di antara 270° dan 360°)."
+        },
+        "pilihan": {
+          "A": "328°",
+          "B": "302°",
+          "C": "244°",
+          "D": "238°"
+        }
+      },
+      {
+        "nombor": 37,
+        "halaman": 44,
+        "soalan": {
+          "bm": "Sebuah gerai makanan hanya menjual rojak dan mi goreng. Satu soal selidik telah dilakukan ke atas 50 orang pelanggan mengenai makanan kegemaran mereka. Keputusan soal selidik menunjukkan 35 orang pelanggan suka rojak, 22 orang pelanggan suka mi goreng dan 12 orang pelanggan suka kedua-dua jenis makanan tersebut. Hitung bilangan pelanggan yang suka satu jenis makanan sahaja.",
+          "en": "A food stall only sells rojak and fried noodle. A survey was carried out on 50 customers about their favourite food. The result of the survey showed that 35 customers like rojak, 22 customers like fried noodle and 12 customers like both types of food. Calculate the number of customers who like one type of food only."
+        },
+        "pilihan": {
+          "A": "38",
+          "B": "33",
+          "C": "23",
+          "D": "10"
+        }
+      },
+      {
+        "nombor": 38,
+        "halaman": 44,
+        "soalan": {
+          "bm": "Rajah 16 menunjukkan lima titik dilukis pada suatu satah Cartes. Diberi bahawa titik $P'$ ialah imej bagi titik $P$ di bawah suatu translasi $\\begin{pmatrix} 5 \\\\ -2 \\end{pmatrix}$. Antara titik A, B, C dan D, yang manakah ialah titik $P'$?",
+          "en": "Diagram 16 shows five points drawn on a Cartesian plane. It is given that point $P'$ is the image of point $P$ under a translation $\\begin{pmatrix} 5 \\\\ -2 \\end{pmatrix}$. Which of the points A, B, C or D is the point $P$?"
+        },
+        "rajah": {
+          "label": "Rajah 16 / Diagram 16",
+          "jenis": "satah_cartes",
+          "koordinat": {
+            "P": [7, 5],
+            "A": [12, 7],
+            "B": [12, 3],
+            "C": [2, 3],
+            "D": [2, 7]
+          }
+        },
+        "pilihan": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        },
+        "catatan": "Pada versi bahasa Inggeris tercatat 'is the point P?' (merujuk kepada titik P')."
+      },
+      {
+        "nombor": 39,
+        "halaman": 44,
+        "soalan": {
+          "bm": "Antara peristiwa bergabung berikut, yang manakah peristiwa bersandar?",
+          "en": "Which of the following combined event is a dependant event?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Dua keping syiling dilambung serentak. Peristiwa untuk mendapat angka dan gambar.",
+            "en": "Two coins are tossed simultaneously. The event to get number and image."
+          },
+          "B": {
+            "bm": "Dua biji dadu dilambung serentak. Peristiwa untuk mendapat nombor genap dari kedua-dua dadu tersebut.",
+            "en": "Two dices are tossed simultaneously. The event to get even numbers from the two dices."
+          },
+          "C": {
+            "bm": "Sebuah roda putar mempunyai sektor nombor dan sektor huruf. Peristiwa jarum putaran roda berhenti pada sektor huruf dua kali berturut-turut.",
+            "en": "A rotating wheel has sectors of numbers and sectors of alphabets. The event to get the wheel needle stops at the same alphabet sectors twice consecutively."
+          },
+          "D": {
+            "bm": "Sebuah bakul mengandungi 10 biji oren dan 4 biji daripadanya adalah masam. Peristiwa untuk mendapat dua biji oren yang manis yang dipilih satu persatu tanpa dikembalikan.",
+            "en": "A basket contains 10 oranges and 4 of them are sour. The event to get two sweet oranges one by one without being returned."
+          }
+        }
+      },
+      {
+        "nombor": 40,
+        "halaman": 44,
+        "soalan": {
+          "bm": "Pelepasan cukai individu yang dibenarkan oleh pihak Lembaga Hasil Dalam Negeri (LHDN) meliputi:",
+          "en": "The individual tax rebate allowed by the Inland Revenue Board (IRB) consists of:"
+        },
+        "pernyataan": [
+          {
+            "label": "I",
+            "bm": "Perbelanjaan perubatan ibu bapa",
+            "en": "Medical expenses for parents"
+          },
+          {
+            "label": "II",
+            "bm": "Yuran pendidikan anak-anak",
+            "en": "Children education fee"
+          },
+          {
+            "label": "III",
+            "bm": "Pembelian komputer peribadi",
+            "en": "Personal computer purchases"
+          },
+          {
+            "label": "IV",
+            "bm": "Caruman kepada Kumpulan Wang Simpanan Pekerja (KWSP)",
+            "en": "Contributions to Employee Public Fund (EPF)"
+          }
+        ],
+        "pilihan": {
+          "A": {
+            "bm": "I, II dan III",
+            "en": "I, II or III"
+          },
+          "B": {
+            "bm": "I, II dan IV",
+            "en": "I, II or IV"
+          },
+          "C": {
+            "bm": "I, III dan IV",
+            "en": "I, III or IV"
+          },
+          "D": {
+            "bm": "II, III dan IV",
+            "en": "II, III or IV"
+          }
+        }
       }
-    }
+    ]
   },
   {
-    "question_id": "2023_MAT_P1_Q02",
-    "metadata": {
-      "year": 2023,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Kebarangkalian Peristiwa Bergabung",
-      "subtopic": "Peristiwa Tidak Bersandar",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Sebuah kotak mengandungi $4$ biji guli merah dan $6$ biji guli biru. Dua biji guli dipilih secara rawak satu demi satu **dengan pemulangan**. Hitung kebarangkalian bahawa kedua-dua guli yang dipilih berwarna merah.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$\\frac{4}{25}$" },
-        { "label": "B", "text": "$\\frac{2}{15}$" },
-        { "label": "C", "text": "$\\frac{8}{25}$" },
-        { "label": "D", "text": "$\\frac{2}{5}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Kebarangkalian guli merah pada setiap cabutan ialah $\\frac{4}{10} = \\frac{2}{5}$. Darabkan $\\frac{2}{5} \\times \\frac{2}{5}$",
-          "expression": "$\\frac{2}{5} \\times \\frac{2}{5}$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Kebarangkalian kedua-dua merah",
-          "expression": "$\\frac{4}{25}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Dengan pemulangan bermaksud jumlah guli kekal $10$ pada cabutan kedua",
-        "common_mistake": "Pelajar mengira tanpa pemulangan ($\\frac{4}{10} \\times \\frac{3}{9} = \\frac{2}{15}$) walaupun soalan menyatakan 'dengan pemulangan'."
-      }
-    }
-  },
-  {
-    "question_id": "2023_MAT_P2_Q04",
-    "metadata": {
-      "year": 2023,
-      "subject": "Matematik",
-      "subject_code": "1449",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 4,
-      "topic": "Bulatan",
-      "subtopic": "Panjang Lengkok dan Luas Sektor",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Sebuah sektor bulatan berpusat $O$ mempunyai jejari $14\\text{ cm}$ dan sudut pada pusat $90^\\circ$. (Guna $\\pi = \\frac{22}{7}$)",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Hitung panjang lengkok sektor tersebut dalam $\\text{cm}$.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gantikan dalam rumus panjang lengkok $\\frac{\\theta}{360^\\circ} \\times 2\\pi j$",
-              "expression": "$\\frac{90}{360} \\times 2 \\times \\frac{22}{7} \\times 14$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Panjang lengkok sektor",
-              "expression": "$22\\text{ cm}$"
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2022,
+    "sesi": "September (SPMU)",
+    "mata_pelajaran": "Matematik",
+    "kod_kertas": "1449/2",
+    "kertas": "Kertas 2",
+    "masa": "2 jam 30 minit",
+    "pihak_berkuasa": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+    "jumlah_halaman_bercetak": 35,
+    "jumlah_halaman_tidak_bercetak": 1,
+    "nota_penerbit": "Bilangan halaman dalam buku ini telah diubah suai",
+    "halaman_sumber": "46–70",
+    "arahan_am": [
+      "Tulis nombor kad pengenalan dan angka giliran anda pada ruang yang disediakan.",
+      "Kertas peperiksaan ini mengandungi tiga bahagian: Bahagian A, Bahagian B dan Bahagian C.",
+      "Jawapan hendaklah ditulis pada ruang jawapan yang disediakan di dalam kertas peperiksaan ini.",
+      "Kertas peperiksaan ini adalah dalam dwibahasa.",
+      "Jawapan boleh ditulis dalam bahasa Melayu atau bahasa Inggeris.",
+      "Rajah yang mengiringi soalan tidak dilukis mengikut skala kecuali dinyatakan.",
+      "Kerja mengira anda mesti ditunjukkan.",
+      "Kertas peperiksaan ini hendaklah diserahkan kepada pengawas peperiksaan pada akhir peperiksaan."
+    ],
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "markah": 40,
+        "arahan": "Jawab semua soalan dalam bahagian ini.",
+        "bilangan_soalan": 10,
+        "soalan_wajib_dijawab": 10,
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 46,
+            "markah": 5,
+            "soalan": {
+              "bm": "Bilangan jualan majalah di kedai buku Puan Haniah pada bulan Mac adalah 4 kali bilangan jualan majalah pada bulan Februari. Jumlah bilangan jualan majalah pada bulan Februari dan Mac adalah 2 kali bilangan jualan majalah pada bulan Januari.\nDiberi bilangan jualan majalah pada bulan Januari ialah 400 naskhah.\nMenggunakan kaedah penggantian atau penghapusan, hitung bilangan jualan majalah pada ketiga-tiga bulan tersebut.",
+              "en": "The number of sales of magazines at Puan Haniah's book store in March is 4 times the number of sales in February. The total number of sales in February and March is 2 times the number of sales in January.\nGiven the number of sales in January is 400 copies.\nUsing elimination or substitution method, calculate the number of sales for the whole three months."
             }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Hitung luas sektor tersebut dalam $\\text{cm}^2$.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Gantikan dalam rumus luas sektor $\\frac{\\theta}{360^\\circ} \\times \\pi j^2$",
-              "expression": "$\\frac{90}{360} \\times \\frac{22}{7} \\times 14^2$"
+          },
+          {
+            "nombor": 2,
+            "halaman": 47,
+            "markah": 4,
+            "konteks": {
+              "bm": "Rajah 1 menunjukkan sebuah segi tiga $JKM$ dan satu garis lurus $MN$, dilukis pada suatu satah Cartes. Garis lurus $JK$ adalah selari dengan garis lurus $MN$. Garis lurus $KM$ adalah selari dengan paksi-$y$ dan $KM = 13$ unit.",
+              "en": "Diagram 1 shows a triangle $JKM$ and a straight line $MN$, drawn on a Cartesian plane. The straight line $JK$ is parallel to the straight line $MN$. The straight line $KM$ is parallel to the $y$-axis and $KM = 13$ units."
             },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Luas sektor",
-              "expression": "$154\\text{ cm}^2$"
+            "rajah": {
+              "label": "Rajah 1 / Diagram 1",
+              "jenis": "satah_cartes_geometri_koordinat",
+              "penerangan": "Segi tiga JKM dan garis lurus MN pada satah Cartes. Titik J berada pada paksi-y di (0, 8), titik M berada pada paksi-x di (10, 0), KM selari dengan paksi-y dengan panjang 13 unit, dan JK selari dengan MN."
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan persamaan garis lurus $KM$.",
+                  "en": "State the equation of the straight line $KM$."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "soalan": {
+                  "bm": "Cari persamaan garis lurus $MN$.",
+                  "en": "Find the equation of the straight line $MN$."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 3,
+            "halaman": 48,
+            "markah": 4,
+            "konteks": {
+              "bm": "Rajah 2 menunjukkan satu bulatan dengan pusat $O$.",
+              "en": "Diagram 2 shows a circle with centre $O$."
+            },
+            "rajah": {
+              "label": "Rajah 2 / Diagram 2",
+              "jenis": "bulatan_sektor",
+              "penerangan": "Bulatan berpusat O dengan titik L dan M pada lilitan. Sektor minor OLM berlorek, manakala sektor major yang tidak berlorek mempunyai sudut 240°."
+            },
+            "arahan_pecahan": {
+              "bm": "Menggunakan $\\pi = \\frac{22}{7}$, hitung",
+              "en": "Using $\\pi = \\frac{22}{7}$, calculate"
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "jejari bulatan, dalam cm, jika luas kawasan berlorek ialah $115.5\\text{ cm}^2$.",
+                  "en": "the radius, in cm, of the circle if the area of the shaded region is $115.5\\text{ cm}^2$."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "panjang, dalam cm, lengkok minor $LM$.",
+                  "en": "the minor arc length, in cm, of $LM$."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 4,
+            "halaman": 49,
+            "markah": 3,
+            "soalan": {
+              "bm": "Sarah menyimpan wang sebanyak RM10 000 dalam akaun simpanan tetap di sebuah bank selama 2 tahun. Bank itu menawarkan kadar faedah 3% setahun dan faedah dikompaunkan 3 bulan sekali.\nHitung jumlah faedah yang diperoleh Sarah pada akhir tempoh simpanannya.",
+              "en": "Sarah saved RM10 000 in a fixed-deposit account at a bank for 2 years. The bank offers the rate of interest 3% per annum and compounded once every 3 months.\nCalculate the total interest received by Sarah at the end of her savings period."
             }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "(a) $\\frac{90}{360} \\times 2 \\times \\frac{22}{7} \\times 14$",
-          "expression": "$\\frac{1}{4} \\times 88$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "(a) Panjang lengkok",
-          "expression": "$22\\text{ cm}$"
-        },
-        {
-          "step": 3,
-          "mark_type": "K1",
-          "description": "(b) $\\frac{90}{360} \\times \\frac{22}{7} \\times 14 \\times 14$",
-          "expression": "$\\frac{1}{4} \\times 616$"
-        },
-        {
-          "step": 4,
-          "mark_type": "N1",
-          "description": "(b) Luas sektor",
-          "expression": "$154\\text{ cm}^2$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Rumus panjang lengkok ($\\frac{\\theta}{360} \\times 2\\pi j$) dan luas sektor ($\\frac{\\theta}{360} \\times \\pi j^2$)",
-        "common_mistake": "Pelajar sering tertukar antara rumus lilitan ($2\\pi j$) dengan rumus luas ($\\pi j^2$)."
+          },
+          {
+            "nombor": 5,
+            "halaman": 50,
+            "markah": 5,
+            "konteks": {
+              "bm": "Rajah 3 menunjukkan teselasi yang terdiri daripada beberapa segi tiga bersudut tegak.",
+              "en": "Diagram 3 shows a tessellation consisting of several right angled triangles."
+            },
+            "rajah": {
+              "label": "Rajah 3 / Diagram 3",
+              "jenis": "teselasi_geometri",
+              "penerangan": "Susunan teselasi berbentuk segi empat tepat yang terdiri daripada 3 lajur dan 2 baris pasangan segi tiga bersudut tegak kongruen (hitam dan berjalur). Tinggi keseluruhan pada sisi kiri dilabel y cm (2 kali tinggi segi tiga). Segi tiga di sudut kanan bawah dilabel PQR dengan sudut tegak di Q dan tapak PQ = x cm."
+            },
+            "soalan": {
+              "bm": "Diberi luas segi tiga $PQR$ ialah $7.5\\text{ cm}^2$ dan panjang $QR$ adalah $2\\text{ cm}$ lebih daripada panjang $PQ$.\nHitung nilai $y$.",
+              "en": "Given the area of triangle $PQR$ is $7.5\\text{ cm}^2$ and the length of $QR$ is $2\\text{ cm}$ more than $PQ$.\nCalculate the value of $y$."
+            }
+          },
+          {
+            "nombor": 6,
+            "halaman": 51,
+            "markah": 4,
+            "konteks": {
+              "bm": "Rajah 4 menunjukkan suatu pernyataan.",
+              "en": "Diagram 4 shows a statement."
+            },
+            "rajah": {
+              "label": "Rajah 4 / Diagram 4",
+              "jenis": "pernyataan_logik",
+              "pernyataan": {
+                "bm": "Jika $a^2 - b^2 = (a - b)^2$ maka $a^2 - b^2 = (a - b)(a + b)$",
+                "en": "If $a^2 - b^2 = (a - b)^2$ then $a^2 - b^2 = (a - b)(a + b)$"
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Nyatakan antejadian dan akibat bagi implikasi itu.",
+                  "en": "State the antecedent and consequence for the implication."
+                },
+                "medan_jawapan": [
+                  "Antejadian / Antecedent",
+                  "Akibat / Consequence"
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Nyatakan akas dan songsangan bagi implikasi itu.",
+                  "en": "State the converse and the inverse for the implication."
+                },
+                "medan_jawapan": [
+                  "Akas / Converse",
+                  "Songsangan / Inverse"
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 7,
+            "halaman": 52,
+            "markah": 3,
+            "konteks": {
+              "bm": "Rajah 5 menunjukkan graf tak terarah bagi kedudukan enam pasar raya. Seorang pembekal tisu akan menghantar stok tisu ke semua pasar raya bermula dari pasar raya $P$ dan berakhir di pasar raya $Q$.",
+              "en": "Diagram 5 shows an undirected graph for the location of six supermarkets. A tissue supplier will send the stock to all supermarkets starting from supermarket $P$ and ending at supermarket $Q$."
+            },
+            "rajah": {
+              "label": "Rajah 5 / Diagram 5",
+              "jenis": "graf_tak_terarah_berpemberat",
+              "bucu": ["P", "Q", "R", "S", "T", "U"],
+              "sisi": [
+                { "dari": "S", "ke": "T", "jarak_km": 7 },
+                { "dari": "T", "ke": "U", "jarak_km": 3 },
+                { "dari": "U", "ke": "Q", "jarak_km": 8.5 },
+                { "dari": "P", "ke": "T", "jarak_km": 5 },
+                { "dari": "P", "ke": "U", "jarak_km": 7.8 },
+                { "dari": "S", "ke": "P", "jarak_km": 6.5 },
+                { "dari": "S", "ke": "R", "jarak_km": 9 },
+                { "dari": "P", "ke": "R", "jarak_km": 6 },
+                { "dari": "R", "ke": "Q", "jarak_km": 5.3 }
+              ]
+            },
+            "soalan": {
+              "bm": "Lukis satu graf terarah yang mewakili laluan terpendek dari pasar raya $P$ ke pasar raya $Q$. Nyatakan jarak terpendek, dalam km, laluan itu.",
+              "en": "Draw a directed graph which represents the shortest route from supermarket $P$ to supermarket $Q$. State the shortest distance, in km, of the route."
+            }
+          },
+          {
+            "nombor": 8,
+            "halaman": 53,
+            "markah": 4,
+            "konteks": {
+              "bm": "Pada suatu bulan tertentu, Armin menerima gaji sebanyak RM1 700 dan komisen sebagai agen jualan langsung sebanyak RM987.60. Perbelanjaan tetap dan tidak tetap Armin pada bulan itu masing-masing ialah RM2 350 dan RM860.90.",
+              "en": "In a particular month, Armin receives RM1 700 as salary and RM987.60 as a direct selling agent's commission. In that month, his fixed and non-fixed expenses are RM2 350 and RM860.90 respectively."
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu perbelanjaan tidak tetap yang mungkin bagi Armin.",
+                  "en": "State the possible Armin's non-fixed expenses."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "soalan": {
+                  "bm": "Tentukan aliran tunai Armin pada bulan itu.",
+                  "en": "Determine Armin's cash flow for that month."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 9,
+            "halaman": 54,
+            "markah": 3,
+            "konteks": {
+              "bm": "Jadual 1 menunjukkan nama ahli daripada Kelab Robotik dan Kelab STEM yang terlibat sebagai pembantu dalam pertandingan roket air di sebuah sekolah.",
+              "en": "Table 1 shows the name of members from Robotic Club and STEM Club who are involved as an assistant in the water rocket competition in a school."
+            },
+            "jadual": {
+              "label": "Jadual 1 / Table 1",
+              "data": {
+                "Lelaki / Boy": {
+                  "Kelab Robotik / Robotic Club": ["Jamal (J)", "Kumar (K)", "Desmond (D)"],
+                  "Kelab STEM / STEM Club": ["Amar (A)"]
+                },
+                "Perempuan / Girl": {
+                  "Kelab Robotik / Robotic Club": ["Sofea (S)"],
+                  "Kelab STEM / STEM Club": ["Nora (N)"]
+                }
+              }
+            },
+            "soalan": {
+              "bm": "Dua orang ahli dipilih secara rawak daripada kedua-dua kelab tersebut untuk bertugas sebagai penjaga masa.\nCari kebarangkalian bahawa sekurang-kurangnya seorang ahli perempuan dipilih.",
+              "en": "Two members are chosen at random from both clubs as a timekeeper.\nFind the probability that at least one girl member is chosen."
+            }
+          },
+          {
+            "nombor": 10,
+            "halaman": 55,
+            "markah": 5,
+            "konteks": {
+              "bm": "Rajah 6 menunjukkan graf linear yang mewakili suatu ubahan.",
+              "en": "Diagram 6 shows a linear graph that represents a variation."
+            },
+            "rajah": {
+              "label": "Rajah 6 / Diagram 6",
+              "jenis": "graf_linear",
+              "penerangan": "Graf garis lurus pada paksi-x dan paksi-y bermula dari asalan O(0, 0) melalui titik (6, 15)."
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan jenis ubahan itu.",
+                  "en": "State the type of the variation."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "soalan": {
+                      "bm": "Ungkapkan $y$ dalam sebutan $x$,",
+                      "en": "Express $y$ in terms of $x$,"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "soalan": {
+                      "bm": "Seterusnya, hitung nilai $x$ apabila $y = 40$.",
+                      "en": "Hence, calculate the value of $x$ when $y = 40$."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "markah": 45,
+        "arahan": "Jawab semua soalan dalam bahagian ini.",
+        "bilangan_soalan": 5,
+        "soalan_wajib_dijawab": 5,
+        "soalan": [
+          {
+            "nombor": 11,
+            "halaman": [56, 57],
+            "markah": 9,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "halaman": 56,
+                "markah": 6,
+                "jadual": [
+                  {
+                    "label": "Jadual 2 / Table 2",
+                    "keterangan": {
+                      "bm": "Jadual 2 menunjukkan kadar premium Tarif Motor bagi Semenanjung Malaysia.",
+                      "en": "Table 2 shows the premium rates under the Motor Tariff issued in Peninsular Malaysia."
+                    },
+                    "lajur": [
+                      "Kapasiti enjin (tidak melebihi cc) / Engine capacity (not exceeding cc)",
+                      "Polisi komprehensif (RM) / Comprehensive policy (RM)",
+                      "Polisi pihak ketiga (RM) / Third party policy (RM)"
+                    ],
+                    "baris": [
+                      { "kapasiti_enjin_cc": 1400, "polisi_komprehensif_rm": 273.80, "polisi_pihak_ketiga_rm": 120.60 },
+                      { "kapasiti_enjin_cc": 1650, "polisi_komprehensif_rm": 305.50, "polisi_pihak_ketiga_rm": 135.00 },
+                      { "kapasiti_enjin_cc": 2200, "polisi_komprehensif_rm": 339.10, "polisi_pihak_ketiga_rm": 151.20 },
+                      { "kapasiti_enjin_cc": 3050, "polisi_komprehensif_rm": 372.60, "polisi_pihak_ketiga_rm": 167.40 }
+                    ]
+                  },
+                  {
+                    "label": "Jadual 3 / Table 3",
+                    "keterangan": {
+                      "bm": "Jadual 3 menunjukkan rumus mengira premium asas polisi komprehensif.",
+                      "en": "Table 3 shows the formulae to calculate the basic premium of the comprehensive policy."
+                    },
+                    "data": {
+                      "Semenanjung Malaysia / Peninsular Malaysia": {
+                        "bm": "Kadar bagi RM1 000 yang pertama +RM26 bagi setiap RM1 000 atau sebahagian daripada itu bagi nilai yang melebihi RM1 000",
+                        "en": "Rates for the first RM1 000 + RM26 for each RM1 000 or part thereof on value exceeding the first RM1 000"
+                      },
+                      "Sabah dan Sarawak / Sabah and Sarawak": {
+                        "bm": "Kadar bagi RM1 000 yang pertama +RM20.30 bagi setiap RM1 000 atau sebahagian daripada itu bagi nilai yang melebihi RM1 000",
+                        "en": "Rates for the first RM1 000 + RM20.30 for each RM1 000 or part thereof on value exceeding the first RM1 000"
+                      }
+                    }
+                  }
+                ],
+                "soalan": {
+                  "bm": "Encik Ravi tinggal di Perlis dan dia ingin memperbaharui insurans keretanya dengan nilai muka RM90 000. Kapasiti enjin kereta ialah 2 000 cc dan nilai Diskaun Tanpa Tuntutan (NCD) pada tahun itu ialah 55%.\nHitung premium kasar yang akan dibayar oleh Encik Ravi jika dia ingin membeli polisi insurans komprehensif.",
+                  "en": "Encik Ravi lives in Perlis and he wants to renew his car insurance with a face value of RM90 000. The engine capacity of the car is 2 000 cc and the Non-Claimable Discount (NCD) value for that year is 55%.\nCalculate the gross premium that will be paid by Encik Ravi if he wants to buy a comprehensive policy."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "halaman": 57,
+                "markah": 3,
+                "soalan": {
+                  "bm": "Jamal ingin menyertai satu ekspedisi mendaki gunung yang akan diadakan pada tempoh 6 bulan akan datang. Yuran penyertaan yang akan dikenakan ialah sebanyak RM1 200. Dia mempunyai wang simpanan sebanyak RM200 dan menerima wang saku mingguan sebanyak RM50. Dia juga bekerja secara sambilan selama 4 hari dalam sebulan dengan upah RM20 sehari. Jamal membelanjakan RM5 pada setiap hari persekolahan. Purata hari Jamal bersekolah pada setiap bulan ialah 20 hari.\nMenggunakan langkah kerja pengiraan, tentukan sama ada Jamal dapat mengumpulkan wang untuk membayar yuran penyertaan ekspedisi itu.",
+                  "en": "Jamal wants to join a mountain climbing expedition which is expected to be organised in the next 6 months. The admission fee for the expedition is RM1 200. He has a savings of RM200 and receives RM50 per week as a pocket money. He also works temporarily for 4 days per month and is paid RM20 per day. Jamal spends RM5 per day during the school days. The average number of days Jamal goes to school for each month is 20 days.\nUsing calculations, determine whether Jamal can save enough money to join the expedition."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 12,
+            "halaman": [58, 59],
+            "markah": 9,
+            "konteks": {
+              "bm": "Rajah 7 ialah graf jarak-masa bagi pergerakan dua buah motosikal.\n$OGHJ$ ialah pergerakan motosikal Sam dari Taiping ke Parit Buntar manakala $MGN$ ialah pergerakan motosikal Loq dari Parit Buntar ke Taiping. Kedua-duanya melalui laluan yang sama.",
+              "en": "Diagram 7 is a distance-time graph for the movement of two motorcycles.\n$OGHJ$ is Sam's motorcycle movement from Taiping to Parit Buntar while $MGN$ is Loq's motorcycle movement from Parit Buntar to Taiping. Both of them use the same route."
+            },
+            "rajah": {
+              "label": "Rajah 7 / Diagram 7",
+              "jenis": "graf_jarak_masa",
+              "paksi_x": "Masa (minit) / Time (minute)",
+              "paksi_y": "Jarak (km) / Distance (km)",
+              "laluan": {
+                "Sam (OGHJ)": [
+                  { "titik": "O", "masa_minit": 0, "jarak_km": 0 },
+                  { "titik": "G", "masa_minit": 40, "jarak_km": 30 },
+                  { "titik": "H", "masa_minit": 50, "jarak_km": 30 },
+                  { "titik": "J", "masa_minit": 100, "jarak_km": 50 }
+                ],
+                "Loq (MGN)": [
+                  { "titik": "M", "masa_minit": 0, "jarak_km": 50 },
+                  { "titik": "G", "masa_minit": 40, "jarak_km": 30 },
+                  { "titik": "N", "masa_minit": "t", "jarak_km": 0 }
+                ]
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan tempoh masa, dalam minit, apabila motosikal Sam berhenti.",
+                      "en": "State the duration of time, in minute, when Sam's motorcycle stopped."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan jarak, dalam km, dari Parit Buntar apabila kedua-dua mereka bertemu.",
+                      "en": "State the distance, in km, from Parit Buntar when both of them met."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "arahan_pecahan": {
+                  "bm": "Hitung",
+                  "en": "Calculate"
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "laju, dalam $\\text{km j}^{-1}$, motosikal Sam pada 50 minit terakhir,",
+                      "en": "the speed, in $\\text{km h}^{-1}$, of Sam's motorcycle in the last 50 minutes,"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "jarak, dalam km, motosikal Sam dari Parit Buntar pada minit ke 62.5.",
+                      "en": "the distance, in km, of Sam's motorcycle from Parit Buntar at $62.5^{\\text{th}}$ minute."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 3,
+                "soalan": {
+                  "bm": "Diberi laju purata motosikal Loq melebihi laju purata motosikal Sam sebanyak $10\\text{ km j}^{-1}$, hitung nilai $t$.",
+                  "en": "Given the average speed of Loq's motorcycle exceeded the average speed of Sam's motorcycle by $10\\text{ km h}^{-1}$, calculate the value of $t$."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 13,
+            "halaman": 60,
+            "markah": 8,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Diberi bahawa matriks $J = \\begin{pmatrix} 2 \\\\ 5 \\end{pmatrix}$ dan matriks $K = \\begin{pmatrix} 4 & -3 \\end{pmatrix}$.\nHitung $JK$. Seterusnya, nyatakan peringkat hasil darab matriks itu.",
+                  "en": "It is given that matrix $J = \\begin{pmatrix} 2 \\\\ 5 \\end{pmatrix}$ and matrix $K = \\begin{pmatrix} 4 & -3 \\end{pmatrix}$.\nCalculate $JK$. Hence, state the order of the product of the matrix."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 6,
+                "konteks": {
+                  "bm": "Umur Rokiah ialah tiga kali umur Nuha. Purata umur Rokiah dan Nuha ialah 36 tahun.",
+                  "en": "The age of Rokiah is three times the age of Nuha. The average age of Rokiah and Nuha is 36 years."
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "soalan": {
+                      "bm": "Bentukkan dua persamaan linear daripada maklumat yang telah diberi itu,",
+                      "en": "Form two linear equations from the given information,"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "soalan": {
+                      "bm": "Seterusnya, menggunakan kaedah matriks, hitung umur Rokiah dan umur Nuha.",
+                      "en": "Hence, using matrix method, calculate the age of Rokiah and of Nuha."
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 14,
+            "halaman": 61,
+            "markah": 9,
+            "konteks": {
+              "bm": "Rajah 8 menunjukkan tiga bentuk geometri yang dilukis pada suatu satah Cartes.",
+              "en": "Diagram 8 shows three geometrical shapes drawn on a Cartesian plane."
+            },
+            "rajah": {
+              "label": "Rajah 8 / Diagram 8",
+              "jenis": "satah_cartes_transformasi",
+              "penerangan": "Tiga bentuk geometri pada satah Cartes: MNQSTU di sukuan pertama, GHIJKL di sukuan ketiga, dan ABCDEF (lebih besar) di sukuan keempat."
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 6,
+                "konteks": {
+                  "bm": "$MNQSTU$ ialah imej bagi $ABCDEF$ di bawah suatu gabungan transformasi $VW$.\nPerihalkan transformasi",
+                  "en": "$MNQSTU$ is the image of $ABCDEF$ under a combined transformation $VW$.\nDescribe the transformation"
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "soalan": {
+                      "bm": "$W$,",
+                      "en": "$W$,"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "soalan": {
+                      "bm": "$V$.",
+                      "en": "$V$."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "soalan": {
+                  "bm": "Diberi bahawa $ABCDEF$ mewakili kawasan dengan luas $125\\text{ cm}^2$.\nHitung luas, dalam $\\text{cm}^2$, kawasan $MNQSTU$.",
+                  "en": "It is given that $ABCDEF$ represents a region with an area of $125\\text{ cm}^2$.\nCalculate the area, in $\\text{cm}^2$, of $MNQSTU$."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 15,
+            "halaman": [62, 63],
+            "markah": 10,
+            "konteks": {
+              "bm": "Jadual 4 di ruang jawapan menunjukkan tempoh masa, dalam minit, yang diambil oleh 100 orang murid untuk menjawab soalan ujian secara dalam talian.",
+              "en": "Table 4 in the answer space shows the period of time, in minute, taken by 100 students to answer the online test questions."
+            },
+            "jadual": {
+              "label": "Jadual 4 / Table 4",
+              "lajur": [
+                "Masa (minit) / Time (minute)",
+                "Bilangan murid / Number of students",
+                "Titik tengah / Midpoint"
+              ],
+              "baris": [
+                { "masa_minit": "1 – 2", "bilangan_murid": 11, "titik_tengah": 1.5 },
+                { "masa_minit": "3 – 4", "bilangan_murid": 12, "titik_tengah": null },
+                { "masa_minit": "5 – 6", "bilangan_murid": 19, "titik_tengah": null },
+                { "masa_minit": "7 – 8", "bilangan_murid": 18, "titik_tengah": null },
+                { "masa_minit": "9 – 10", "bilangan_murid": 20, "titik_tengah": null },
+                { "masa_minit": "11 – 12", "bilangan_murid": 12, "titik_tengah": null },
+                { "masa_minit": "13 – 14", "bilangan_murid": 8, "titik_tengah": null }
+              ]
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Lengkapkan Jadual 4 di ruang jawapan.",
+                  "en": "Complete Table 4 in the answer space."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 5,
+                "arahan_pecahan": {
+                  "bm": "Hitung",
+                  "en": "Calculate"
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "soalan": {
+                      "bm": "min,",
+                      "en": "the mean,"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "soalan": {
+                      "bm": "sisihan piawai.",
+                      "en": "standard deviation."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "halaman_graf": 63,
+                "soalan": {
+                  "bm": "Untuk ceraian soalan ini, gunakan kertas graf yang disediakan di halaman 63.\nMenggunakan skala 2 cm kepada 2 minit pada paksi mengufuk dan 2 cm kepada 2 orang murid pada paksi mencancang, lukis satu histogram bagi data tersebut.",
+                  "en": "For this part of the question, use the graph paper provided on page 63.\nUsing a scale of 2 cm to 2 minutes on the horizontal axis and 2 cm to 2 students on the vertical axis, draw a histogram for the data."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "C",
+        "markah": 15,
+        "arahan": "Jawab mana-mana satu soalan dalam bahagian ini.",
+        "bilangan_soalan": 2,
+        "soalan_wajib_dijawab": 1,
+        "soalan": [
+          {
+            "nombor": 16,
+            "halaman": [64, 65, 66],
+            "markah": 15,
+            "konteks": {
+              "bm": "Hayati merupakan seorang pengusaha makanan sejuk beku. Jadual 5 menunjukkan rekod jualan makanan sejuk beku di kedai Hayati pada suatu hari tertentu.",
+              "en": "Hayati is a frozen food entrepreneur. Table 5 shows the sales record of frozen food at Hayati's outlet in a particular day."
+            },
+            "jadual_konteks": {
+              "label": "Jadual 5 / Table 5",
+              "lajur": [
+                "Makanan sejuk beku / Frozen food",
+                "Bilangan pek / Number of pack"
+              ],
+              "baris": [
+                { "item_bm": "Karipap (K)", "item_en": "Curry puff (K)", "bilangan_pek": 81 },
+                { "item_bm": "Pau (P)", "item_en": "Pau (P)", "bilangan_pek": 65 },
+                { "item_bm": "Roti canai (R)", "item_en": "Roti canai (R)", "bilangan_pek": 59 },
+                { "item_bm": "Karipap dan pau sahaja", "item_en": "Curry puff and pau only", "bilangan_pek": 21 },
+                { "item_bm": "Pau dan roti canai sahaja", "item_en": "Pau and roti canai only", "bilangan_pek": 14 },
+                { "item_bm": "Karipap dan roti canai sahaja", "item_en": "Curry puff and roti canai only", "bilangan_pek": 16 },
+                { "item_bm": "Karipap sahaja", "item_en": "Curry puff only", "bilangan_pek": 27 }
+              ]
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "halaman": 64,
+                "markah": 3,
+                "soalan": {
+                  "bm": "Pada ruang jawapan, lukis sebuah gambar rajah Venn yang lengkap untuk mewakili set $K$, set $P$ dan set $R$, dengan keadaan set semesta, $\\xi = K \\cup P \\cup R$.",
+                  "en": "In the answer space, draw a complete Venn diagram to represent sets $K$, $P$ and $R$, such that $\\xi = K \\cup P \\cup R$."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "halaman": [65, 66],
+                "markah": 7,
+                "konteks": {
+                  "bm": "Jadual 6 menunjukkan aliran kewangan Hayati pada suatu bulan tertentu.",
+                  "en": "Table 6 shows Hayati's cash flow in a particular month."
+                },
+                "jadual": {
+                  "label": "Jadual 6 / Table 6",
+                  "lajur": [
+                    "Pendapatan dan perbelanjaan / Income and expenditure",
+                    "Amaun (RM) / Amount (RM)"
+                  ],
+                  "kandungan": {
+                    "pendapatan": [
+                      { "item_bm": "Pendapatan aktif", "item_en": "Active income", "amaun_rm": "Q" },
+                      { "item_bm": "Pendapatan pasif", "item_en": "Passive income", "amaun_rm": 350 }
+                    ],
+                    "simpanan": [
+                      { "item_bm": "Simpanan tetap bulanan (10% daripada pendapatan bulanan)", "item_en": "Fixed monthly saving (10% of monthly income)", "amaun_rm": 655 },
+                      { "item_bm": "Dana kecemasan", "item_en": "Emergency fund", "amaun_rm": 300 }
+                    ],
+                    "perbelanjaan_tetap_bulanan": [
+                      { "item_bm": "Pembiayaan perumahan", "item_en": "Housing loan", "amaun_rm": 900 },
+                      { "item_bm": "Ansuran kereta", "item_en": "Car installment", "amaun_rm": 1050 },
+                      { "item_bm": "Insurans", "item_en": "Insurance", "amaun_rm": 600 }
+                    ],
+                    "perbelanjaan_tidak_tetap_bulanan": [
+                      { "item_bm": "Utiliti rumah", "item_en": "Home utilities", "amaun_rm": 600 },
+                      { "item_bm": "Minyak", "item_en": "Fuel", "amaun_rm": 500 },
+                      { "item_bm": "Barangan dapur", "item_en": "Groceries", "amaun_rm": 1000 },
+                      { "item_bm": "Elaun kepada Ibu bapa", "item_en": "Allowances to parents", "amaun_rm": 500 }
+                    ]
+                  }
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "soalan": {
+                      "bm": "Hitung jumlah pendapatan Hayati pada bulan tersebut.",
+                      "en": "Calculate Hayati's total income for that month."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 4,
+                    "soalan": {
+                      "bm": "Tentukan aliran tunai Hayati pada bulan tersebut. Justifikasi jawapan anda.",
+                      "en": "Determine Hayati's cash flow for that month. Justify your answer."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "halaman": 66,
+                "markah": 5,
+                "soalan": {
+                  "bm": "Hayati berhasrat untuk membeli peti sejuk beku bernilai RM2 800 bagi urusan penyimpanan makanan sejuk beku dalam masa 5 bulan.\nLengkapkan Jadual 7 pada ruang jawapan dengan mengenal pasti matlamat kewangan Hayati berdasarkan konsep SMART. Nyatakan samada Hayati mencapai matlamatnya.",
+                  "en": "Hayati intends to buy a freezer worth of RM2 800 for the storage of frozen food within 5 months.\nComplete Table 7 in the answer space by identifying Hayati's financial goals based on the SMART concept. State whether Hayati achieved her goal."
+                },
+                "jadual_jawapan": {
+                  "label": "Jadual 7 / Table 7",
+                  "baris": [
+                    { "huruf": "S", "jawapan": "Beli peti sejuk / Buy a freezer" },
+                    { "huruf": "M", "jawapan": null },
+                    { "huruf": "A", "jawapan": null },
+                    { "huruf": "R", "jawapan": null },
+                    { "huruf": "T", "jawapan": null }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 17,
+            "halaman": [67, 68, 69, 70],
+            "markah": 15,
+            "konteks": {
+              "bm": "Saiful dan Andrian telah menyertai satu pertandingan berbasikal Jelajah Pantai Timur.",
+              "en": "Saiful and Andrian have participated in the Pantai Timur Cycling Tour."
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "halaman": 67,
+                "markah": 4,
+                "konteks": {
+                  "bm": "Jadual 8 menunjukkan stesen-stesen yang perlu dilalui oleh pelumba basikal dalam pertandingan itu.",
+                  "en": "Table 8 shows the stations to be travelled by cyclists in the tour."
+                },
+                "jadual": {
+                  "label": "Jadual 8 / Table 8",
+                  "lajur": [
+                    "Stesen / Station",
+                    "Jarak (km) / Distance (km)"
+                  ],
+                  "baris": [
+                    { "stesen": "J – K", "jarak_km": 70 },
+                    { "stesen": "K – L", "jarak_km": 30 },
+                    { "stesen": "L – M", "jarak_km": 15 },
+                    { "stesen": "M – N", "jarak_km": 25 },
+                    { "stesen": "N – J", "jarak_km": 110 }
+                  ]
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "soalan": {
+                      "bm": "Lukis satu graf terarah dan berpemberat untuk mewakili maklumat dalam Jadual 8.",
+                      "en": "Draw a directed graph with weightages to represent the data in Table 8."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Berdasarkan graf di 17(a)(i), lukis satu pokok untuk mewakili maklumat itu.",
+                      "en": "Based on the graph in 17(a)(i), draw a tree to represent the data given."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "halaman": [68, 69],
+                "markah": 6,
+                "konteks": {
+                  "bm": "Jadual 9.1 dan Jadual 9.2 masing-masing menunjukkan masa yang diambil oleh Saiful dan Adrian dalam pertandingan Jelajah Pantai Timur itu.",
+                  "en": "Table 9.1 and Table 9.2 show the time taken by Saiful and Adrian in the Pantai Timur Cycling Tour respectively."
+                },
+                "jadual": [
+                  {
+                    "label": "Jadual 9.1 / Table 9.1",
+                    "peserta": "Saiful",
+                    "masa_jam": [0, 3, 6, 9, 12],
+                    "jarak_km": [0, 40, 80, 110, 140]
+                  },
+                  {
+                    "label": "Jadual 9.2 / Table 9.2",
+                    "peserta": "Adrian",
+                    "masa_jam": [0, 4, 6, 8, 10],
+                    "jarak_km": [0, 20, 60, 100, 140]
+                  }
+                ],
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "soalan": {
+                      "bm": "Untuk ceraian soalan ini, gunakan grid yang disediakan di ruang jawapan pada halaman 68.\nLukis graf jarak-masa bagi perjalanan Saiful dan Adrian.",
+                      "en": "For this part of the question, use the grid provided in the answer space on page 68.\nDraw a distance-time graph for Saiful's and Adrian's journey."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Daripada graf di (b)(i), hitung laju, dalam $\\text{km j}^{-1}$, basikal Saiful pada 3 jam terakhir.",
+                      "en": "From the graph in (b)(i), calculate the speed, in $\\text{km h}^{-1}$, of Saiful's bicycle at the last 3 hours."
+                    }
+                  },
+                  {
+                    "subnombor": "(iii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan jarak, dalam km, yang telah dilalui ketika Adrian mula memintas Saiful.",
+                      "en": "State the distance taken, in km, when Adrian started to overtake Saiful."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "halaman": 70,
+                "markah": 5,
+                "konteks": {
+                  "bm": "Selepas jelajah itu, Saiful telah mengalami kecederaan lutut. Dia telah dilindungi oleh polisi insurans perubatan dengan deduktibel sebanyak RM600 dan fasal penyertaan peratusan ko-insurans 80/20.",
+                  "en": "After the tour, Saiful had suffered a knee injury. He has been covered by a medical insurance policy with a deductible provision of RM600 and co-insurance percentage in participant clause of 80/20."
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "soalan": {
+                      "bm": "Jika kos perubatan ialah RM30 000, hitung kos yang perlu ditanggung oleh Saiful.",
+                      "en": "If the medical cost is RM30 000, calculate the cost to be borne by Saiful."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Selepas enam bulan, Saiful menerima rawatan susulan dengan kos sebanyak RM450.\nNyatakan kos rawatan, dalam RM, yang akan ditanggung oleh syarikat insurans.\nNyatakan justifikasi anda.",
+                      "en": "After six months, Saiful received a follow-up treatment at a cost of RM450.\nState the treatment cost, in RM, that will be borne by the insurance company.\nJustify your answer."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
-    }
+    ]
   }
 ]

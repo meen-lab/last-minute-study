@@ -1,848 +1,929 @@
 [
   {
-    "question_id": "2022_SEJ_P1_Q01",
-    "metadata": {
-      "year": 2022,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Sistem Raja Berperlembagaan dan Demokrasi Berparlimen",
-      "subtopic": "Kuasa Yang di-Pertuan Agong",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Antara berikut, yang manakah merupakan bidang kuasa budi bicara Yang di-Pertuan Agong mengikut Perlembagaan Persekutuan?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Melantik Perdana Menteri dan memperkenankan atau menolak pembubaran Parlimen" },
-        { "label": "B", "text": "Menggubal rang undang-undang kewangan negara di Dewan Rakyat" },
-        { "label": "C", "text": "Menetapkan kadar cukai pendapatan tahunan bagi setiap negeri" },
-        { "label": "D", "text": "Mengendalikan proses pengundian semasa Pilihan Raya Umum" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Yang di-Pertuan Agong mempunyai kuasa budi bicara untuk melantik Perdana Menteri serta tidak memperkenankan permintaan membubarkan Parlimen.",
-          "expression": "Perkara 40(2) Perlembagaan Persekutuan"
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2024,
+    "mata_pelajaran": "Sejarah",
+    "kod_kertas": "1249/1",
+    "kertas": "Kertas 1",
+    "masa": "1 jam",
+    "pihak_berkuasa": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+    "hak_cipta": "2024 Hak Cipta Kerajaan Malaysia",
+    "jumlah_halaman_bercetak": 12,
+    "jumlah_halaman_tidak_bercetak": 4,
+    "nota_penerbit": "Bilangan halaman dalam buku ini telah diubah suai",
+    "halaman_sumber": "94–102",
+    "arahan_am": [
+      "Kertas peperiksaan ini mengandungi 40 soalan.",
+      "Jawab semua soalan.",
+      "Bagi setiap soalan, pilih satu jawapan sahaja. Hitamkan jawapan anda pada kertas jawapan objektif yang disediakan.",
+      "Kertas jawapan objektif hendaklah diserahkan kepada pengawas peperiksaan pada akhir peperiksaan."
+    ],
+    "bilangan_soalan": 40,
+    "soalan": [
+      {
+        "nombor": 1,
+        "halaman": 94,
+        "soalan": "Apakah yang menentukan kuasa dan pengaruh seorang raja terhadap sesebuah wilayah dalam sistem politik Melayu tradisional?",
+        "pilihan": {
+          "A": "Persamaan budaya",
+          "B": "Kesetiaan rakyat",
+          "C": "Kegiatan ekonomi",
+          "D": "Konsep kepercayaan"
         }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Kuasa budi bicara Yang di-Pertuan Agong dalam sistem Raja Berperlembagaan",
-        "common_mistake": "Pelajar sering keliru antara kuasa eksekutif Jemaah Menteri/Dewan Rakyat dengan kuasa budi bicara Yang di-Pertuan Agong."
-      }
-    }
-  },
-  {
-    "question_id": "2022_SEJ_P2_Q02",
-    "metadata": {
-      "year": 2022,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Membina Kesejahteraan Negara",
-      "subtopic": "Rukun Negara",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "passage",
-        "title": "Petikan Sumber: Pengisytiharan Rukun Negara (31 Ogos 1970)",
-        "text": "Rukun Negara telah diisytiharkan oleh Yang di-Pertuan Agong keempat pada 31 Ogos 1970 berikutan peristiwa 13 Mei 1969. Matlamat utama pembentukannya adalah untuk mencapai perpaduan yang lebih erat dalam kalangan seluruh masyarakat, memelihara cara hidup demokratik serta mencipta masyarakat yang adil agar kemakmuran negara dapat dinikmati bersama.",
-        "source": "Adaptasi Dokumen Sejarah Tingkatan 5"
       },
-      "stem_text": "Berdasarkan petikan di atas dan pengetahuan sejarah anda, jawab soalan-soalan berikut.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Senaraikan dua matlamat pembentukan Rukun Negara seperti yang dinyatakan dalam petikan.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Matlamat 1: Mencapai perpaduan yang lebih erat dalam kalangan seluruh masyarakat",
-              "expression": "Perpaduan masyarakat"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Matlamat 2: Memelihara cara hidup demokratik / mencipta masyarakat yang adil",
-              "expression": "Demokrasi dan keadilan sosial"
-            }
-          ]
+      {
+        "nombor": 2,
+        "halaman": 94,
+        "soalan": "Mengapakah Kesultanan Melayu Melaka menjadi kerajaan Melayu yang terkenal?",
+        "pernyataan": {
+          "I": "Pemerintah mempunyai wawasan",
+          "II": "Berada di laluan yang strategik",
+          "III": "Mendapat bantuan dari luar",
+          "IV": "Dinaungi kuasa besar"
         },
-        {
-          "label": "(b)",
-          "text": "Jelaskan kepentingan prinsip 'Keluhuran Perlembagaan' dan 'Kedaulatan Undang-undang' dalam mengekalkan kestabilan negara.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Menjamin hak asasi rakyat dilindungi secara saksama tanpa mengira kaum",
-              "expression": "Perlindungan hak rakyat"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Memastikan semua pihak akur kepada undang-undang tertinggi negara agar keamanan dan keharmonian terpelihara",
-              "expression": "Keamanan dan kedaulatan"
-            }
-          ]
+        "pilihan": {
+          "A": "I dan II",
+          "B": "I dan IV",
+          "C": "II dan III",
+          "D": "III dan IV"
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Mencapai perpaduan erat dalam kalangan masyarakat Malaysia",
-          "expression": "1 markah"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Memelihara cara hidup demokratik atau membentuk masyarakat yang adil",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Menjamin keadilan dan melindungi hak rakyat di bawah undang-undang tertinggi negara",
-          "expression": "Fakta"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Mengelakkan penyalahgunaan kuasa dan mengekalkan keamanan negara",
-          "expression": "Huraian"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Lima matlamat dan lima prinsip Rukun Negara sebagai teras perpaduan nasional",
-        "common_mistake": "Pelajar sering keliru antara 'matlamat' Rukun Negara (5 cita-cita) dengan 'prinsip' Rukun Negara (5 ikrar)."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SEJ_P1_Q01",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Persekutuan Tanah Melayu 1957",
-      "subtopic": "Suruhanjaya Reid",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Suruhanjaya Reid telah dibentuk pada bulan Mac 1956 untuk merangka perlembagaan Persekutuan Tanah Melayu yang merdeka. Apakah peranan utama suruhanjaya tersebut?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Menetapkan tarikh pilihan raya Majlis Perundangan Persekutuan" },
-        { "label": "B", "text": "Membincangkan dan menyusun perlembagaan Persekutuan Tanah Melayu yang merdeka" },
-        { "label": "C", "text": "Mengawal selia pentadbiran British selepas kemerdekaan" },
-        { "label": "D", "text": "Menyatukan Sabah, Sarawak dan Singapura ke dalam Malaysia" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "B",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Suruhanjaya Reid ditugaskan membincangkan, menyusun dan merangka perlembagaan Persekutuan Tanah Melayu yang merdeka berdasarkan memorandum pelbagai pihak.",
-          "expression": "Merangka Perlembagaan 1957"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu (Suruhanjaya Reid) 1956",
-        "common_mistake": "Pelajar sering keliru antara Suruhanjaya Reid (Perlembagaan 1957) dengan Suruhanjaya Cobbold (Pembentukan Malaysia 1963)."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SEJ_P2_Q02",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Pembentukan Malaysia",
-      "subtopic": "Faktor Pembentukan Malaysia 1963",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Gagasan Pembentukan Malaysia telah dikemukakan oleh Tunku Abdul Rahman Putra al-Haj pada 27 Mei 1961 di Singapura.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan dua faktor pembentukan Malaysia dari aspek politik dan keselamatan.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta 1: Menyekat ancaman dan pengaruh komunis di Singapura serta Sarawak",
-              "expression": "Keselamatan serantau"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Fakta 2: Mempercepatkan kemerdekaan bagi wilayah Sabah, Sarawak dan Singapura",
-              "expression": "Dekolonisasi British"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Terangkan kepentingan pembentukan Malaysia terhadap pembangunan sosioekonomi negara.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Mewujudkan pasaran ekonomi yang lebih luas dan menggalakkan pelaburan",
-              "expression": "Pasaran bersama"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Membolehkan perkongsian sumber bahan mentah serta meningkatkan taraf hidup rakyat di wilayah yang terlibat",
-              "expression": "Keseimbangan pembangunan"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Membendung ancaman komunis terutamanya di Singapura dan Sarawak",
-          "expression": "Faktor keselamatan"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Mempercepatkan proses kemerdekaan (dekolonisasi) bagi Sabah, Sarawak dan Singapura",
-          "expression": "Faktor politik"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Memajukan sosioekonomi melalui pasaran yang lebih luas dan tarikan pelaburan asing",
-          "expression": "Faktor ekonomi"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Menggalakkan perkongsian sumber alam dan menyeimbangkan pembangunan antara Semenanjung, Sabah dan Sarawak",
-          "expression": "Pembangunan seimbang"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Faktor keselamatan (ancaman komunis), politik (dekolonisasi) dan sosioekonomi dalam Pembentukan Malaysia",
-        "common_mistake": "Pelajar hanya menyenaraikan fakta ringkas pada soalan berkehendakkan huraian ('Terangkan') tanpa memberi penjelasan kesan atau contoh."
-      }
-    }
-  },
-  {
-    "question_id": "2023_SEJ_P1_Q01",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Kebangkitan Nasionalisme",
-      "subtopic": "Gerakan Islah",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Tokoh-tokoh Kaum Muda pada awal abad ke-20 menggunakan akhbar seperti Al-Imam dan Neracha untuk menyebarkan idea pembaharuan. Apakah seruan utama golongan tersebut?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Menggalakkan masyarakat berpegang kepada ajaran Islam yang sebenar dan memajukan pendidikan moden" },
-        { "label": "B", "text": "Melancarkan pemberontakan bersenjata terhadap pentadbiran British di Negeri-negeri Selat" },
-        { "label": "C", "text": "Menutup semua sekolah vernakular Melayu di kawasan luar bandar" },
-        { "label": "D", "text": "Mengembalikan sistem cukai tradisional di negeri-negeri Melayu" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Kaum Muda (Gerakan Islah) menyeru umat Islam kembali kepada ajaran al-Quran dan hadis serta menguasai ilmu moden dan ekonomi.",
-          "expression": "Pembaharuan Islam & Pendidikan"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Perjuangan Gerakan Islah (Kaum Muda) melalui akhbar dan madrasah",
-        "common_mistake": "Pelajar menyangka Gerakan Islah bersifat ketenteraan sedangkan ia bergerak melalui penulisan akhbar dan penubuhan madrasah."
-      }
-    }
-  },
-  {
-    "question_id": "2023_SEJ_P2_Q03",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 3,
-      "topic": "Malayan Union 1946",
-      "subtopic": "Penentangan Orang Melayu",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "passage",
-        "title": "Petikan Sumber: Bantahan Terhadap Malayan Union 1946",
-        "text": "Pengenalan Malayan Union pada 1 April 1946 oleh kerajaan British telah mencetuskan bantahan hebat daripada Raja-raja Melayu dan orang Melayu di seluruh Tanah Melayu. Kongres Melayu Se-Malaya yang diadakan di Kelab Sultan Sulaiman, Kuala Lumpur telah membawa kepada penubuhan Pertubuhan Kebangsaan Melayu Bersatu (UMNO) pada 11 Mei 1946.",
-        "source": "Adaptasi Buku Teks Sejarah Tingkatan 4"
       },
-      "stem_text": "Berdasarkan petikan di atas, jawab soalan-soalan berikut.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan dua sebab orang Melayu menentang pelaksanaan Malayan Union pada tahun 1946.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Sebab 1: Hakis kuasa dan kedaulatan Raja-raja Melayu yang hanya berkuasa dalam hal ehwal agama Islam dan adat istiadat",
-              "expression": "Kedaulatan Raja tergugat"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Sebab 2: Syarat kewarganegaraan jus soli yang terlalu longgar serta cara Harold MacMichael memperoleh tandatangan sultan secara paksaan",
-              "expression": "Syarat jus soli & paksaan MacMichael"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Bagaimanakah penentangan secara berorganisasi tersebut berjaya menggantikan Malayan Union?",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Penubuhan UMNO menyatukan orang Melayu dan mengadakan rapat umum serta pemulauan upacara pelantikan Gabenor",
-              "expression": "Kesatuan & rapat umum"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Tekanan berterusan memaksa British berunding dengan Raja-raja Melayu dan UMNO hingga terbentuknya Persekutuan Tanah Melayu 1948",
-              "expression": "Persekutuan Tanah Melayu 1948"
-            }
-          ]
+      {
+        "nombor": 3,
+        "halaman": 94,
+        "teks_pengenalan": "Novel berikut dihasilkan pada abad ke-20 di Asia Tenggara.",
+        "maklumat": [
+          "Habis Gelap Terbitlah Terang",
+          "Melor Kuala Lumpur"
+        ],
+        "soalan": "Bagaimanakah novel tersebut dapat menyemarakkan semangat nasionalisme di Asia Tenggara?",
+        "pilihan": {
+          "A": "Memuatkan kegiatan ekonomi penjajah",
+          "B": "Mendedahkan penindasan terhadap rakyat",
+          "C": "Mengulas kemajuan penduduk negara luar",
+          "D": "Mengkritik kelemahan pemimpin tempatan"
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Mengancam kuasa dan kedaulatan Raja-raja Melayu",
-          "expression": "1 markah"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Pemberian taraf kewarganegaraan melalui prinsip jus soli yang longgar",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Penyatuan melalui UMNO, kongres, dan bantahan aman di seluruh negara",
-          "expression": "Fakta"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) British terpaksa menggantikan Malayan Union dengan Persekutuan Tanah Melayu 1948",
-          "expression": "Huraian"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Sebab penentangan Malayan Union (kuasa Raja, jus soli, ugutan MacMichael) dan kejayaan rundingan PTM 1948",
-        "common_mistake": "Pelajar sering menulis sebab am tanpa menyebut istilah khusus seperti 'jus soli' atau 'Persekutuan Tanah Melayu 1948'."
-      }
-    }
-  },
-  {
-    "question_id": "2021_SEJ_P1_Q02",
-    "metadata": {
-      "year": 2021,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Dasar Pembangunan Nasional",
-      "subtopic": "Wawasan dan Perpaduan Ekonomi",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Dasar Pembangunan Nasional (DPN) yang dilancarkan pada tahun 1991 merupakan kesinambungan kepada Dasar Ekonomi Baru (DEB). Apakah fokus baharu yang diperkenalkan dalam DPN?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Mewujudkan Masyarakat Perdagangan dan Perindustrian Bumiputera (MPPB) dan menghapuskan kemiskinan tegar" },
-        { "label": "B", "text": "Menutup semua syarikat swasta milik pelabur asing di zon perdagangan bebas" },
-        { "label": "C", "text": "Menggantikan sektor pembuatan dengan ekonomi sara diri tradisional" },
-        { "label": "D", "text": "Membubarkan agensi amanah seperti FELDA dan MARA" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "DPN menekankan pembasmian kemiskinan tegar serta pembentukan Masyarakat Perdagangan dan Perindustrian Bumiputera (MPPB) dengan penglibatan sektor swasta.",
-          "expression": "Pembentukan MPPB & pembasmian kemiskinan tegar"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Matlamat DPN (1991–2000) sebagai pelengkap DEB untuk mencapai pembangunan seimbang",
-        "common_mistake": "Pelajar sering keliru antara tempoh pelaksanaan DEB (1970–1990) dengan DPN (1991–2000)."
-      }
-    }
-  },
-  {
-    "question_id": "2021_SEJ_P2_Q04",
-    "metadata": {
-      "year": 2021,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 4,
-      "topic": "Kedaulatan Negara",
-      "subtopic": "Kepentingan Mempertahankan Kedaulatan",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Kedaulatan merupakan kekuasaan tertinggi dan kewibawaan sesuatu negara yang bebas serta mempunyai hak untuk melaksanakan pemerintahan sendiri.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan dua ciri negara yang berdaulat.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Ciri 1: Mempunyai pemerintahan yang teratur dan berwibawa",
-              "expression": "Pemerintahan sendiri"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Ciri 2: Mempunyai sempadan yang diiktiraf, perundangan dan rakyat",
-              "expression": "Sempadan, perundangan & rakyat"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Bagaimanakah generasi muda hari ini dapat berperanan dalam mengekalkan kedaulatan negara?",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Memelihara perpaduan kaum dan mematuhi undang-undang negara",
-              "expression": "Perpaduan & patuh undang-undang"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Menghindari penyebaran fitnah atau berita palsu yang boleh menggugat kestabilan politik serta keselamatan negara",
-              "expression": "Kestabilan negara"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Mempunyai pemerintahan yang stabil serta perlembagaan/perundangan sendiri",
-          "expression": "1 markah"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Mempunyai sempadan negara yang jelas dan rakyat yang taat setia",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Mengamalkan semangat patriotisme dan menjaga perpaduan antara kaum",
-          "expression": "Fakta"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Menjamin kestabilan sosial serta mengelakkan campur tangan kuasa luar",
-          "expression": "Huraian"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Empat ciri negara berdaulat (pemerintahan, sempadan, perundangan, rakyat) dan peranan warganegara",
-        "common_mistake": "Pelajar hanya menyebut aspek ketenteraan pada soalan peranan rakyat sedangkan aspek perpaduan dan integriti maklumat juga penting."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SEJ_P1_Q02",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Usaha ke Arah Kemerdekaan",
-      "subtopic": "Sistem Ahli 1951",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Sistem Ahli telah dilaksanakan di Persekutuan Tanah Melayu dari tahun 1951 hingga 1955. Mengapakah sistem ini dianggap penting kepada penduduk tempatan?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Melatih pemimpin tempatan berkerajaan sendiri dan mentadbir portfolio kementerian" },
-        { "label": "B", "text": "Menamatkan serta-merta penglibatan Pesuruhjaya Tinggi British dalam pentadbiran" },
-        { "label": "C", "text": "Menghapuskan sistem pentadbiran negeri di seluruh Tanah Melayu" },
-        { "label": "D", "text": "Menggubal Perlembagaan Persekutuan Tanah Melayu yang merdeka" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Sistem Ahli menjadi tapak asas untuk melatih penduduk tempatan menerajui pentadbiran negara sebelum mencapai kemerdekaan.",
-          "expression": "Latihan berkerajaan sendiri"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Kepentingan Sistem Ahli (1951–1955) sebagai latihan mentadbir bertaraf kabinet bagi pemimpin pelbagai kaum",
-        "common_mistake": "Pelajar menyangka Sistem Ahli terus memberi kemerdekaan penuh, sedangkan Pesuruhjaya Tinggi British masih mempengerusikannya."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SEJ_P2_Q04",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 4,
-      "topic": "Persekutuan Tanah Melayu 1948",
-      "subtopic": "Kesan Penubuhan PTM 1948",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "passage",
-        "title": "Petikan Sumber: Perjanjian Persekutuan Tanah Melayu 1948",
-        "text": "Persekutuan Tanah Melayu 1948 yang ditubuhkan pada 1 Februari 1948 telah mengembalikan kedudukan Raja-raja Melayu sebagai raja berperlembagaan melalui penubuhan Majlis Raja-Raja. Selain itu, syarat kewarganegaraan diperketatkan bagi menjaga hak istimewa orang Melayu dan kepentingan sah kaum lain.",
-        "source": "Adaptasi Dokumen Sejarah Tingkatan 4"
       },
-      "stem_text": "Berdasarkan petikan di atas dan pengetahuan sejarah anda, jawab soalan-soalan berikut.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan dua ciri utama pentadbiran Persekutuan Tanah Melayu 1948.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Ciri 1: Penubuhan Majlis Raja-Raja yang mengiktiraf kuasa dan kedudukan Raja-raja Melayu",
-              "expression": "Majlis Raja-Raja"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Ciri 2: Gabungan 9 negeri Melayu dan 2 Negeri Selat (Pulau Pinang dan Melaka) di bawah Pesuruhjaya Tinggi British serta syarat kewarganegaraan yang lebih ketat",
-              "expression": "Gabungan negeri & syarat kerakyatan"
-            }
+      {
+        "nombor": 4,
+        "halaman": 94,
+        "soalan": "Pasangan pernyataan yang manakah betul tentang tujuan gerakan nasionalisme di Thailand dengan gerakan nasionalisme di negara lain di Asia Tenggara?",
+        "pilihan": {
+          "A": {
+            "Gerakan Nasionalisme di Thailand": "Menentang kuasa asing",
+            "Gerakan Nasionalisme di Negara Lain di Asia Tenggara": "Menentang sistem beraja"
+          },
+          "B": {
+            "Gerakan Nasionalisme di Thailand": "Menentang raja berkuasa mutlak",
+            "Gerakan Nasionalisme di Negara Lain di Asia Tenggara": "Menentang penjajahan oleh kuasa asing"
+          },
+          "C": {
+            "Gerakan Nasionalisme di Thailand": "Mengembalikan kuasa bangsawan",
+            "Gerakan Nasionalisme di Negara Lain di Asia Tenggara": "Mengembalikan kuasa golongan agama"
+          },
+          "D": {
+            "Gerakan Nasionalisme di Thailand": "Membela nasib kaum imigran",
+            "Gerakan Nasionalisme di Negara Lain di Asia Tenggara": "Mengurangkan bilangan kaum imigran"
+          }
+        }
+      },
+      {
+        "nombor": 5,
+        "halaman": 95,
+        "soalan": "Perang Dunia Pertama tercetus pada tahun 1914 memberi kesan besar terhadap penduduk dunia. Mengapakah perang tersebut tercetus?",
+        "pilihan": {
+          "A": "Pembunuhan pewaris takhta Austria - Hungary",
+          "B": "Pencerobohan terhadap wilayah Jerman",
+          "C": "Persengketaan Rusia dengan Britain",
+          "D": "Pengeboman Pearl Harbour"
+        }
+      },
+      {
+        "nombor": 6,
+        "halaman": 95,
+        "teks_pengenalan": "Pakatan kuasa berikut ditubuhkan di Eropah pada awal abad ke-20.",
+        "maklumat": [
+          "Kuasa Tengah",
+          "Pakatan Bertiga"
+        ],
+        "soalan": "Antara berikut, yang manakah faktor pencetus peperangan antara kedua-dua pakatan kuasa tersebut?",
+        "pernyataan": {
+          "I": "Perjuangan untuk mengekalkan kemerdekaan",
+          "II": "Perlumbaan untuk memperluas kawasan pengaruh",
+          "III": "Persaingan untuk menguasai sumber bahan mentah",
+          "IV": "Percubaan untuk mewujudkan pertubuhan antarabangsa"
+        },
+        "pilihan": {
+          "A": "I dan II",
+          "B": "I dan IV",
+          "C": "II dan III",
+          "D": "III dan IV"
+        }
+      },
+      {
+        "nombor": 7,
+        "halaman": 95,
+        "teks_pengenalan": "Maklumat berikut berkaitan dengan fahaman ideologi politik.",
+        "maklumat": {
+          "X": "Sesuatu fahaman politik yang menjadikan ekonomi dan barang pengguna sebagai milik negara."
+        },
+        "soalan": "Apakah X?",
+        "pilihan": {
+          "A": "Feudalisme",
+          "B": "Sosialisme",
+          "C": "Kapitalisme",
+          "D": "Komunisme"
+        }
+      },
+      {
+        "nombor": 8,
+        "halaman": 95,
+        "soalan": "Mengapakah Raja-raja Melayu dari Kedah, Perak dan Johor menghantar surat bantahan kepada George Henry Hall di London pada tahun 1946?",
+        "pilihan": {
+          "A": "Mengkritik undang-undang Barat",
+          "B": "Memaklumkan keputusan mesyuarat",
+          "C": "Menghalang British melanggar perjanjian",
+          "D": "Mendakwa diperdaya wakil kerajaan British"
+        }
+      },
+      {
+        "nombor": 9,
+        "halaman": 96,
+        "teks_pengenalan": "Perkara berikut merupakan satu daripada syarat Malayan Union yang dilaksanakan oleh British pada tahun 1946.",
+        "maklumat": "Kerakyatan jus soli",
+        "soalan": "Mengapakah orang Melayu menentang syarat tersebut?",
+        "pilihan": {
+          "A": "Persaingan dengan orang asing",
+          "B": "Taraf negeri naungan dikekalkan",
+          "C": "Kuasa golongan pembesar meluas",
+          "D": "Fahaman komunis mudah bertapak"
+        }
+      },
+      {
+        "nombor": 10,
+        "halaman": 96,
+        "soalan": "Pada 1 Julai 1946, Vyner Brooke menyerahkan Sarawak kepada kerajaan British. Apakah kesan tindakan Vyner Brooke tersebut terhadap Sarawak?",
+        "pilihan": {
+          "A": "Mendapat taraf pemerintahan sendiri",
+          "B": "Menjadi tanah jajahan kuasa asing",
+          "C": "Kaum imigran semakin berkurang",
+          "D": "Wilayah-wilayah kecil bersatu"
+        }
+      },
+      {
+        "nombor": 11,
+        "halaman": 96,
+        "soalan": "Perjanjian Persekutuan Tanah Melayu 1948 telah ditandatangani oleh Raja-raja Melayu pada 1 Februari 1948. Apakah kesan perjanjian tersebut terhadap Tanah Melayu?",
+        "pilihan": {
+          "A": "Komposisi kaum seimbang",
+          "B": "Berpeluang berkerajaan sendiri",
+          "C": "Kuasa kerajaan negeri berkurang",
+          "D": "Undang-undang tradisional mansuh"
+        }
+      },
+      {
+        "nombor": 12,
+        "halaman": 96,
+        "soalan": "Mengapakah British bersetuju menerima cadangan pembentukan Persekutuan Tanah Melayu 1948?",
+        "pilihan": {
+          "A": "Memudahkan pelaksanaan pilihan raya umum",
+          "B": "Melambatkan proses kemerdekaan tanah air",
+          "C": "Mengurangkan pengaruh golongan radikal",
+          "D": "Memulihkan kuasa golongan bangsawan"
+        }
+      },
+      {
+        "nombor": 13,
+        "halaman": 96,
+        "soalan": "Sistem pendaftaran kebangsaan dan kad pengenalan diperkenalkan pada tahun 1948. Bagaimanakah langkah tersebut dapat membantu British melemahkan komunis?",
+        "pilihan": {
+          "A": "Menambah anggota keselamatan kerajaan",
+          "B": "Meningkatkan kesetiaan rakyat terhadap kerajaan",
+          "C": "Memudahkan pengiraan jumlah penduduk tempatan",
+          "D": "Memudahkan pihak berkuasa mengenal pasti orang awam"
+        }
+      },
+      {
+        "nombor": 14,
+        "halaman": 97,
+        "teks_pengenalan": "Maklumat berikut berkaitan dengan pertubuhan politik di Tanah Melayu.",
+        "jadual": [
+          {
+            "Tahun": 1938,
+            "Pertubuhan": "Kesatuan Melayu Muda"
+          },
+          {
+            "Tahun": 1945,
+            "Pertubuhan": "Parti Kebangsaan Melayu Malaya"
+          }
+        ],
+        "soalan": "Apakah persamaan matlamat perjuangan pertubuhan tersebut?",
+        "pilihan": {
+          "A": "Konsep “Merdeka dengan Darah”",
+          "B": "Merdeka melalui konsep Melayu Raya",
+          "C": "Mengutamakan slogan Malaya untuk Melayu",
+          "D": "Penubuhan sebuah parti politik pelbagai kaum"
+        }
+      },
+      {
+        "nombor": 15,
+        "halaman": 97,
+        "soalan": "Sistem Ahli diperkenalkan di Tanah Melayu pada tahun 1951. Bagaimanakah sistem tersebut dapat memperkukuh perpaduan rakyat?",
+        "pilihan": {
+          "A": "Ahli dipantau oleh suruhanjaya bebas",
+          "B": "Undang-undang anti perkauman digubal",
+          "C": "Ahli dilantik dalam kalangan pelbagai kaum",
+          "D": "Mewajibkan penggunaan bahasa kebangsaan"
+        }
+      },
+      {
+        "nombor": 16,
+        "halaman": 97,
+        "teks_pengenalan": "Maklumat berikut merujuk kepada keanggotaan Sistem Ahli.",
+        "jadual": [
+          {
+            "Nama Ahli": "Dato' Onn Jaafar",
+            "Portfolio": "Ahli Dalam Negeri"
+          },
+          {
+            "Nama Ahli": "Dr. Lee Tiang Keng",
+            "Portfolio": "Ahli Kesihatan"
+          },
+          {
+            "Nama Ahli": "Dato' E.E.C Thuraisingam",
+            "Portfolio": "Ahli Pelajaran"
+          }
+        ],
+        "soalan": "Apakah peranan ahli tersebut?",
+        "pernyataan": {
+          "I": "Mengetuai portfolio",
+          "II": "Meluluskan undang-undang",
+          "III": "Membuat dasar tertinggi negara",
+          "IV": "Menguruskan pentadbiran harian jabatan"
+        },
+        "pilihan": {
+          "A": "I dan II",
+          "B": "I dan IV",
+          "C": "II dan III",
+          "D": "III dan IV"
+        }
+      },
+      {
+        "nombor": 17,
+        "halaman": 98,
+        "soalan": "Mengapakah pilihan raya umum pertama Tanah Melayu pada tahun 1955 diadakan?",
+        "pernyataan": {
+          "I": "Mengawal pemberian kerakyatan kepada orang asing",
+          "II": "Memperkukuh kerjasama rakyat dalam politik",
+          "III": "Mempercepat proses kemerdekaan tanah air",
+          "IV": "Menghalang kemasukan kaum imigran"
+        },
+        "pilihan": {
+          "A": "I dan II",
+          "B": "I dan IV",
+          "C": "II dan III",
+          "D": "III dan IV"
+        }
+      },
+      {
+        "nombor": 18,
+        "halaman": 98,
+        "soalan": "Kabinet pertama dibentuk selepas pilihan raya umum di Tanah Melayu pada tahun 1955. Mengapakah pembentukan kabinet tersebut penting?",
+        "pilihan": {
+          "A": "Menyekat pengaruh komunis",
+          "B": "Memperkukuh kesetiaan rakyat",
+          "C": "Membuktikan penyatuan parti politik",
+          "D": "Memperjuangkan pentadbiran tempatan"
+        }
+      },
+      {
+        "nombor": 19,
+        "halaman": 98,
+        "soalan": "Apakah isu yang menjadi perhatian terma rujukan Suruhanjaya Perlembagaan dalam merangka Perlembagaan Persekutuan Tanah Melayu 1957?",
+        "pilihan": {
+          "A": "Mengekalkan raja berkuasa mutlak",
+          "B": "Mewujudkan kerajaan negeri yang kuat",
+          "C": "Menyediakan satu bentuk kewarganegaraan",
+          "D": "Mengukuhkan kedudukan rakyat pelbagai kaum"
+        }
+      },
+      {
+        "nombor": 20,
+        "halaman": 98,
+        "soalan": "Apakah yang perlu dilakukan sebagai rakyat dalam sebuah negara yang merdeka?",
+        "pilihan": {
+          "A": "Membebaskan diri daripada pengaruh asing yang negatif",
+          "B": "Meningkatkan usaha demi kepentingan peribadi",
+          "C": "Meninggalkan norma-norma tradisional bangsa",
+          "D": "Menyumbang dana untuk pemimpin"
+        }
+      },
+      {
+        "nombor": 21,
+        "halaman": 98,
+        "teks_pengenalan": "Maklumat berikut berkaitan pengisytiharan darurat di negara kita.",
+        "maklumat": [
+          "Peristiwa berdarah 13 Mei 1969",
+          "Jerebu 1997, 2005, 2013",
+          "Wabak Covid-19, 2021"
+        ],
+        "soalan": "Mengapakah kerajaan melaksanakan tindakan tersebut?",
+        "pilihan": {
+          "A": "Menyekat campur tangan negara asing",
+          "B": "Keharmonian hidup rakyat dipelihara",
+          "C": "Kesetiaan rakyat dapat ditingkatkan",
+          "D": "Melicinkan pemindahan penduduk"
+        }
+      },
+      {
+        "nombor": 22,
+        "halaman": 99,
+        "soalan": "Apakah maksud negara yang berdaulat?",
+        "pilihan": {
+          "A": "Memiliki pemerintahan sendiri",
+          "B": "Mempunyai wilayah yang luas",
+          "C": "Mendapat naungan kuasa besar",
+          "D": "Mengamalkan sistem demokrasi"
+        }
+      },
+      {
+        "nombor": 23,
+        "halaman": 99,
+        "soalan": "Mengapakah British memperkenalkan Charter of Justice di Negeri-Negeri Selat pada abad ke-19?",
+        "pilihan": {
+          "A": "Membendung keganasan komunis",
+          "B": "Mempelbagaikan kegiatan ekonomi",
+          "C": "Menghalang campur tangan kuasa asing",
+          "D": "Mengelakkan penindasan terhadap penduduk"
+        }
+      },
+      {
+        "nombor": 24,
+        "halaman": 99,
+        "soalan": "Pada tahun 1963, Perlembagaan Persekutuan Tanah Melayu telah dipinda. Mengapakah pindaan tersebut dilakukan?",
+        "pilihan": {
+          "A": "Pemansuhan darurat",
+          "B": "Pemisahan Singapura",
+          "C": "Pembubaran Parlimen",
+          "D": "Pembentukan Malaysia"
+        }
+      },
+      {
+        "nombor": 25,
+        "halaman": 99,
+        "soalan": "Apakah perkara yang berkaitan dengan sistem Demokrasi Berparlimen yang diamalkan oleh Malaysia sejak merdeka?",
+        "pilihan": {
+          "A": "Perlembagaan ditetapkan oleh Yang di-Pertuan Agong",
+          "B": "Pentadbiran dikuasai monarki berkuasa mutlak",
+          "C": "Badan kehakiman menggubal undang-undang",
+          "D": "Rakyat terlibat dalam pemerintahan negara"
+        }
+      },
+      {
+        "nombor": 26,
+        "halaman": 99,
+        "teks_pengenalan": "Maklumat berikut berkaitan dengan ketua utama Persekutuan dan Negeri.",
+        "maklumat": [
+          "Selangor",
+          "Pahang",
+          "Perak",
+          "Negeri Sembilan"
+        ],
+        "soalan": "Mengapakah British menyatukan negeri-negeri tersebut dalam sebuah Persekutuan?",
+        "pilihan": {
+          "A": "Meningkatkan kutipan cukai",
+          "B": "Memperkukuh kuasa sultan",
+          "C": "Memudahkan pentadbiran",
+          "D": "Mengawal kaum dagang"
+        }
+      },
+      {
+        "nombor": 27,
+        "halaman": 100,
+        "soalan": "Perlembagaan Persekutuan memberikan kuasa tambahan di bawah Senarai Negeri kepada Sarawak dan Sabah. Apakah kuasa tambahan tersebut?",
+        "pilihan": {
+          "A": "Pertahanan",
+          "B": "Hak kewarganegaraan",
+          "C": "Undang-undang Islam",
+          "D": "Mahkamah Anak Negeri"
+        }
+      },
+      {
+        "nombor": 28,
+        "halaman": 100,
+        "teks_pengenalan": "Jadual berikut berkaitan kuasa Yang di-Pertuan Agong dalam Persekutuan.",
+        "jadual": {
+          "tajuk": "Yang di-Pertuan Agong",
+          "lajur": [
+            "Eksekutif",
+            "X",
+            "Kehakiman"
           ]
         },
-        {
-          "label": "(b)",
-          "text": "Mengapakah Persekutuan Tanah Melayu 1948 penting dalam merintis jalan ke arah perpaduan kaum?",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Mewujudkan kerjasama politik antara kaum melalui Jawatankuasa Hubungan Antara Kaum (CLC)",
-              "expression": "Kerjasama antara kaum"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Membolehkan kompromi terhadap hak istimewa orang Melayu dan kewarganegaraan bukan Melayu ke arah kemerdekaan",
-              "expression": "Kompromi politik"
-            }
-          ]
+        "soalan": "Apakah bidang kuasa X?",
+        "pilihan": {
+          "A": "Membuat pengisytiharan darurat",
+          "B": "Mempunyai kuasa pengampunan",
+          "C": "Memperkenan perubahan sempadan",
+          "D": "Melantik menteri dalam pentadbiran"
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Mengembalikan kedudukan Raja-raja Melayu melalui Majlis Raja-Raja",
-          "expression": "1 markah"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Syarat kewarganegaraan diperketatkan berbanding Malayan Union",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Memupuk rundingan dan kerjasama antara kaum (CLC)",
-          "expression": "Fakta"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Mengukuhkan asas toleransi bagi mencapai kemerdekaan bersama",
-          "expression": "Huraian"
+      },
+      {
+        "nombor": 29,
+        "halaman": 100,
+        "soalan": "Mengapakah pembentukan Malaysia ditunda dari 31 Ogos 1963 ke 16 September 1963?",
+        "pilihan": {
+          "A": "Tentangan daripada negara jiran",
+          "B": "Sekatan perdagangan oleh negara lain",
+          "C": "Serangan Tentera Nasional Kalimantan Utara",
+          "D": "Halangan Pertubuhan Bangsa-Bangsa Bersatu"
         }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Ciri Persekutuan Tanah Melayu 1948 dan kepentingannya dalam kerjasama kaum serta kedaulatan Raja-raja Melayu",
-        "common_mistake": "Pelajar sering memasukkan Singapura sebagai ahli Persekutuan Tanah Melayu 1948, sedangkan Singapura kekal sebagai Tanah Jajahan Mahkota yang berasingan."
+      },
+      {
+        "nombor": 30,
+        "halaman": 100,
+        "soalan": "Apakah faktor yang menjayakan kemerdekaan dan pembentukan Malaysia?",
+        "pilihan": {
+          "A": "Penduduk terdiri daripada pelbagai bangsa",
+          "B": "Desakan daripada kumpulan radikal",
+          "C": "Semangat toleransi menjadi amalan",
+          "D": "Pemimpin menjaga kepentingan kaum masing-masing"
+        }
+      },
+      {
+        "nombor": 31,
+        "halaman": 100,
+        "soalan": "Mengapakah Pilihan Raya Umum Ketiga menjadi pencetus berlakunya peristiwa rusuhan kaum pada 13 Mei 1969?",
+        "pilihan": {
+          "A": "Kewibawaan calon pilihan raya dipertikai",
+          "B": "Kempen melibatkan isu sensitiviti kaum",
+          "C": "Keputusan pemilihan tidak adil",
+          "D": "Keadaan politik negara asing"
+        }
+      },
+      {
+        "nombor": 32,
+        "halaman": 100,
+        "soalan": "Penyebaran berita palsu telah menyukarkan usaha Majlis Gerakan Negara (MAGERAN) menyelesaikan konflik peristiwa 13 Mei 1969. Bagaimanakah kerajaan berusaha mengatasi penyebaran berita palsu tersebut?",
+        "pernyataan": {
+          "I": "Menggantung penerbitan akhbar tempatan",
+          "II": "Mengawal penulisan oleh wartawan tempatan",
+          "III": "Merombak semula struktur Jabatan Penerangan",
+          "IV": "Menguatkuasa Akta Hasutan 1948"
+        },
+        "pilihan": {
+          "A": "I dan II",
+          "B": "I dan IV",
+          "C": "II dan III",
+          "D": "III dan IV"
+        }
+      },
+      {
+        "nombor": 33,
+        "halaman": 101,
+        "teks_pengenalan": "Maklumat berikut berkaitan matlamat pembentukan Dasar Kebudayaan Kebangsaan.",
+        "maklumat": [
+          "Mengukuhkan perpaduan bangsa",
+          "Memelihara keperibadian kebangsaan",
+          "Mempertingkatkan kualiti kehidupan"
+        ],
+        "soalan": "Bagaimanakah matlamat tersebut boleh dicapai?",
+        "pilihan": {
+          "A": "Menggalakkan perkahwinan campur",
+          "B": "Menubuhkan kongres kepelbagaian kaum",
+          "C": "Memperkasakan penggunaan bahasa asing",
+          "D": "Memperkenalkan Program Citrawarna Kebangsaan"
+        }
+      },
+      {
+        "nombor": 34,
+        "halaman": 101,
+        "teks_pengenalan": "Maklumat berikut berkaitan dengan perkembangan kurikulum pendidikan di Malaysia.",
+        "jadual": [
+          {
+            "Tahun": 1982,
+            "Kurikulum": "Kurikulum Baru Sekolah Rendah (KBSR)"
+          },
+          {
+            "Tahun": 1988,
+            "Kurikulum": "Kurikulum Bersepadu Sekolah Menengah (KBSM)"
+          }
+        ],
+        "soalan": "Apakah persamaan kandungan kurikulum tersebut?",
+        "pilihan": {
+          "A": "Kenaikan darjah dan tingkatan secara automatik",
+          "B": "Menekankan aktiviti berkaitan kursus kemahiran",
+          "C": "Menggalakkan penggunaan bahasa Inggeris dan asing",
+          "D": "Kemahiran aliran vokasional dan teknikal diperkenalkan"
+        }
+      },
+      {
+        "nombor": 35,
+        "halaman": 101,
+        "teks_pengenalan": "Senarai berikut berkaitan rancangan pembangunan di bawah Dasar Ekonomi Baru.",
+        "maklumat": [
+          "Rancangan Malaysia Kedua (1971-1975)",
+          "Rancangan Malaysia Ketiga (1976-1980)"
+        ],
+        "soalan": "Mengapakah rancangan tersebut diperkenalkan?",
+        "pilihan": {
+          "A": "Mengimbangi sosioekonomi rakyat",
+          "B": "Mengukuhkan keamanan serantau",
+          "C": "Memanfaatkan sumber tempatan",
+          "D": "Melancarkan pentadbiran negara"
+        }
+      },
+      {
+        "nombor": 36,
+        "halaman": 101,
+        "soalan": "Apakah matlamat Dasar Penswastaan yang dilancarkan dalam Rancangan Malaysia Keempat pada bulan Mac 1983?",
+        "pilihan": {
+          "A": "Memperhebat pembukaan tanah",
+          "B": "Meningkatkan kemudahan fizikal",
+          "C": "Meningkatkan kualiti perkhidmatan",
+          "D": "Mengimbangi pemilikan harta antara kaum"
+        }
+      },
+      {
+        "nombor": 37,
+        "halaman": 102,
+        "teks_pengenalan": "Maklumat berikut berkaitan agensi yang ditubuhkan untuk meningkatkan pencapaian ekonomi masyarakat luar bandar.",
+        "maklumat": [
+          "Lembaga Kemajuan Johor Tenggara (KEJORA)",
+          "Lembaga Kemajuan Terengganu Tengah (KETENGAH)",
+          "Lembaga Kemajuan Pahang Tenggara (DARA)"
+        ],
+        "soalan": "Bagaimanakah agensi tersebut berperanan?",
+        "pilihan": {
+          "A": "Membaikpulih penempatan tersusun",
+          "B": "Memperluas tanaman komersial",
+          "C": "Menubuhkan institusi kewangan",
+          "D": "Memberi bantuan dana"
+        }
+      },
+      {
+        "nombor": 38,
+        "halaman": 102,
+        "soalan": "Apakah kesan tindakan berikut terhadap negara kita?",
+        "jadual": [
+          {
+            "Isu": "Pencerobohan kuasa asing di Palestin dan Iraq",
+            "Tindakan Malaysia": "Menyuarakan pandangan tentang isu pencerobohan luar"
+          }
+        ],
+        "pilihan": {
+          "A": "Menaikkan imej negara",
+          "B": "Mendapat bantuan pertahanan",
+          "C": "Mengelakkan persaingan kuasa",
+          "D": "Mempertahankan keselamatan negara"
+        }
+      },
+      {
+        "nombor": 39,
+        "halaman": 102,
+        "soalan": "Malaysia menjalin hubungan serantau dengan beberapa buah negara. Apakah kesan hubungan tersebut?",
+        "pilihan": {
+          "A": "Kemasukan imigran bertambah",
+          "B": "Hasil bumi dikongsi bersama",
+          "C": "Wilayah pentadbiran meluas",
+          "D": "Kedaulatan negara terjamin"
+        }
+      },
+      {
+        "nombor": 40,
+        "halaman": 102,
+        "soalan": "Apakah isu yang dibincangkan dalam persidangan berikut?",
+        "maklumat": "Sidang Kemuncak Bumi di Rio de Janeiro, Brazil pada 3 hingga 14 Jun 1992.",
+        "pilihan": {
+          "A": "Polarisasi kaum",
+          "B": "Kepadatan penduduk",
+          "C": "Kekurangan bekalan air",
+          "D": "Pencemaran alam sekitar"
+        }
       }
-    }
+    ]
   },
   {
-    "question_id": "2023_SEJ_P1_Q02",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Warisan Negara Bangsa",
-      "subtopic": "Undang-undang Kesultanan Melayu Melaka",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Apakah peranan utama Hukum Kanun Melaka dalam pentadbiran Kesultanan Melayu Melaka?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Mengawal peraturan perdagangan serta tugas nakhoda dan anak kapal di laut" },
-        { "label": "B", "text": "Menetapkan hukum jenayah, bidang kuasa sultan dan pembesar, serta undang-undang keluarga" },
-        { "label": "C", "text": "Menentukan kadar cukai pelabuhan yang dikenakan oleh Syahbandar kepada pedagang asing" },
-        { "label": "D", "text": "Mengatur sistem pilihan raya pemimpin di wilayah naungan Melaka" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "B",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Hukum Kanun Melaka mengandungi 44 fasal yang merangkumi jenayah, bidang kuasa sultan/pembesar, kekeluargaan dan ekonomi.",
-          "expression": "Undang-undang bertulis di darat"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Perbezaan antara Hukum Kanun Melaka (pentadbiran & jenayah di darat) dengan Undang-Undang Laut Melaka (pelayaran & perdagangan laut)",
-        "common_mistake": "Pelajar sering tertukar peranan Hukum Kanun Melaka dengan Undang-Undang Laut Melaka (pilihan A)."
-      }
-    }
-  },
-  {
-    "question_id": "2023_SEJ_P2_Q04",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sejarah",
-      "subject_code": "1249",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 4,
-      "topic": "Dasar Ekonomi Baru (DEB)",
-      "subtopic": "Strategi Serampang Dua Mata",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Dasar Ekonomi Baru (DEB) dilaksanakan dari tahun 1970 hingga 1990 melalui strategi serampang dua mata untuk memulihkan ketidakseimbangan sosioekonomi.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan dua matlamat utama strategi serampang dua mata DEB.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Matlamat 1: Membasmi kemiskinan tanpa mengira kaum dengan menambah pendapatan dan peluang pekerjaan",
-              "expression": "Pembasmian kemiskinan"
+    "peperiksaan": "Sijil Pelajaran Malaysia",
+    "tahun": 2024,
+    "mata_pelajaran": "Sejarah",
+    "kod_kertas": "1249/2",
+    "kertas": "Kertas 2",
+    "masa": "2 jam 30 minit",
+    "pihak_berkuasa": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+    "hak_cipta": "2024 Hak Cipta Kerajaan Malaysia",
+    "jumlah_halaman_bercetak": 23,
+    "jumlah_halaman_tidak_bercetak": 1,
+    "nota_penerbit": "Bilangan halaman dalam buku ini telah diubah suai",
+    "halaman_sumber": "104–111",
+    "arahan_am": [
+      "Tulis nombor pengenalan diri dan angka giliran anda pada petak yang disediakan.",
+      "Kertas peperiksaan ini mengandungi dua bahagian: Bahagian A dan Bahagian B.",
+      "Jawapan hendaklah ditulis pada ruang jawapan yang disediakan di dalam kertas peperiksaan ini.",
+      "Kertas peperiksaan ini hendaklah diserahkan kepada pengawas peperiksaan pada akhir peperiksaan."
+    ],
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "markah": 40,
+        "arahan": "Jawab semua soalan.",
+        "bilangan_soalan": 4,
+        "soalan_wajib_dijawab": 4,
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 104,
+            "markah": 10,
+            "konteks": "Kemunculan kesedaran nasionalisme berlaku di Tanah Melayu dan dikebanyakan negara yang pernah dijajah terutama di Asia dan Asia Barat.",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": "Nyatakan dua faktor kemunculan gerakan nasionalisme di negara kita pada awal abad ke-20.",
+                "bilangan_jawapan": 2
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "soalan": "Jelaskan faktor-faktor kemunculan gerakan nasionalisme di 1(a)."
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "soalan": "Mengapakah semangat cinta akan negara penting kepada generasi muda?"
+              }
+            ]
+          },
+          {
+            "nombor": 2,
+            "halaman": 105,
+            "markah": 10,
+            "konteks": "Syarikat Borneo Utara British (SBUB) menyerahkan Sabah kepada British melalui satu perjanjian yang ditandatangani pada 26 Jun 1946.",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": "Nyatakan dua sebab Sabah diserahkan kepada British.",
+                "bilangan_jawapan": 2
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "soalan": "Jelaskan reaksi penduduk tempatan terhadap penyerahan tersebut."
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "teks_pengenalan": "Maklumat berikut berkaitan isu tuntutan Sulu ke atas Sabah.",
+                "bahan_rangsangan": {
+                  "jenis": "petikan",
+                  "ringkasan": "Kerajaan memberi jaminan akan terus mempertahankan maruah dan kedaulatan Malaysia.",
+                  "sumber": "https://www.utusan.com.my, 9 Mei 2023"
+                },
+                "soalan": "Ulaskan."
+              }
+            ]
+          },
+          {
+            "nombor": 3,
+            "halaman": 106,
+            "markah": 10,
+            "konteks": "Maklumat berikut berkaitan dengan peringkat dalam pentadbiran kerajaan Malaysia.",
+            "maklumat": [
+              "Kerajaan Persekutuan",
+              "Kerajaan Negeri",
+              "Kerajaan Tempatan"
+            ],
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 3,
+                "soalan": "Senaraikan tiga bidang kuasa Kerajaan Persekutuan.",
+                "bilangan_jawapan": 3
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "soalan": "Mengapakah wujud pembahagian kuasa antara Kerajaan Persekutuan dan Kerajaan Negeri?"
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "soalan": "Kerajaan Tempatan berperanan penting dalam menentukan kesejahteraan rakyat. Buktikan."
+              }
+            ]
+          },
+          {
+            "nombor": 4,
+            "halaman": 107,
+            "markah": 10,
+            "konteks": "Keratan akhbar berikut berkaitan ancaman keselamatan yang dilakukan oleh komunis di Semenanjung Malaysia.",
+            "bahan_rangsangan": {
+              "jenis": "keratan_akhbar",
+              "tajuk_utama": "KPN DIBUNUH DENGAN KEJAM",
+              "sumber": "Utusan Malaysia, 8 Jun 1974",
+              "penerangan": "Keratan akhbar Utusan Malaysia bertarikh 8 Jun 1974 mengenai pembunuhan Ketua Polis Negara (Tan Sri Abdul Rahman Hashim) dengan tajuk 'KPN DIBUNUH DENGAN KEJAM' dan 'Gugurnya Seorang Yang Berjasa Besar'."
             },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Matlamat 2: Menyusun semula masyarakat untuk mengurangkan dan menghapuskan pengenalan kaum mengikut fungsi ekonomi",
-              "expression": "Penyusunan semula masyarakat"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Berikan dua langkah yang dilaksanakan oleh kerajaan untuk menjayakan matlamat DEB di kawasan luar bandar.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Langkah 1: Pembukaan tanah baharu dan penempatan semula melalui FELDA dan FELCRA",
-              "expression": "Rancangan tanah FELDA"
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": "Mengapakah komunis melakukan tindakan tersebut?"
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "soalan": "Bagaimanakah kerajaan bertindak bagi mengatasi ancaman komunis?"
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "soalan": "Keamanan dan keharmonian kaum adalah penting bagi menjamin kemakmuran sebuah negara maju. Jelaskan."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "markah": 60,
+        "arahan": "Jawab tiga soalan sahaja. Tulis jawapan anda pada ruang yang disediakan di halaman 12 hingga halaman 23.",
+        "bilangan_soalan": 5,
+        "soalan_wajib_dijawab": 3,
+        "soalan": [
+          {
+            "nombor": 5,
+            "halaman": 108,
+            "markah": 20,
+            "konteks": "Perang Dunia Kedua (1939-1945) berlaku di Eropah dan Asia Pasifik melibatkan dua pakatan iaitu Kuasa Paksi dan Kuasa Bersekutu.",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 6,
+                "soalan": "Jelaskan faktor tercetusnya Perang Dunia Kedua di Eropah."
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 6,
+                "soalan": "Hasil kerjasama dan kesepakatan pihak Bersekutu akhirnya membawa kepada tamatnya Perang Dunia Kedua di Eropah. Bincangkan."
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 8,
+                "arahan": "Teliti poster berikut.",
+                "bahan_rangsangan": {
+                  "jenis": "poster_gambar",
+                  "penerangan": "Kolaj empat gambar peperangan dan kemusnahan: letupan bom dan asap di kawasan bandar, penyelamat mencari mangsa di celah runtuhan bangunan, orang awam berlari menyelamatkan diri, dan kemusnahan bangunan akibat konflik."
+                },
+                "soalan": "Beri mesej anda kepada pemimpin dunia supaya dunia aman dan selamat untuk didiami."
+              }
+            ]
+          },
+          {
+            "nombor": 6,
+            "halaman": 109,
+            "markah": 20,
+            "konteks": "Maklumat berikut berkaitan jawatankuasa pelajaran yang ditubuhkan dalam usaha menyatupadukan rakyat.",
+            "maklumat": [
+              "Ordinan Pelajaran 1952",
+              "Laporan Woodhead 1955"
+            ],
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 6,
+                "soalan": "Terangkan perkara yang termaktub dalam Ordinan Pelajaran 1952."
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 6,
+                "soalan": "Laporan Woodhead 1955 mencadangkan peringkat rendah dan menengah di Sarawak dan Sabah diperkasakan. Huraikan."
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 8,
+                "arahan": "Baca maklumat dalam petikan berikut.",
+                "bahan_rangsangan": {
+                  "jenis": "petikan",
+                  "ringkasan": "Petikan menekankan kepentingan pendekatan inovatif dalam pendidikan di Malaysia termasuk kaedah pengajaran berpusatkan pelajar serta perubahan kurikulum, pengajaran dan penilaian agar Malaysia bergerak seiring dan mendahului trend progresif bagi mendidik generasi masa depan dengan lebih efektif.",
+                  "sumber": "Diubah suai daripada: Pembelajaran Sepanjang Hayat Asas Perubahan, titah Sultan Nazrin Muizzudin Shah, 6 Disember 2017"
+                },
+                "soalan": "Jelaskan maklumat yang terkandung dalam petikan tersebut."
+              }
+            ]
+          },
+          {
+            "nombor": 7,
+            "halaman": 109,
+            "markah": 20,
+            "konteks": "Rajah berikut berkaitan ciri utama Perlembagaan Persekutuan.",
+            "rajah": {
+              "jenis": "carta_hierarki",
+              "tajuk": "Perlembagaan Persekutuan",
+              "cabang": [
+                "Ciri Tradisional",
+                "Ciri Moden"
+              ]
             },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Langkah 2: Menyediakan bantuan subsidi baja, pinjaman modal serta menubuhkan agensi pemasaran hasil pertanian seperti FAMA",
-              "expression": "Sokongan pemasaran & modal"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Membasmi kemiskinan rakyat tanpa mengira kaum",
-          "expression": "1 markah"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Menyusun semula masyarakat agar kaum tidak lagi dikenal pasti mengikut fungsi ekonomi",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Pembangunan tanah dan petempatan luar bandar (FELDA/KEJORA)",
-          "expression": "1 markah"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Bantuan kredit, infrastruktur asas serta pemasaran hasil melalui FAMA",
-          "expression": "1 markah"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Dua tunggak utama DEB (membasmi kemiskinan + menyusun semula masyarakat) serta agensi pelaksana luar bandar",
-        "common_mistake": "Pelajar menulis 'membantu satu kaum sahaja' pada matlamat pertama, sedangkan pembasmian kemiskinan DEB adalah tanpa mengira kaum."
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 12,
+                "arahan": "Jelaskan ciri utama tersebut:",
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 6,
+                    "soalan": "Tradisional"
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 6,
+                    "soalan": "Moden"
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 8,
+                "arahan": "Baca maklumat dalam petikan berikut.",
+                "bahan_rangsangan": {
+                  "jenis": "petikan",
+                  "ringkasan": "Petikan menyatakan bahawa ketidakpatuhan terhadap undang-undang mencetuskan huru-hara dan menyukarkan proses pemulihan. Dalam negara demokrasi seperti Malaysia, tiada pihak boleh bertindak sesuka hati dan semua pihak wajib mematuhi undang-undang yang melindungi rakyat, raja serta pemerintahan.",
+                  "sumber": "Diubah suai daripada: Bernama, 10 Oktober 2018"
+                },
+                "soalan": "Berikan ulasan anda."
+              }
+            ]
+          },
+          {
+            "nombor": 8,
+            "halaman": 110,
+            "markah": 20,
+            "konteks": "Maklumat berikut berkaitan usaha memperkasa perpaduan kaum dan integrasi nasional.",
+            "maklumat": [
+              "Dasar Kebudayaan Kebangsaan",
+              "Bahasa Melayu sebagai bahasa ilmu dan bahasa perpaduan"
+            ],
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 6,
+                "soalan": "Jelaskan prinsip utama yang terkandung dalam Dasar Kebudayaan Kebangsaan."
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 6,
+                "soalan": "Terangkan langkah memartabatkan bahasa Melayu."
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 8,
+                "arahan": "Teliti gambar berikut.",
+                "bahan_rangsangan": {
+                  "jenis": "kolaj_poster",
+                  "teks_dalam_gambar": [
+                    "PERPADUAN PEMBANGUNAN NEGARA",
+                    "PERPADUAN TERAS KEKUATAN MALAYSIA — Masyarakat yang berbilang kaum menjadikan Malaysia dikenali di mata dunia",
+                    "SUKAN WADAH PERPADUAN",
+                    "Perpaduan Dalam Kepelbagaian"
+                  ],
+                  "penerangan": "Kolaj poster bertemakan perpaduan negara yang menampilkan murid pelbagai kaum dengan Jalur Gemilang, rakyat berbilang kaum, atlet sukan negara, dan seni budaya tradisional Malaysia."
+                },
+                "soalan": "Jelaskan mesej yang terkandung dalam gambar tersebut dan huraikan kepentingannya kepada pembentukan identiti negara."
+              }
+            ]
+          },
+          {
+            "nombor": 9,
+            "halaman": 111,
+            "markah": 20,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 4,
+                "soalan": "Jelaskan matlamat penggubalan Dasar Luar Malaysia."
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 8,
+                "soalan": "Terangkan faktor penggubalan Dasar Luar Malaysia."
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 8,
+                "arahan": "Baca petikan berikut.",
+                "bahan_rangsangan": {
+                  "jenis": "petikan",
+                  "ringkasan": "Kementerian Luar memaklumkan penghantaran 42 tan barangan bantuan kemanusiaan sumbangan rakyat Malaysia ke Syria bagi membantu mangsa gempa bumi, merangkumi makanan siap sedia dimakan, keperluan bayi, ubat-ubatan, empat generator, pakaian, selimut, kelengkapan perlindungan diri dan khemah hasil kerjasama rapat agensi kerajaan dan NGO.",
+                  "sumber": "https://www.hmetro.com.my/2023/02/937491"
+                },
+                "soalan": "Huraikan maklumat yang terkandung dalam petikan tersebut dan kepentingan mewujudkan hubungan harmoni dengan negara lain."
+              }
+            ]
+          }
+        ]
       }
-    }
+    ]
   }
 ]

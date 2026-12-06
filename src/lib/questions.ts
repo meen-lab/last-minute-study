@@ -28,8 +28,8 @@ function isLpmPaperArray(data: unknown): data is LpmPaperDocument[] {
     data.length > 0 &&
     typeof data[0] === "object" &&
     data[0] !== null &&
-    "bahagian" in data[0] &&
-    "kod_kertas" in data[0]
+    "kod_kertas" in data[0] &&
+    ("bahagian" in data[0] || "soalan" in data[0])
   );
 }
 
@@ -109,8 +109,30 @@ function flattenLpmPapers(
   for (const paper of sortedPapers) {
     const paperNumber = parsePaperNumber(paper);
     const safeCode = paper.kod_kertas.replace(/\//g, "-");
+    const sections =
+      paper.bahagian && paper.bahagian.length > 0
+        ? paper.bahagian
+        : paper.soalan
+        ? [
+            {
+              bahagian: "Objektif",
+              markah: paper.bilangan_soalan ?? paper.soalan.length,
+              arahan: paper.arahan,
+              bilangan_soalan: paper.bilangan_soalan ?? paper.soalan.length,
+              soalan: paper.soalan,
+            },
+          ]
+        : [];
 
-    for (const section of paper.bahagian) {
+    const isBilingual = sections.some((sec) =>
+      (sec.soalan ?? []).some(
+        (q) =>
+          (typeof q.soalan === "object" && q.soalan !== null) ||
+          (typeof q.konteks === "object" && q.konteks !== null)
+      )
+    );
+
+    for (const section of sections) {
       const sectionMeta = {
         bahagian: section.bahagian,
         tajuk: section.tajuk,
@@ -124,6 +146,7 @@ function flattenLpmPapers(
       const paperMeta = {
         peperiksaan: paper.peperiksaan,
         tahun: paper.tahun,
+        sesi: paper.sesi,
         mata_pelajaran: paper.mata_pelajaran,
         kod_kertas: paper.kod_kertas,
         kertas: paper.kertas,
@@ -132,6 +155,7 @@ function flattenLpmPapers(
         hak_cipta: paper.hak_cipta,
         arahan_am: paper.arahan_am ?? [],
         language,
+        isBilingual,
       };
 
       const biGroup = buildBiSectionGroup(section);

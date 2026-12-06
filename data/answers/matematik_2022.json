@@ -1,0 +1,1135 @@
+{
+  "peperiksaan": "Sijil Pelajaran Malaysia",
+  "tahun": 2022,
+  "sesi": "September (SPMU)",
+  "mata_pelajaran": "Matematik",
+  "kod_mata_pelajaran": "1449",
+  "jenis_dokumen": "Skema Pemarkahan / Jawapan",
+  "penerbit": "Pustaka Yakin Pelajar Sdn. Bhd.",
+  "halaman_sumber": "J21–J35",
+  "kertas_1": {
+    "kod_kertas": "1449/1",
+    "kertas": "Kertas 1",
+    "halaman": "J21–J27",
+    "soalan": [
+      {
+        "nombor": 1,
+        "halaman": "J21",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "$16\\left(\\frac{1}{\\sqrt[3]{64}}\\right)^{-1} = 16\\left(\\frac{1}{4}\\right)^{-1}$",
+          "$= 16(4)$",
+          "$= 64$"
+        ]
+      },
+      {
+        "nombor": 2,
+        "halaman": "J21",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$5.4 \\times 10^3 + 4.7 \\times 10^2 = 5.4 \\times 10^3 + 0.47 \\times 10^3$",
+          "$= (5.4 + 0.47) \\times 10^3$",
+          "$= 5.87 \\times 10^3$"
+        ]
+      },
+      {
+        "nombor": 3,
+        "halaman": "J21",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "A: $615_{10} - 46_{10} = 569_{10}$",
+          "B: $615_9 - 46_9 = 558_9$",
+          "C: $615_8 - 46_8 = 547_8$",
+          "D: $615_7 - 46_7 = 536_7$"
+        ]
+      },
+      {
+        "nombor": 4,
+        "halaman": "J21",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$\\text{RM}156.25 \\times 2.5\\% = \\text{RM}3.90625$",
+          "$= \\text{RM}3.91$ (tiga angka bererti / three significant figures)"
+        ]
+      },
+      {
+        "nombor": 5,
+        "halaman": "J21",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "A: $5.49 \\times 10^{-4} = 0.000549$",
+          "B: $5.48 \\times 10^{-3} = 0.00548$",
+          "C: $5.48 \\times 10^3 = 5\\,480$",
+          "D: $5.49 \\times 10^4 = 54\\,900$",
+          "$53\\,770, 54\\,320, 54\\,900, 55\\,420$"
+        ]
+      },
+      {
+        "nombor": 6,
+        "halaman": "J21",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "Modal Azhar / Azhar's capital = $\\text{RM}(5.3 \\times 10^4)$",
+          "Modal Baba / Baba's capital = $\\text{RM}(5.3 \\times 10^4) - \\text{RM}5\\,000$",
+          "Modal Chew / Chew's capital = $\\text{RM}(5.3 \\times 10^4) - \\text{RM}5\\,000$",
+          "Jumlah modal / Total amount of capital = $\\text{RM}(1.7 \\times 10^5)$",
+          "Modal Dolly / Dolly's capital",
+          "$= \\text{RM}(1.7 \\times 10^5) - \\text{RM}(5.3 \\times 10^4) - [\\text{RM}(5.3 \\times 10^4) - \\text{RM}5\\,000] - [\\text{RM}(5.3 \\times 10^4) - \\text{RM}5\\,000]$",
+          "$= \\text{RM}(17 \\times 10^4) - \\text{RM}(5.3 \\times 10^4) - [\\text{RM}(5.3 \\times 10^4) - \\text{RM}(0.5 \\times 10^4)] - [\\text{RM}(5.3 \\times 10^4) - \\text{RM}(0.5 \\times 10^4)]$",
+          "$= \\text{RM}(17 \\times 10^4) - \\text{RM}(5.3 \\times 10^4) - \\text{RM}(4.8 \\times 10^4) - \\text{RM}(4.8 \\times 10^4)$",
+          "$= \\text{RM}[(17 - 5.3 - 4.8 - 4.8) \\times 10^4]$",
+          "$= \\text{RM}(2.1 \\times 10^4)$"
+        ]
+      },
+      {
+        "nombor": 7,
+        "halaman": "J21",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "$m = \\frac{1 + n}{3 - 2n}$",
+          "$m(3 - 2n) = 1 + n$",
+          "$3m - 2mn = 1 + n$",
+          "$-n - 2mn = 1 - 3m$",
+          "$n + 2mn = 3m - 1$",
+          "$n(1 + 2m) = 3m - 1$",
+          "$n = \\frac{3m - 1}{1 + 2m}$"
+        ]
+      },
+      {
+        "nombor": 8,
+        "halaman": "J22",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$2m + 5 = 7(1 - m)$",
+          "$2m + 5 = 7 - 7m$",
+          "$2m + 7m = 7 - 5$",
+          "$9m = 2$",
+          "$m = \\frac{2}{9}$"
+        ]
+      },
+      {
+        "nombor": 9,
+        "halaman": "J22",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "$y - 6 < 2(2y + 3)$",
+          "$y - 6 < 4y + 6$",
+          "$y - 4y < 6 + 6$",
+          "$-3y < 12$",
+          "$y > \\frac{12}{-3}$",
+          "$y > -4$"
+        ]
+      },
+      {
+        "nombor": 10,
+        "halaman": "J22",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "$-3x + 5 \\leqslant 6 + x$",
+          "$-3x - x \\leqslant 6 - 5$",
+          "$-4x \\leqslant 1$",
+          "$x \\geqslant \\frac{1}{-4}$",
+          "$x \\geqslant -\\frac{1}{4}$"
+        ]
+      },
+      {
+        "nombor": 11,
+        "halaman": "J22",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$j \\propto \\frac{1}{p}$",
+          "$j = \\frac{k}{p}$",
+          "$120 = \\frac{k}{6.5}$",
+          "$k = 780$",
+          "$j = \\frac{780}{p}$"
+        ]
+      },
+      {
+        "nombor": 12,
+        "halaman": ["J22", "J23"],
+        "jawapan": "B",
+        "jalan_kerja": [
+          "$p \\propto \\sqrt{w}$",
+          "$p = k\\sqrt{w}$",
+          "$k = \\frac{p}{\\sqrt{w}}$",
+          "A: $k = \\frac{4}{\\sqrt{9}} = \\frac{4}{3}$, $k = \\frac{3}{\\sqrt{16}} = \\frac{3}{4}$ — Nilai-nilai $k$ adalah berbeza. / The values of $k$ are different.",
+          "B: $k = \\frac{3}{\\sqrt{9}} = \\frac{3}{3} = 1$, $k = \\frac{4}{\\sqrt{16}} = \\frac{4}{4} = 1$ — Nilai-nilai $k$ adalah sama. / The values of $k$ are same.",
+          "C: $k = \\frac{3}{\\sqrt{9}} = \\frac{3}{3} = 1$, $k = \\frac{5}{\\sqrt{16}} = \\frac{5}{4}$ — Nilai-nilai $k$ adalah berbeza. / The values of $k$ are different.",
+          "D: $k = \\frac{4}{\\sqrt{9}} = \\frac{4}{3}$, $k = \\frac{6}{\\sqrt{16}} = \\frac{3}{2}$ — Nilai-nilai $k$ adalah berbeza. / The values of $k$ are different."
+        ]
+      },
+      {
+        "nombor": 13,
+        "halaman": "J23",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$\\begin{bmatrix} -7 & 4 \\\\ 0 & 8 \\end{bmatrix} + 3\\begin{bmatrix} 2 & 6 \\\\ 1 & -1 \\end{bmatrix} = \\begin{bmatrix} -7 & 4 \\\\ 0 & 8 \\end{bmatrix} + \\begin{bmatrix} 6 & 18 \\\\ 3 & -3 \\end{bmatrix}$",
+          "$= \\begin{bmatrix} -7 + 6 & 4 + 18 \\\\ 0 + 3 & 8 + (-3) \\end{bmatrix}$",
+          "$= \\begin{bmatrix} -1 & 22 \\\\ 3 & 5 \\end{bmatrix}$"
+        ]
+      },
+      {
+        "nombor": 14,
+        "halaman": "J23",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "$\\angle VST = 25^\\circ$",
+          "$\\angle PTS = 25^\\circ + 30^\\circ = 55^\\circ$",
+          "$\\angle TPQ = 180^\\circ - 30^\\circ = 150^\\circ$",
+          "$x + y = [(5 - 2) - 180^\\circ] - 55^\\circ - 150^\\circ - 100^\\circ$",
+          "$= 235^\\circ$"
+        ]
+      },
+      {
+        "nombor": 15,
+        "halaman": "J23",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "$NR = 10\\text{ cm} - 4\\text{ cm} = 6\\text{ cm}$",
+          "$MR = \\frac{4}{5} \\times 10\\text{ cm} = 8\\text{ cm}$",
+          "$\\tan x^\\circ = -\\frac{NR}{MR}$",
+          "$= -\\frac{6}{8}$",
+          "$= -\\frac{3}{4}$"
+        ]
+      },
+      {
+        "nombor": 16,
+        "halaman": "J23",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "$\\angle POM = 2 \\times 34^\\circ = 68^\\circ$",
+          "$x = 180^\\circ - 68^\\circ - 90^\\circ$",
+          "$= 22^\\circ$"
+        ]
+      },
+      {
+        "nombor": 17,
+        "halaman": "J23",
+        "jawapan": "D",
+        "huraian": {
+          "A": {
+            "bm": "Bukan teselasi kerana terdapat bintik yang tidak berulang.",
+            "en": "Not a tessellation because there are non-repeating spots."
+          },
+          "B": {
+            "bm": "Bukan teselasi kerana terdapat bintik yang tidak berulang.",
+            "en": "Not a tessellation because there are non-repeating spots."
+          },
+          "C": {
+            "bm": "Bukan teselasi kerana terdapat bintik yang tidak berulang.",
+            "en": "Not a tessellation because there are non-repeating spots."
+          },
+          "D": {
+            "bm": "Merupakan teselasi yang terdiri daripada bintik yang berulang.",
+            "en": "It is a tessellation consisting of repeating spots."
+          }
+        }
+      },
+      {
+        "nombor": 18,
+        "halaman": "J24",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$P = \\{\\text{A, B}\\}$",
+          "$P' = \\{\\text{C, D}\\}$",
+          "$Q = \\{\\text{D}\\}$",
+          "$Q' = \\{\\text{A, B, C}\\}$",
+          "$R = \\{\\text{B, C, D}\\}$",
+          "$P' \\cap Q' \\cap R = \\{\\text{C, D}\\} \\cap \\{\\text{A, B, C}\\} \\cap \\{\\text{B, C, D}\\}$",
+          "$= \\{\\text{C}\\} \\cap \\{\\text{B, C, D}\\}$",
+          "$= \\text{C}$"
+        ]
+      },
+      {
+        "nombor": 19,
+        "halaman": "J24",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "Min / Mean $= \\frac{2.3 + 4.5 + 5.7 + 5.7 + 3.8}{5}$",
+          "$= 4.4$"
+        ]
+      },
+      {
+        "nombor": 20,
+        "halaman": "J24",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "Bilangan bungkusan cendol yang dijual / The number of packet of cendol sold $= 60 + 65 + 50 + 55 + 80 = 310$",
+          "Bilangan bungkusan susu soya yang dijual / The number of packet of soy milk sold $= 40 + 50 + 40 + 40 + 60 = 230$",
+          "Katakan harga sebungkus cendol / Let the price of a packet of cendol $= x$",
+          "$310x + 230(\\text{RM}1.20) = \\text{RM}834$",
+          "$310x + \\text{RM}276 = \\text{RM}834$",
+          "$310x = \\text{RM}558$",
+          "$x = \\frac{\\text{RM}558}{310}$",
+          "$x = \\text{RM}1.80$"
+        ]
+      },
+      {
+        "nombor": 21,
+        "halaman": "J24",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "$m^3 \\times n \\times p^7 \\times m^3 \\times n^{-2} \\times p^3 = m^{3 + 3} \\times n^{1 + (-2)} \\times p^{7 + 3}$",
+          "$= m^6 \\times n^{-1} \\times p^{10}$",
+          "$= \\frac{m^6 p^{10}}{n}$"
+        ]
+      },
+      {
+        "nombor": 22,
+        "halaman": "J24",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "$y = ax^n - x + c$",
+          "$y = (0)x^n - x + 3$",
+          "$y = -x + 3$",
+          "Kecerunan / Gradient $= -1$",
+          "Pintasan-$y$ / $y$-intercept $= 3$"
+        ]
+      },
+      {
+        "nombor": 23,
+        "halaman": "J24",
+        "jawapan": "B",
+        "huraian": {
+          "bm": "Dari graf, laju seragam ialah 60 km j⁻¹.",
+          "en": "From the graph, the uniform speed is 60 km h⁻¹."
+        }
+      },
+      {
+        "nombor": 24,
+        "halaman": "J24",
+        "jawapan": "C",
+        "huraian": {
+          "A": "$y > 2x + 4$",
+          "B": "$y < 2x + 4$",
+          "C": "$y \\geqslant 2x + 4$",
+          "D": "$y \\leqslant 2x + 4$"
+        }
+      },
+      {
+        "nombor": 25,
+        "halaman": "J25",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "$A^{-1} = \\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$",
+          "$M^{-1} = \\frac{1}{(10)(1) - q(-3)}\\begin{pmatrix} p & 3 \\\\ 2 & 10 \\end{pmatrix}$",
+          "$-bc = -q(-3)$",
+          "$-6 = 3q$",
+          "$q = -2$",
+          "$p = d$",
+          "$p = 1$"
+        ]
+      },
+      {
+        "nombor": 26,
+        "halaman": "J25",
+        "jawapan": "C",
+        "jalan_kerja": [
+          "$T \\propto \\sqrt{L}$",
+          "$T = k\\sqrt{L}$",
+          "$3 = k\\sqrt{36}$",
+          "$k = \\frac{3}{6}$",
+          "$k = \\frac{1}{2}$",
+          "$T = \\frac{\\sqrt{L}}{2}$"
+        ]
+      },
+      {
+        "nombor": 27,
+        "halaman": "J25",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "$\\tan \\theta = \\frac{5}{12}$",
+          "$\\frac{XY}{YZ} = \\frac{5}{12}$",
+          "$XZ^2 = XY^2 + YZ^2 = 5^2 + 12^2 = 169$",
+          "$XZ = 13$",
+          "Diberi $XZ = 26$. Oleh itu, $13 \\times 2 = 26$. / Given $XZ = 26$. Thus, $13 \\times 2 = 26$.",
+          "$YZ = 12 \\times 2 = 24\\text{ cm}$"
+        ]
+      },
+      {
+        "nombor": 28,
+        "halaman": "J25",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "$\\angle SOQ = 2 \\times 52^\\circ = 104^\\circ$",
+          "$\\angle PSO = 180^\\circ - 60^\\circ = 120^\\circ$",
+          "$x = 360^\\circ - 90^\\circ - 104^\\circ - 120^\\circ$",
+          "$= 46^\\circ$"
+        ]
+      },
+      {
+        "nombor": 29,
+        "halaman": "J25",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "Skala $= \\frac{\\text{Ukuran lukisan berskala}}{\\text{Ukuran objek}}$ / Scale $= \\frac{\\text{Measurement of scale drawing}}{\\text{Measurement of object}}$",
+          "$\\frac{1}{8} = \\frac{10}{SR}$",
+          "$SR = 80\\text{ cm}$",
+          "$PS / QR = \\frac{4\\,000}{80} = 50\\text{ cm}$",
+          "Perimeter $= 50 + 50 + 80 + 80 = 260\\text{ cm}$"
+        ]
+      },
+      {
+        "nombor": 30,
+        "halaman": "J26",
+        "jawapan": "C",
+        "huraian": {
+          "A": {
+            "bm": "A mempunyai jarak lebih daripada 4 cm dari titik L dan titik M",
+            "en": "A has distance more than 4 cm from point L and M"
+          },
+          "B": {
+            "bm": "B mempunyai jarak lebih daripada 4 cm dari titik M",
+            "en": "B has distance more than 4 cm from point M"
+          },
+          "C": {
+            "bm": "C mempunyai jarak kurang daripada 4 cm dari setiap titik J, titik M dan titik L",
+            "en": "C has distance less than 4 cm from each of the points J, M and L"
+          },
+          "D": {
+            "bm": "D mempunyai jarak lebih daripada 4 cm dari titik J",
+            "en": "D has distance more than 4 cm from point J"
+          }
+        }
+      },
+      {
+        "nombor": 31,
+        "halaman": "J26",
+        "jawapan": "C",
+        "huraian": [
+          {
+            "bm": "Terdapat rantau persilangan antara set P dan set Q.",
+            "en": "There is a region of intersection between set P and set Q."
+          },
+          {
+            "bm": "Terdapat rantau kesatuan antara persilangan set P dan set Q, dengan set R.",
+            "en": "There is a region of union between the intersection of set P and set Q, with set R."
+          }
+        ],
+        "ungkapan": "$(P \\cap Q) \\cup R$"
+      },
+      {
+        "nombor": 32,
+        "halaman": "J26",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "Mod / Mode $= 170$",
+          "$x = 171$"
+        ]
+      },
+      {
+        "nombor": 33,
+        "halaman": "J26",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "$P = 10\\,000, r = 0.05, n = 4, t = 2$",
+          "$MV = P\\left(1 + \\frac{r}{n}\\right)^{nt}$",
+          "$= 10\\,000\\left(1 + \\frac{0.05}{4}\\right)^{(4)(2)}$",
+          "$= 10\\,000(1.104486101)$",
+          "$= 11\\,044.86$",
+          "Faedah / Interest $= \\text{RM}11\\,044.86 - \\text{RM}10\\,000 = \\text{RM}1\\,044.86$"
+        ]
+      },
+      {
+        "nombor": 34,
+        "halaman": "J26",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "Skim pinjaman emas / Gold loan scheme:",
+          "Faedah untuk 7 tahun / Interest for 7 years $= \\text{RM}10\\,000 \\times \\frac{6}{100} \\times 7 = \\text{RM}4\\,200$",
+          "Jumlah bayaran balik / Total repayment $= \\text{RM}10\\,000 + \\text{RM}4\\,200 = \\text{RM}14\\,200$",
+          "Ansuran bulanan / Monthly installment $= \\frac{\\text{RM}14\\,200}{84} = \\text{RM}169.05$",
+          "Skim pinjaman premium mempunyai ansuran bulanan yang lebih rendah. / Premium loan scheme has lower monthly installment.",
+          "Beza ansuran bulanan / Difference of monthly installment $= \\text{RM}169.05 - \\text{RM}150 = \\text{RM}19.05$",
+          "Penjimatan / Savings $= \\text{RM}19.05 \\times 84 = \\text{RM}1\\,600.20 \\approx \\text{RM}1\\,600$"
+        ]
+      },
+      {
+        "nombor": 35,
+        "halaman": "J26",
+        "jawapan": "B",
+        "jalan_kerja": [
+          "Katakan kos hamper pertama / Let the cost of the first hamper $= x$",
+          "$x, 2x, 4x, 8x, 16x, 32x$",
+          "$x + 2x + 4x + 8x + 16x + 32x = 63x$",
+          "$63(\\text{RM}30) = \\text{RM}1\\,890$"
+        ]
+      },
+      {
+        "nombor": 36,
+        "halaman": "J27",
+        "jawapan": "A",
+        "jalan_kerja": [
+          "$\\sin 212^\\circ = -0.5299192642$",
+          "A: $\\sin 328^\\circ = -0.5299192642$",
+          "B: $\\sin 302^\\circ = -0.8480480962$",
+          "C: $\\sin 244^\\circ = -0.8987940463$",
+          "D: $\\sin 238^\\circ = -0.8480480962$"
+        ]
+      },
+      {
+        "nombor": 37,
+        "halaman": "J27",
+        "jawapan": "B",
+        "rajah": {
+          "jenis": "gambar_rajah_venn",
+          "rojak_sahaja": "35 - 12 = 23",
+          "kedua_dua": 12,
+          "mi_goreng_sahaja": "22 - 12 = 10"
+        },
+        "jalan_kerja": [
+          "Bilangan pelanggan yang suka satu jenis makanan sahaja / The number of customers who like one type of food only",
+          "$= 23 + 10$",
+          "$= 33$"
+        ]
+      },
+      {
+        "nombor": 38,
+        "halaman": "J27",
+        "jawapan": "D",
+        "jalan_kerja": [
+          "$P' = (7, 5)$",
+          "$P = (7 - 5, 5 + 2)$",
+          "$= (2, 7)$",
+          "$P = \\text{D}$"
+        ]
+      },
+      {
+        "nombor": 39,
+        "halaman": "J27",
+        "jawapan": "D",
+        "huraian": {
+          "A": {
+            "bm": "Peristiwa ini tidak dipengaruhi oleh kesudahan yang telah berlaku sebelum ini.",
+            "en": "The event is not affected by the outcome that had already occurred previously."
+          },
+          "B": {
+            "bm": "Peristiwa ini tidak dipengaruhi oleh kesudahan yang telah berlaku sebelum ini.",
+            "en": "The event is not affected by the outcome that had already occurred previously."
+          },
+          "C": {
+            "bm": "Peristiwa ini tidak dipengaruhi oleh kesudahan yang telah berlaku sebelum ini.",
+            "en": "The event is not affected by the outcome that had already occurred previously."
+          },
+          "D": {
+            "bm": "Peristiwa ini dipengaruhi oleh kesudahan yang telah berlaku sebelum ini.",
+            "en": "The event is affected by the outcome that had already occurred previously."
+          }
+        }
+      },
+      {
+        "nombor": 40,
+        "halaman": "J27",
+        "jawapan": "B",
+        "huraian": {
+          "bm": "Pelepasan cukai meliputi caruman Kumpulan Wang Simpanan Pekerja (KWSP), rawatan perubatan dan yuran pengajian.",
+          "en": "The individual tax rebate consists of contributions to the Employees Provident Fund (EPF), medical treatment and education fees."
+        }
+      }
+    ]
+  },
+  "kertas_2": {
+    "kod_kertas": "1449/2",
+    "kertas": "Kertas 2",
+    "halaman": "J28–J35",
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "halaman": "J28–J30",
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": "J28",
+            "markah_maksimum": 5,
+            "kaedah": [
+              {
+                "label": "Kaedah 1 (Penggantian)",
+                "langkah": [
+                  { "teks": "Katakan bilangan jualan majalah pada Januari $= j$ / Let the number of magazine sales in January $= j$" },
+                  { "teks": "Katakan bilangan jualan majalah pada Februari $= f$ / Let the number of magazine sales in February $= f$" },
+                  { "teks": "Katakan bilangan jualan majalah pada Mac $= m$ / Let the number of magazine sales in March $= m$" },
+                  { "teks": "$m = 4f$ ... (1)", "markah": 1 },
+                  { "teks": "$f + m = 2j$ ... (2)", "markah": 1 },
+                  { "teks": "Gantikan $m = 4f$ dan $j = 400$ ke dalam persamaan (2). / Substitute $m = 4f$ and $j = 400$ into equation (2)." },
+                  { "teks": "$f + 4f = 2(400) \\Rightarrow 5f = 800 \\Rightarrow f = 160$", "markah": 1 },
+                  { "teks": "$m = 4(160) = 640$", "markah": 1 },
+                  { "teks": "$j + f + m = 400 + 160 + 640 = 1\\,200$", "markah": 1 }
+                ]
+              },
+              {
+                "label": "Kaedah 2 (Penghapusan)",
+                "langkah": [
+                  { "teks": "$m = 4f$ ... (1)", "markah": 1 },
+                  { "teks": "$f + m = 2j$ ... (2)", "markah": 1 },
+                  { "teks": "$m - 4f = 0$ ... (3)" },
+                  { "teks": "$(3) - (2)$: $-5f = 2j$ (cetakan: $5f = 2(400) \\Rightarrow f = 160$)", "markah": 1 },
+                  { "teks": "$m = 4(160) = 640$", "markah": 1 },
+                  { "teks": "$j + f + m = 400 + 160 + 640 = 1\\,200$", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 2,
+            "halaman": ["J28", "J29"],
+            "markah_maksimum": 4,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "jawapan": "$x = 10$"
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "langkah": [
+                  { "teks": "$J = (0, 8)$, $K = (10, 13)$, $M = (10, 0)$" },
+                  { "teks": "$m_{JK} = \\frac{13 - 8}{10 - 0} = \\frac{1}{2}$", "markah": 1 },
+                  { "teks": "$m_{JK} = m_{MN}$" },
+                  { "teks": "$y = mx + c$", "markah": 1 },
+                  { "teks": "$0 = \\frac{1}{2}(10) + c \\Rightarrow c = -5$", "markah": 1 },
+                  { "teks": "$y = \\frac{1}{2}x + (-5) \\Rightarrow y = \\frac{x}{2} - 5$", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 3,
+            "halaman": "J29",
+            "markah_maksimum": 4,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "langkah": [
+                  { "teks": "$\\frac{\\text{Luas sektor / Area of sector}}{\\pi j^2} = \\frac{\\theta}{360^\\circ}$" },
+                  { "teks": "$\\frac{115.5}{\\left(\\frac{22}{7}\\right)j^2} = \\frac{360^\\circ - 240^\\circ}{360^\\circ}$", "markah": 1 },
+                  { "teks": "$j^2 = 110.25 \\Rightarrow j = 10.5$", "markah": 1 }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "langkah": [
+                  { "teks": "$\\frac{\\text{Panjang lengkok / Arc length}}{2\\pi j} = \\frac{\\theta}{360^\\circ}$" },
+                  { "teks": "$\\frac{\\text{Panjang lengkok / Arc length}}{2\\left(\\frac{22}{7}\\right)(10.5)} = \\frac{120^\\circ}{360^\\circ}$", "markah": 1 },
+                  { "teks": "Panjang lengkok minor $LM = 22\\text{ cm}$ / The minor arc length of $LM = 22\\text{ cm}$", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 4,
+            "halaman": "J29",
+            "markah_maksimum": 3,
+            "langkah": [
+              { "teks": "$MV = P\\left(1 + \\frac{r}{n}\\right)^{nt} = 10\\,000\\left(1 + \\frac{0.03}{4}\\right)^{(4)(2)} = 10\\,615.99$", "markah": 1 },
+              { "teks": "Jumlah faedah yang diperoleh / The total interest received $= \\text{RM}10\\,615.99 - \\text{RM}10\\,000$", "markah": 1 },
+              { "teks": "$= \\text{RM}615.99$", "markah": 1 }
+            ]
+          },
+          {
+            "nombor": 5,
+            "halaman": "J29",
+            "markah_maksimum": 5,
+            "langkah": [
+              { "teks": "$\\frac{1}{2} \\times \\text{tapak} \\times \\text{tinggi} = \\text{luas segi tiga}$ / $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\text{area of triangle}$" },
+              { "teks": "$\\frac{1}{2}(x)(2 + x) = 7.5$", "markah": 1 },
+              { "teks": "$x^2 + 2x - 15 = 0$", "markah": 1 },
+              { "teks": "$(x - 3)(x + 5) = 0$", "markah": 1 },
+              { "teks": "$x = 3, x = -5$; $x > 0, x = 3$", "markah": 1 },
+              { "teks": "$y = 2(2 + x) = 2(2 + 3) = 10\\text{ cm}$", "markah": 1 }
+            ]
+          },
+          {
+            "nombor": 6,
+            "halaman": "J29",
+            "markah_maksimum": 4,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "langkah": [
+                  { "teks": "Antejadian / Anticedent: $a^2 - b^2 = (a - b)^2$", "markah": 1 },
+                  { "teks": "Akibat / Consequence: $a^2 - b^2 = (a - b)(a + b)$", "markah": 1 }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "langkah": [
+                  { "teks": "Akas / Converse: Jika / If $a^2 - b^2 = (a - b)(a + b)$, maka / then $a^2 - b^2 = (a - b)^2$", "markah": 1 },
+                  { "teks": "Songsangan / Inverse: Jika / If $a^2 - b^2 \\neq (a - b)^2$, maka / then $a^2 - b^2 \\neq (a - b)(a + b)$", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 7,
+            "halaman": "J30",
+            "markah_maksimum": 3,
+            "langkah": [
+              {
+                "teks": "Graf terarah: $P \\rightarrow R \\rightarrow Q$",
+                "rajah": {
+                  "jenis": "graf_terarah",
+                  "laluan": ["P", "R", "Q"]
+                },
+                "markah": 2
+              },
+              {
+                "teks": "Jarak terpendek / Shortest distance $= 6\\text{ km} + 5.3\\text{ km} = 11.3\\text{ km}$",
+                "markah": 1
+              }
+            ]
+          },
+          {
+            "nombor": 8,
+            "halaman": "J30",
+            "markah_maksimum": 4,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "jawapan": "Petrol (terima jawapan lain yang munasabah / accept other reasonable answers)"
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "langkah": [
+                  { "teks": "Jumlah pendapatan - Jumlah perbelanjaan / Total income - Total expenses $= \\text{RM}1\\,700 + \\text{RM}987.60 - (\\text{RM}2\\,350 + \\text{RM}860.90)$", "markah": 2 },
+                  { "teks": "$= -\\text{RM}523.30$ (Aliran tunai negatif / Negative cash flow)", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 9,
+            "halaman": "J30",
+            "markah_maksimum": 3,
+            "langkah": [
+              { "teks": "$P(\\text{Sekurang-kurangnya seorang ahli perempuan dipilih}) = P(\\text{At least one girl member is chosen}) = \\left(\\frac{2}{6} \\times \\frac{2}{6}\\right) + \\left(\\frac{2}{6} \\times \\frac{4}{6}\\right) + \\left(\\frac{4}{6} \\times \\frac{2}{6}\\right)$", "markah": 2 },
+              { "teks": "$= \\frac{5}{9}$", "markah": 1 }
+            ]
+          },
+          {
+            "nombor": 10,
+            "halaman": "J30",
+            "markah_maksimum": 5,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "jawapan": {
+                  "bm": "Ubahan langsung",
+                  "en": "Direct variation"
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "$y \\propto x \\Rightarrow y = kx \\Rightarrow 15 = k(6) \\Rightarrow k = \\frac{5}{2}$", "markah": 1 },
+                      { "teks": "$y = \\frac{5}{2}x$", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "$40 = \\frac{5}{2}x$", "markah": 1 },
+                      { "teks": "$x = 16$", "markah": 1 }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "halaman": "J30–J33",
+        "soalan": [
+          {
+            "nombor": 11,
+            "halaman": ["J30", "J31"],
+            "markah_maksimum": 9,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 6,
+                "langkah": [
+                  { "teks": "Premium asas / Basic premium $= \\text{RM}339.10 + \\text{RM}26 \\times \\frac{90\\,000 - 1\\,000}{1\\,000}$", "markah": 2 },
+                  { "teks": "$= \\text{RM}2\\,653.10$", "markah": 1 },
+                  { "teks": "$\\text{NCD} = \\text{RM}2\\,653.10 \\times 55\\% = \\text{RM}1\\,459.21$", "markah": 1 },
+                  { "teks": "Premium kasar / The gross premium $= \\text{RM}2\\,653.10 - \\text{RM}1\\,459.21$", "markah": 1 },
+                  { "teks": "$= \\text{RM}1\\,193.89$", "markah": 1 }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "langkah": [
+                  { "teks": "Wang yang dapat dikumpul setiap bulan / Money saved every month = Wang saku mingguan + Upah kerja sambilan - Perbelanjaan persekolahan / Weekly pocket money + Part-time wages - School expenses $= 4 \\times \\text{RM}50 + 4 \\times \\text{RM}20 - 20 \\times \\text{RM}5 = \\text{RM}180$", "markah": 1 },
+                  { "teks": "Jumlah simpanan setelah 6 bulan / Total savings after 6 months $= \\text{RM}180 \\times 6 + \\text{RM}200 = \\text{RM}1\\,280$" },
+                  { "teks": "Jumlah simpanan - Yuran penyertaan / Total savings - Admission fee $= \\text{RM}1\\,280 - \\text{RM}1\\,200 = \\text{RM}80$", "markah": 1 },
+                  { "teks": "Jamal dapat mengumpul wang untuk membayar yuran penyertaan ekspedisi itu. / Jamal can save enough money to pay the expedition fee.", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 12,
+            "halaman": "J31",
+            "markah_maksimum": 9,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "pecahan_kecil": [
+                  { "subnombor": "(i)", "markah": 1, "jawapan": "10 minit / minutes" },
+                  { "subnombor": "(ii)", "markah": 1, "jawapan": "20 km" }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "Laju / Speed $= \\frac{50 - 30}{\\left(\\frac{50}{60}\\right)}$", "markah": 1 },
+                      { "teks": "$= 24\\text{ km j}^{-1}\\text{ / km h}^{-1}$", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "Katakan jarak motosikal Sam dari Parit Buntar pada minit ke $62.5 = J$ / Let distance of Sam's motorcycle from Parit Buntar at $62.5^{\\text{th}}$ minute $= J$" },
+                      { "teks": "$\\frac{J - 30}{62.5 - 50} = \\frac{50 - 30}{100 - 50}$", "markah": 1 },
+                      { "teks": "$\\frac{J - 30}{12.5} = 0.4 \\Rightarrow J - 30 = 5 \\Rightarrow J = 35\\text{ km}$", "markah": 1 }
+                    ]
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 3,
+                "langkah": [
+                  { "teks": "$\\frac{50}{\\left(\\frac{t}{60}\\right)} = \\frac{50}{\\left(\\frac{100}{60}\\right)} + 10$", "markah": 2 },
+                  { "teks": "$\\frac{50}{\\left(\\frac{t}{60}\\right)} = 40 \\Rightarrow \\frac{t}{60} = 1.25 \\Rightarrow t = 75\\text{ minit / minutes}$", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 13,
+            "halaman": ["J31", "J32"],
+            "markah_maksimum": 8,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "langkah": [
+                  { "teks": "$JK = \\begin{pmatrix} 2 \\\\ 5 \\end{pmatrix}\\begin{pmatrix} 4 & -3 \\end{pmatrix} = \\begin{pmatrix} 2 \\times 4 & 2 \\times (-3) \\\\ 5 \\times 4 & 5 \\times (-3) \\end{pmatrix} = \\begin{pmatrix} 8 & -6 \\\\ 20 & -15 \\end{pmatrix}$", "markah": 1 },
+                  { "teks": "$\\therefore 2 \\times 2$", "markah": 1 }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 6,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "Katakan umur Rokiah / Let the age of Rokiah $= R$; Katakan umur Nuha / Let the age of Nuha $= N$" },
+                      { "teks": "$R = 3N \\Rightarrow R - 3N = 0$ ... (1)", "markah": 1 },
+                      { "teks": "$\\frac{R + N}{2} = 36 \\Rightarrow R + N - 72 = 0$ ... (2)", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 4,
+                    "langkah": [
+                      { "teks": "$R - 3N = 0$, $R + N = 72$" },
+                      { "teks": "$\\begin{pmatrix} 1 & -3 \\\\ 1 & 1 \\end{pmatrix}\\begin{pmatrix} R \\\\ N \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 72 \\end{pmatrix}$" },
+                      { "teks": "$\\begin{pmatrix} R \\\\ N \\end{pmatrix} = \\frac{1}{(1)(1) - (-3)(1)}\\begin{pmatrix} 1 & 3 \\\\ -1 & 1 \\end{pmatrix}\\begin{pmatrix} 0 \\\\ 72 \\end{pmatrix}$", "markah": 1 },
+                      { "teks": "$= \\frac{1}{4}\\begin{pmatrix} 216 \\\\ 72 \\end{pmatrix} = \\begin{pmatrix} 54 \\\\ 18 \\end{pmatrix}$", "markah": 1 },
+                      { "teks": "$R = 54$", "markah": 1 },
+                      { "teks": "$N = 18$", "markah": 1 }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 14,
+            "halaman": "J32",
+            "markah_maksimum": 9,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 6,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "jawapan": {
+                      "bm": "Pembesaran pada pusat $(2, -4)$ dengan faktor skala $-\\frac{1}{2}$.",
+                      "en": "Enlargement at the centre of $(2, -4)$ with the scale factor of $-\\frac{1}{2}$."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 3,
+                    "jawapan": {
+                      "bm": "Putaran $180^\\circ$ pada asalan.",
+                      "en": "Rotation of $180^\\circ$ at the origin."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "langkah": [
+                  { "teks": "Luas imej $= k^2 \\times$ Luas objek / Area of image $= k^2 \\times$ Area of object" },
+                  { "teks": "$MNQSTU = \\left(-\\frac{1}{2}\\right)^2 \\times 125\\text{ cm}^2$", "markah": 2 },
+                  { "teks": "$= 31.25\\text{ cm}^2$", "markah": 1 }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 15,
+            "halaman": ["J32", "J33"],
+            "markah_maksimum": 10,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "jadual": {
+                  "lajur": "Titik tengah / Midpoint",
+                  "nilai": [3.5, 5.5, 7.5, 9.5, 11.5, 13.5]
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 5,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "Min / Mean $= \\frac{(11 \\times 1.5) + (12 \\times 3.5) + (19 \\times 5.5) + (18 \\times 7.5) + (20 \\times 9.5) + (12 \\times 11.5) + (8 \\times 13.5)}{100}$", "markah": 1 },
+                      { "teks": "$= 7.34$", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 3,
+                    "langkah": [
+                      { "teks": "$\\sigma = \\sqrt{\\frac{\\sum fx^2}{\\sum f} - \\bar{x}^2} = \\sqrt{\\frac{(11 \\times 1.5^2) + (12 \\times 3.5^2) + (19 \\times 5.5^2) + (18 \\times 7.5^2) + (20 \\times 9.5^2) + (12 \\times 11.5^2) + (8 \\times 13.5^2)}{100} - 7.34^2}$", "markah": 2 },
+                      { "teks": "$= 3.49$", "markah": 1 }
+                    ]
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "rajah": {
+                  "jenis": "histogram",
+                  "paksi_x": "Masa (minit) / Time (minutes)",
+                  "paksi_y": "Bilangan murid / Number of students",
+                  "bar": [
+                    { "titik_tengah": 1.5, "kekerapan": 11 },
+                    { "titik_tengah": 3.5, "kekerapan": 12 },
+                    { "titik_tengah": 5.5, "kekerapan": 19 },
+                    { "titik_tengah": 7.5, "kekerapan": 18 },
+                    { "titik_tengah": 9.5, "kekerapan": 20 },
+                    { "titik_tengah": 11.5, "kekerapan": 12 },
+                    { "titik_tengah": 13.5, "kekerapan": 8 }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "C",
+        "halaman": "J33–J35",
+        "soalan": [
+          {
+            "nombor": 16,
+            "halaman": ["J33", "J34"],
+            "markah_maksimum": 15,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 3,
+                "rajah": {
+                  "jenis": "gambar_rajah_venn",
+                  "set_semesta": "ξ",
+                  "bilangan_elemen": {
+                    "K_sahaja": 27,
+                    "P_sahaja": 13,
+                    "R_sahaja": 12,
+                    "K_dan_P_sahaja": 21,
+                    "K_dan_R_sahaja": 16,
+                    "P_dan_R_sahaja": 14,
+                    "K_P_dan_R": 17
+                  }
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 7,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "langkah": [
+                      { "teks": "$Q = \\text{RM}655 \\times \\frac{100}{10}$", "markah": 1 },
+                      { "teks": "$= \\text{RM}6\\,550$", "markah": 1 },
+                      { "teks": "Jumlah pendapatan / Total income $= \\text{RM}6\\,550 + \\text{RM}350 = \\text{RM}6\\,900$", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 4,
+                    "langkah": [
+                      { "teks": "Aliran tunai / Cash flow $= \\text{RM}6\\,550 + \\text{RM}350 - \\text{RM}655 - \\text{RM}300 - \\text{RM}900 - \\text{RM}1\\,050 - \\text{RM}600 - \\text{RM}600 - \\text{RM}500 - \\text{RM}1\\,000 - \\text{RM}500$", "markah": 2 },
+                      { "teks": "$= \\text{RM}795$", "markah": 1 },
+                      { "teks": "Aliran tunai Hayati adalah positif, iaitu lebihan RM795. / Hayati's cash flow is positive, having surplus RM795.", "markah": 1 }
+                    ]
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 5,
+                "jadual": [
+                  { "huruf": "M", "bm": "Membayar RM2 800", "en": "Pay RM2 800", "markah": 1 },
+                  { "huruf": "A", "bm": "RM2 800 boleh dibayar dalam 5 bulan", "en": "RM2 800 can be paid within 5 months", "markah": 1 },
+                  { "huruf": "R", "bm": "Simpanan 5 bulan adalah sebanyak RM3 975", "en": "Savings of 5 months is RM3 975", "markah": 1 },
+                  { "huruf": "T", "bm": "Dalam 5 bulan", "en": "Within 5 months", "markah": 1 }
+                ],
+                "kesimpulan": {
+                  "bm": "Hayati mencapai matlamatnya kerana dia mempunyai lebihan RM1 175 selepas membayar RM2 800.",
+                  "en": "Hayati achieved her goal because she had surplus of RM1 175 after paying RM2 800.",
+                  "markah": 1
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 17,
+            "halaman": ["J34", "J35"],
+            "markah_maksimum": 15,
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 4,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "rajah": {
+                      "jenis": "graf_terarah_berpemberat",
+                      "sisi": [
+                        { "dari": "J", "ke": "K", "pemberat": 70 },
+                        { "dari": "K", "ke": "L", "pemberat": 30 },
+                        { "dari": "L", "ke": "M", "pemberat": 15 },
+                        { "dari": "M", "ke": "N", "pemberat": 25 },
+                        { "dari": "N", "ke": "J", "pemberat": 110 }
+                      ],
+                      "catatan": "Terima mana-mana jawapan yang munasabah / Accept any reasonable answers"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "rajah": {
+                      "jenis": "pokok",
+                      "sisi": [
+                        { "dari": "J", "ke": "K", "pemberat": 70 },
+                        { "dari": "K", "ke": "L", "pemberat": 30 }
+                      ],
+                      "catatan": "Terima mana-mana jawapan yang munasabah / Accept any reasonable answers"
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 6,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "rajah": {
+                      "jenis": "graf_jarak_masa",
+                      "paksi_x": "Masa (jam) / Time (hour)",
+                      "paksi_y": "Jarak (km) / Distance (km)",
+                      "laluan": {
+                        "Saiful": [[0, 0], [3, 40], [6, 80], [9, 110], [12, 140]],
+                        "Adrian": [[0, 0], [4, 20], [6, 60], [8, 100], [10, 140]]
+                      }
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "Laju / Speed $= \\frac{140 - 110}{12 - 9}$", "markah": 1 },
+                      { "teks": "$= 10\\text{ km j}^{-1}\\text{ / km h}^{-1}$", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(iii)",
+                    "markah": 1,
+                    "jawapan": "100 km"
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 5,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 3,
+                    "langkah": [
+                      { "teks": "$\\text{RM}30\\,000 - \\text{RM}600$", "markah": 1 },
+                      { "teks": "$= \\text{RM}29\\,400$", "markah": 1 },
+                      { "teks": "$\\text{RM}29\\,400 \\times \\frac{20}{100} + \\text{RM}600 = \\text{RM}6\\,480$", "markah": 1 }
+                    ]
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "langkah": [
+                      { "teks": "RM0", "markah": 1 },
+                      { "teks": "Kos rawatan RM450 adalah kurang daripada deduktibel RM600. / The treatment cost of RM450 is less than the deductible of RM600.", "markah": 1 }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

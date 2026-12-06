@@ -13,12 +13,17 @@ import {
 import type {
   LpmAiGradingResult,
   LpmDeterministicCheck,
+  LpmIsiPoint,
   LpmMatchedAnswer,
   LpmMorfologiItem,
   LpmPeribahasaItem,
+  LpmSejarahK2SubAnswer,
   LpmSintaksisItem,
 } from "@/lib/lpm-types";
 import type { TokenUsage } from "@/lib/types";
+import { MathText } from "@/components/MathText";
+import { LpmMathK2AnswerView, LpmMathP1AnswerView } from "./LpmMathAnswerView";
+import type { LangMode } from "./LpmMathMaterialView";
 
 interface LpmAnswerSchemeViewProps {
   deterministic?: LpmDeterministicCheck;
@@ -27,6 +32,7 @@ interface LpmAnswerSchemeViewProps {
   tokenUsage?: TokenUsage | null;
   initialNovelCode?: string;
   language?: string;
+  langMode?: LangMode;
 }
 
 function StatusBadge({
@@ -66,6 +72,89 @@ function StatusBadge({
   );
 }
 
+function renderSejarahIsiList(items: LpmIsiPoint[]) {
+  return (
+    <ul className="mt-2 space-y-1.5 text-xs text-slate-900">
+      {items.map((pt) => (
+        <li
+          key={`${pt.kod}-${pt.jawapan}`}
+          className="flex items-start justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2"
+        >
+          <span>
+            <strong className="mr-1.5 text-indigo-900">{pt.kod}:</strong>
+            {pt.jawapan}
+          </span>
+          <span className="shrink-0 font-bold text-emerald-800">
+            [{pt.markah}m]
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function renderSejarahSubScheme(sub: LpmSejarahK2SubAnswer) {
+  return (
+    <div
+      key={sub.subnombor}
+      className="rounded-xl border border-slate-200 bg-white p-4"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="inline-flex rounded-md bg-slate-900 px-2 py-0.5 text-xs font-bold text-white">
+            {sub.subnombor}
+          </span>
+          {sub.rujukan ? (
+            <span className="rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-900">
+              {sub.rujukan}
+            </span>
+          ) : null}
+          {sub.arahan_pemarkahan ? (
+            <span className="rounded bg-indigo-50 px-2 py-0.5 text-[11px] font-bold text-indigo-900">
+              {sub.arahan_pemarkahan}
+            </span>
+          ) : null}
+        </div>
+        {sub.markah_maksimum !== undefined ? (
+          <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-extrabold text-emerald-900">
+            [{sub.markah_maksimum} Markah]
+          </span>
+        ) : null}
+      </div>
+
+      {sub.ulasan ? (
+        <p className="mt-2 text-xs leading-relaxed text-slate-600">
+          {sub.ulasan}
+        </p>
+      ) : null}
+
+      {sub.isi && sub.isi.length > 0 ? renderSejarahIsiList(sub.isi) : null}
+
+      {sub.kumpulan_isi && sub.kumpulan_isi.length > 0 ? (
+        <div className="mt-3 space-y-3">
+          {sub.kumpulan_isi.map((grp) => (
+            <div
+              key={grp.tajuk}
+              className="rounded-lg border border-slate-200 bg-slate-50/60 p-3"
+            >
+              <p className="text-xs font-extrabold uppercase text-indigo-950">
+                {grp.tajuk}
+              </p>
+              {renderSejarahIsiList(grp.isi)}
+            </div>
+          ))}
+        </div>
+      ) : null}
+
+      {sub.pecahan_kecil && sub.pecahan_kecil.length > 0 ? (
+        <div className="mt-3 space-y-3 border-l-2 border-indigo-200 pl-3">
+          {sub.pecahan_kecil.map((child) => renderSejarahSubScheme(child))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 export function LpmAnswerSchemeView({
   deterministic,
   answerScheme,
@@ -73,6 +162,7 @@ export function LpmAnswerSchemeView({
   tokenUsage,
   initialNovelCode = "a",
   language = "ms",
+  langMode = "both",
 }: LpmAnswerSchemeViewProps) {
   const isEnglish = language === "en";
   const [selectedNovelCode, setSelectedNovelCode] =
@@ -127,7 +217,9 @@ export function LpmAnswerSchemeView({
                   className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-indigo-100 bg-white px-3 py-2 text-xs"
                 >
                   <div className="text-slate-900">
-                    <span className="font-semibold">{ev.label}</span>
+                    <span className="font-semibold">
+                      <MathText text={ev.label} />
+                    </span>
                     {ev.matchedTerms.length > 0 ? (
                       <span className="ml-1.5 text-[11px] text-slate-500">
                         (kata kunci: {ev.matchedTerms.slice(0, 4).join(", ")})
@@ -174,9 +266,9 @@ export function LpmAnswerSchemeView({
             ) : null}
           </div>
 
-          <p className="mt-2.5 text-sm leading-relaxed text-emerald-950">
-            {aiGrading.ringkasan}
-          </p>
+          <div className="mt-2.5 text-sm leading-relaxed text-emerald-950">
+            <MathText text={aiGrading.ringkasan} />
+          </div>
 
           {aiGrading.semakan_isi && aiGrading.semakan_isi.length > 0 ? (
             <div className="mt-3 space-y-2">
@@ -187,11 +279,13 @@ export function LpmAnswerSchemeView({
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span className="font-bold text-slate-950">
-                      {item.perkara}
+                      <MathText text={item.perkara} />
                     </span>
                     <StatusBadge status={item.status} isEnglish={isEnglish} />
                   </div>
-                  <p className="mt-1 text-slate-700">{item.ulasan}</p>
+                  <div className="mt-1 text-slate-700">
+                    <MathText text={item.ulasan} />
+                  </div>
                 </div>
               ))}
             </div>
@@ -228,6 +322,59 @@ export function LpmAnswerSchemeView({
           {isEnglish
             ? "Answer scheme for this question is not available yet."
             : "Skema jawapan bagi soalan ini belum tersedia."}
+        </div>
+      ) : answerScheme.kind === "math_p1_item" ? (
+        <LpmMathP1AnswerView
+          scheme={answerScheme.scheme}
+          langMode={langMode}
+        />
+      ) : answerScheme.kind === "math_k2_question" ? (
+        <LpmMathK2AnswerView
+          bahagian={answerScheme.bahagian}
+          scheme={answerScheme.scheme}
+          langMode={langMode}
+        />
+      ) : answerScheme.kind === "sejarah_p1_item" ||
+        answerScheme.kind === "sains_p1_item" ? (
+        <div className="rounded-xl border-2 border-slate-200 bg-slate-50 p-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Award className="h-4 w-4 text-indigo-700" aria-hidden="true" />
+              <h3 className="text-sm font-extrabold uppercase tracking-wide text-slate-950">
+                {answerScheme.kind === "sains_p1_item"
+                  ? "Skema & Ulasan Rasmi Sains (1511/1)"
+                  : "Skema & Ulasan Rasmi Sejarah (Kertas 1)"}
+              </h3>
+            </div>
+            <span className="rounded-lg bg-emerald-600 px-3 py-1 text-xs font-extrabold text-white">
+              Jawapan: {answerScheme.scheme.jawapan}
+            </span>
+          </div>
+          <p className="mt-3 rounded-xl border border-slate-200 bg-white p-4 text-sm leading-relaxed text-slate-800">
+            {answerScheme.scheme.ulasan}
+          </p>
+          {answerScheme.scheme.rujukan ? (
+            <p className="mt-2 text-xs font-bold text-indigo-900">
+              Rujukan: {answerScheme.scheme.rujukan}
+            </p>
+          ) : null}
+        </div>
+      ) : answerScheme.kind === "sejarah_k2_question" ||
+        answerScheme.kind === "sains_k2_question" ? (
+        <div className="rounded-xl border-2 border-slate-200 bg-slate-50 p-5">
+          <div className="flex items-center gap-2">
+            <Award className="h-4 w-4 text-indigo-700" aria-hidden="true" />
+            <h3 className="text-sm font-extrabold uppercase tracking-wide text-slate-950">
+              {answerScheme.kind === "sains_k2_question"
+                ? `Skema Pemarkahan Sains SBP (1511/2 · Bahagian ${answerScheme.bahagian})`
+                : `Skema Pemarkahan Sejarah LPM (Kertas 2 · Bahagian ${answerScheme.bahagian})`}
+            </h3>
+          </div>
+          <div className="mt-4 space-y-3">
+            {answerScheme.scheme.pecahan_soalan.map((sub) =>
+              renderSejarahSubScheme(sub)
+            )}
+          </div>
         </div>
       ) : answerScheme.kind === "bi_p1_item" ? (
         <div className="rounded-xl border-2 border-slate-200 bg-slate-50 p-5">

@@ -1,10 +1,14 @@
 import type {
+  LpmBilingualText,
   LpmDeterministicCheck,
   LpmMatchedAnswer,
+  LpmMathK2SubAnswer,
+  LpmMathStep,
   LpmMorfologiItem,
   LpmPeribahasaItem,
   LpmPointEvaluation,
   LpmPracticeQuestion,
+  LpmSejarahK2SubAnswer,
   LpmSintaksisItem,
   MatchStatus,
 } from "./lpm-types";
@@ -148,6 +152,145 @@ const ENGLISH_STOPWORDS = new Set([
 function countWords(text: string): number {
   const trimmed = text.trim();
   return trimmed ? trimmed.split(/\s+/).filter(Boolean).length : 0;
+}
+
+function getTextString(val?: LpmBilingualText): string {
+  if (!val) return "";
+  return typeof val === "string" ? val : `${val.bm} / ${val.en}`;
+}
+
+function normalizeMathComparable(raw: string): string {
+  return raw
+    .toLowerCase()
+    .replace(/\\text\{([^}]*)\}/g, "$1")
+    .replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, "$1/$2")
+    .replace(/\\rightarrow|\\Rightarrow/g, "->")
+    .replace(/\\neq/g, "!=")
+    .replace(/\\leqslant/g, "<=")
+    .replace(/\\geqslant/g, ">=")
+    .replace(/\\[,;]/g, "")
+    .replace(/[$^{}\\]/g, "")
+    .replace(/,(?=\d{3}\b)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractMathTargets(text: string): string[] {
+  const cleaned = normalizeMathComparable(text);
+  const nums = cleaned.match(/-?\d+(?:\.\d+)?(?:\/\d+)?/g) ?? [];
+  const unique = Array.from(new Set(nums.filter((n) => n.length >= 1)));
+  return unique.slice(0, 6);
+}
+
+function evaluateMathStepsOrAnswer(
+  studentText: string,
+  label: string,
+  jawapan?: LpmBilingualText,
+  langkah?: LpmMathStep[]
+): LpmPointEvaluation {
+  const normStudent = normalizeMathComparable(studentText);
+  if (!normStudent) {
+    return { label, status: "belum", matchedTerms: [] };
+  }
+
+  const targetText = jawapan
+    ? getTextString(jawapan)
+    : langkah && langkah.length > 0
+    ? langkah[langkah.length - 1].teks
+    : "";
+
+  const exactNorm = normalizeMathComparable(targetText);
+  const targets = extractMathTargets(targetText);
+
+  const hitTargets = targets.filter((t) => normStudent.includes(t));
+  if (exactNorm && normStudent.includes(exactNorm)) {
+    return { label, status: "betul", matchedTerms: [exactNorm] };
+  }
+  if (targets.length > 0 && hitTargets.length >= targets.length) {
+    return { label, status: "betul", matchedTerms: hitTargets };
+  }
+  if (hitTargets.length > 0) {
+    return { label, status: "separa", matchedTerms: hitTargets };
+  }
+  if (langkah && langkah.length > 1) {
+    const intermediateHits = langkah
+      .slice(0, -1)
+      .flatMap((st) => extractMathTargets(st.teks))
+      .filter((t) => normStudent.includes(t));
+    if (intermediateHits.length > 0) {
+      return {
+        label,
+        status: "separa",
+        matchedTerms: Array.from(new Set(intermediateHits)).slice(0, 3),
+      };
+    }
+  }
+  return { label, status: "belum", matchedTerms: [] };
+}
+
+function evaluateMathSubRecursive(
+  sub: LpmMathK2SubAnswer,
+  parentKey: string,
+  subAnswers: Record<string, string>,
+  fallbackText: string
+): LpmPointEvaluation[] {
+  const results: LpmPointEvaluation[] = [];
+  const fullKey = parentKey ? `${parentKey}${sub.subnombor}` : sub.subnombor;
+  const subText =
+    subAnswers[fullKey] ?? subAnswers[sub.subnombor] ?? fallbackText;
+
+  if (sub.pecahan_kecil && sub.pecahan_kecil.length > 0) {
+    for (const child of sub.pecahan_kecil) {
+      results.push(
+        ...evaluateMathSubRecursive(child, sub.subnombor, subAnswers, fallbackText)
+      );
+    }
+    return results;
+  }
+
+  if (sub.jawapan || (sub.langkah && sub.langkah.length > 0)) {
+    results.push(
+      evaluateMathStepsOrAnswer(
+        subText,
+        `Bahagian ${fullKey} (${sub.markah ?? 1}m)`,
+        sub.jawapan,
+        sub.langkah
+      )
+    );
+  } else if (Array.isArray(sub.jadual)) {
+    const items = sub.jadual as Array<{
+      huruf?: string;
+      bm?: string;
+      en?: string;
+    }>;
+    const summaryText = items
+      .map((i) => `${i.huruf ?? ""} ${i.bm ?? ""} ${i.en ?? ""}`)
+      .join(" ");
+    results.push(
+      evaluateMathStepsOrAnswer(
+        subText,
+        `Jadual ${fullKey} (${sub.markah ?? 1}m)`,
+        summaryText
+      )
+    );
+  } else if (sub.jadual && typeof sub.jadual === "object" && "nilai" in sub.jadual) {
+    const nilai = (sub.jadual as { nilai: number[] }).nilai;
+    results.push(
+      evaluateMathStepsOrAnswer(
+        subText,
+        `Jadual ${fullKey} (${sub.markah ?? 1}m)`,
+        nilai.join(" ")
+      )
+    );
+  } else if (sub.rajah) {
+    results.push({
+      label: `${fullKey}: Semak rajah / graf pada skema rasmi`,
+      status: subText.trim() ? "separa" : "belum",
+      matchedTerms: [],
+    });
+  }
+
+  return results;
 }
 
 function normalizeText(text: string): string {
@@ -344,10 +487,24 @@ export function evaluateLpmDraftDeterministically(
     wordLimit = { minimum, maksimum, anggaran, status };
   }
 
-  if (matched?.kind === "bi_p1_item") {
+  if (
+    matched?.kind === "bi_p1_item" ||
+    matched?.kind === "math_p1_item" ||
+    matched?.kind === "sejarah_p1_item" ||
+    matched?.kind === "sains_p1_item"
+  ) {
+    const isMath = matched.kind === "math_p1_item";
+    const isSejarah = matched.kind === "sejarah_p1_item";
+    const isSains = matched.kind === "sains_p1_item";
     const userAns = answerText.trim().toUpperCase();
     const correctAns = matched.scheme.jawapan.trim().toUpperCase();
     const isCorrect = userAns === correctAns;
+    const remark =
+      "remark" in matched.scheme
+        ? matched.scheme.remark
+        : "ulasan" in matched.scheme
+        ? matched.scheme.ulasan
+        : undefined;
     objectiveScore = {
       correct: isCorrect ? 1 : 0,
       total: 1,
@@ -356,14 +513,100 @@ export function evaluateLpmDraftDeterministically(
           userAnswer: userAns || "-",
           correctAnswer: correctAns,
           isCorrect,
-          remark: matched.scheme.remark,
+          remark,
         },
       },
     };
     notes.push(
-      isCorrect
+      isMath || isSejarah || isSains
+        ? isCorrect
+          ? `Betul! Jawapan ialah ${correctAns}.`
+          : `Kurang tepat. Pilihan anda: ${userAns || "-"}; jawapan betul ialah ${correctAns}.`
+        : isCorrect
         ? `Correct! Answer is ${correctAns}.`
         : `Incorrect. You chose ${userAns || "nothing"}; the correct answer is ${correctAns}.`
+    );
+  } else if (
+    matched?.kind === "sejarah_k2_question" ||
+    matched?.kind === "sains_k2_question"
+  ) {
+    const subjectLabel =
+      matched.kind === "sains_k2_question" ? "Sains" : "Sejarah";
+    const evaluateRubricSub = (
+      sub: LpmSejarahK2SubAnswer,
+      parentKey: string
+    ) => {
+      const fullKey = parentKey ? `${parentKey}${sub.subnombor}` : sub.subnombor;
+      const subText =
+        subAnswers[fullKey] ?? subAnswers[sub.subnombor] ?? allTexts;
+
+      if (sub.pecahan_kecil && sub.pecahan_kecil.length > 0) {
+        for (const child of sub.pecahan_kecil) {
+          evaluateRubricSub(child, sub.subnombor);
+        }
+        return;
+      }
+
+      if (sub.isi) {
+        for (const pt of sub.isi) {
+          const res = evaluatePhraseMatch(subText, pt.jawapan);
+          pointEvaluations.push({
+            label: `${fullKey} ${pt.kod}: ${pt.jawapan}`,
+            status: res.status,
+            matchedTerms: res.matchedTerms,
+          });
+        }
+      }
+      if (sub.kumpulan_isi) {
+        for (const grp of sub.kumpulan_isi) {
+          for (const pt of grp.isi) {
+            const res = evaluatePhraseMatch(subText, pt.jawapan);
+            pointEvaluations.push({
+              label: `${fullKey} [${grp.tajuk}] ${pt.kod}: ${pt.jawapan}`,
+              status: res.status,
+              matchedTerms: res.matchedTerms,
+            });
+          }
+        }
+      }
+    };
+
+    for (const sub of matched.scheme.pecahan_soalan) {
+      evaluateRubricSub(sub, "");
+    }
+    const hitCount = pointEvaluations.filter((p) => p.status !== "belum").length;
+    notes.push(
+      `Padanan fakta/isi ${subjectLabel} (0 Token): ${hitCount}/${pointEvaluations.length} isi skema dikesan dalam jawapan anda.`
+    );
+  } else if (matched?.kind === "math_k2_question") {
+    const scheme = matched.scheme;
+    if (scheme.kaedah && scheme.kaedah.length > 0) {
+      const evalA = evaluateMathStepsOrAnswer(
+        allTexts,
+        `${scheme.kaedah[0].label} (Jawapan Akhir)`,
+        undefined,
+        scheme.kaedah[0].langkah
+      );
+      pointEvaluations.push(evalA);
+    } else if (scheme.langkah && scheme.langkah.length > 0) {
+      pointEvaluations.push(
+        evaluateMathStepsOrAnswer(
+          allTexts,
+          `Soalan ${scheme.nombor} (${scheme.markah_maksimum ?? 0}m)`,
+          undefined,
+          scheme.langkah
+        )
+      );
+    } else if (scheme.pecahan_soalan) {
+      for (const sub of scheme.pecahan_soalan) {
+        pointEvaluations.push(
+          ...evaluateMathSubRecursive(sub, "", subAnswers, allTexts)
+        );
+      }
+    }
+    const hits = pointEvaluations.filter((p) => p.status !== "belum").length;
+    notes.push(
+      `Semakan kata kunci / nilai Matematik (0 Token): ${hits}/${pointEvaluations.length} bahagian menunjukkan nilai atau langkah sepadan.`
     );
   } else if (matched?.kind === "bi_p1_group") {
     const perItem: NonNullable<
@@ -654,12 +897,51 @@ export function buildCompactGradingPayload(
 ): Record<string, unknown> {
   const taskSummary =
     item.question.tugasan ||
-    item.question.arahan ||
-    item.question.pecahan_soalan?.map((s) => `${s.subnombor} ${s.soalan}`).join(" | ");
+    getTextString(item.question.arahan) ||
+    getTextString(item.question.soalan) ||
+    item.question.pecahan_soalan
+      ?.map((s) => `${s.subnombor} ${getTextString(s.soalan)}`)
+      .join(" | ");
 
   let schemeSummary: unknown = null;
 
-  if (matched?.kind === "bi_p2_writing") {
+  if (matched?.kind === "math_p1_item") {
+    schemeSummary = {
+      jawapan: matched.scheme.jawapan,
+      jalan_kerja: matched.scheme.jalan_kerja,
+      huraian: matched.scheme.huraian,
+    };
+  } else if (matched?.kind === "math_k2_question") {
+    schemeSummary = matched.scheme;
+  } else if (
+    matched?.kind === "sejarah_p1_item" ||
+    matched?.kind === "sains_p1_item"
+  ) {
+    schemeSummary = {
+      jawapan: matched.scheme.jawapan,
+      ulasan: matched.scheme.ulasan,
+      rujukan: matched.scheme.rujukan,
+    };
+  } else if (
+    matched?.kind === "sejarah_k2_question" ||
+    matched?.kind === "sains_k2_question"
+  ) {
+    schemeSummary = matched.scheme.pecahan_soalan.map((sub) => ({
+      subnombor: sub.subnombor,
+      markah: sub.markah_maksimum,
+      arahan_pemarkahan: sub.arahan_pemarkahan,
+      isi: sub.isi?.map((p) => `${p.kod}: ${p.jawapan}`),
+      kumpulan_isi: sub.kumpulan_isi?.map((g) => ({
+        tajuk: g.tajuk,
+        isi: g.isi.map((p) => `${p.kod}: ${p.jawapan}`),
+      })),
+      pecahan_kecil: sub.pecahan_kecil?.map((c) => ({
+        subnombor: c.subnombor,
+        markah: c.markah_maksimum,
+        isi: c.isi?.map((p) => `${p.kod}: ${p.jawapan}`),
+      })),
+    }));
+  } else if (matched?.kind === "bi_p2_writing") {
     schemeSummary = {
       jenis_penulisan: item.question.jenis_penulisan,
       nota_isi: item.question.nota_isi,

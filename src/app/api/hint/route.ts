@@ -155,6 +155,68 @@ function buildLpmMockHint(
     ? `Berkenaan soalan anda ("${lastUserMessage.trim().slice(0, 90)}"): `
     : "";
 
+  // Matematik KSSM (1449)
+  if (metadata.subject.toLowerCase() === "matematik") {
+    const mathNote = studentAttempt?.trim()
+      ? `Merujuk percubaan anda ("${studentAttempt.trim().slice(0, 100)}"), `
+      : "";
+    if (hintLevel === 1) {
+      return `${followUpNote}${mathNote}**Petunjuk 1 (Konsep & Pembolehubah):** Kenal pasti maklumat berangka, unit (cth. $\\text{cm}, \\text{km j}^{-1}, \\text{RM}$), dan rumus SPM yang berkaitan sebelum membuat pengiraan.${question.rajah ? " Teliti nilai dan maklumat pada rajah/jadual dengan berhati-hati." : ""}`;
+    }
+    if (hintLevel === 2) {
+      return `${followUpNote}${mathNote}**Petunjuk 2 (Elak Kesilapan Lazim):** Semak pertukaran unit (seperti minit kepada jam: $\\div 60$), tanda positif/negatif (kecerunan, faktor skala, atau ketaksamaan apabila membahagi dengan nombor negatif), serta syarat deduktibel/ko-insurans sebelum menyemak semula langkah anda.`;
+    }
+    const matchingStep = subQuestionLabel
+      ? guidance.math_first_steps?.find((s) =>
+          s.toLowerCase().startsWith(subQuestionLabel.toLowerCase())
+        ) ?? guidance.math_first_steps?.[0]
+      : guidance.math_first_steps?.[0];
+    return `${followUpNote}${mathNote}**Petunjuk 3 (Langkah Permulaan):** ${
+      matchingStep
+        ? `Mulakan susunan pengiraan dengan: ${matchingStep}.`
+        : "Tulis persamaan atau langkah gantian awal dahulu, kemudian permudahkan langkah demi langkah untuk mendapatkan jawapan akhir."
+    }`;
+  }
+
+  // Sains KSSM (1511)
+  if (metadata.subject.toLowerCase() === "sains") {
+    const sciGuide = subQuestionLabel
+      ? guidance.sejarah_guides?.find((g) => g.subnombor === subQuestionLabel)
+      : guidance.sejarah_guides?.[0];
+    if (hintLevel === 1) {
+      const ruleText = sciGuide?.arahan_pemarkahan
+        ? ` (${sciGuide.arahan_pemarkahan})`
+        : "";
+      return `${followUpNote}${attemptNote}**Petunjuk 1 (Konsep Sains & Pemboleh Ubah):** Kenal pasti konsep sains utama, pemboleh ubah (dimanipulasikan, bergerak balas, dimalarkan) bagi eksperimen, serta kata tugas soalan (*nyatakan, terangkan, wajarkan, bandingkan*).${question.rajah ? " Teliti label dan data pada rajah atau jadual dengan cermat." : ""}${ruleText}`;
+    }
+    if (hintLevel === 2) {
+      const themes = sciGuide?.topic_titles?.length
+        ? ` Fokus pecahan jawapan merangkumi: **${sciGuide.topic_titles.join(", ")}**.`
+        : "";
+      return `${followUpNote}${attemptNote}**Petunjuk 2 (Elak Kesilapan Lazim Sains):** Pastikan definisi secara operasi menyebut *apa yang diperhatikan dan apa yang dilakukan*, jawapan perbandingan menyatakan kedua-dua objek secara jelas, dan penerangan disertakan sebab saintifik (cth. zarah/ion bergerak bebas, tekanan, atom asing menghalang gelongsoran).${themes}`;
+    }
+    return `${followUpNote}${attemptNote}**Petunjuk 3 (Rangka Jawapan Awal):** Mulakan dengan kata kunci saintifik utama yang sepadan dengan pecahan markah (cth. 2 markah = 1 Fakta + 1 Penerangan / sebab saintifik), dan sertakan unit atau keadaan fizik yang tepat jika berkaitan.`;
+  }
+
+  // Sejarah KSSM (1249)
+  if (metadata.subject.toLowerCase() === "sejarah") {
+    const sejGuide = subQuestionLabel
+      ? guidance.sejarah_guides?.find((g) => g.subnombor === subQuestionLabel)
+      : guidance.sejarah_guides?.[0];
+    if (hintLevel === 1) {
+      const refText = sejGuide?.rujukan ? ` Rujuk tajuk berkaitan dalam **${sejGuide.rujukan}**.` : "";
+      const ruleText = sejGuide?.arahan_pemarkahan ? ` (${sejGuide.arahan_pemarkahan})` : "";
+      return `${followUpNote}**Petunjuk 1 (Fokus & Rujukan):** Kenal pasti kata tugas soalan (*nyatakan, jelaskan, mengapakah, ulaskan*) serta tempoh sejarah yang ditanya.${refText}${ruleText}`;
+    }
+    if (hintLevel === 2) {
+      const themes = sejGuide?.topic_titles?.length
+        ? ` Tema utama untuk dihuraikan termasuk: **${sejGuide.topic_titles.join(", ")}**.`
+        : "";
+      return `${followUpNote}**Petunjuk 2 (Teknik F-H-C):** Untuk markah penuh Kertas 2, nyatakan **Fakta** utama, diikuti **Huraian** sebab/kesan, dan **Contoh** (tokoh, tahun, akta, atau lokasi).${themes} Untuk soalan KBAT/petikan, elakkan menyalin bulat-bulat petikan.`;
+    }
+    return `${followUpNote}**Petunjuk 3 (Struktur Jawapan Awal):** Mulakan ayat pertama dengan mengulang kata kunci soalan, kemudian senaraikan isi berasingan mengikut jumlah markah (cth. 4 markah = sekurang-kurangnya 2 Fakta + 2 Huraian atau 4 isi ringkas).`;
+  }
+
   // Kertas 1 (Karangan)
   if (guidance.arahan_cadangan) {
     if (hintLevel === 1) {
@@ -241,6 +303,60 @@ function buildLpmSystemPrompt(
   hintLevel: 1 | 2 | 3,
   subQuestionLabel?: string
 ): string {
+  if (context.metadata.subject.toLowerCase() === "sejarah") {
+    const levelInstruction =
+      hintLevel === 1
+        ? "Give Hint 1 only: explain the question's command word (Nyatakan/Jelaskan/Mengapakah/KBAT) and point the student to the relevant era or textbook chapter from `rujukan`. Do NOT list the answer facts."
+        : hintLevel === 2
+        ? "Give Hint 2: guide the student on the Fakta + Huraian + Contoh (F-H-C) technique or theme categories (`topic_titles`) and remind KBAT questions not to copy passages verbatim. Do NOT reveal final MCQ letter or full answer list."
+        : "Give Hint 3: give an opening sentence frame and tell the student how many distinct points to include based on the marks, without listing the exact LPM scheme points verbatim.";
+
+    return [
+      "Anda ialah Tutor Pakar Sejarah SPM (1249). Jawab dalam Bahasa Melayu yang jelas, padat, dan membantu.",
+      levelInstruction,
+      subQuestionLabel
+        ? `Fokus khusus pada pecahan soalan ${subQuestionLabel}.`
+        : "Fokus pada soalan utama.",
+      `Konteks Soalan & Panduan:\n${JSON.stringify(context)}`,
+    ].join("\n\n");
+  }
+
+  if (context.metadata.subject.toLowerCase() === "sains") {
+    const levelInstruction =
+      hintLevel === 1
+        ? "Give Hint 1 only: explain the core SPM Science (1511) concept, variables (MV/RV/CV), or command word requirement. Do NOT reveal the final answer or full marking points."
+        : hintLevel === 2
+        ? "Give Hint 2: warn about common SPM Science pitfalls (e.g. operational definition must state what is done & observed, comparison needs both objects, scientific reasoning with particles/ions/pressure/forces). Do NOT give away the full scheme answer."
+        : "Give Hint 3: provide a concise opening sentence frame and how many distinct Fakta + Penerangan points are needed based on the marks, without copying the exact marking scheme verbatim.";
+
+    return [
+      "Anda ialah Tutor Pakar Sains SPM (1511, Dwibahasa BM/EN). Jawab dalam Bahasa Melayu atau Bahasa Inggeris mengikut bahasa pertanyaan pelajar secara padat dan membantu.",
+      levelInstruction,
+      subQuestionLabel
+        ? `Fokus khusus pada pecahan soalan ${subQuestionLabel}.`
+        : "Fokus pada soalan utama.",
+      `Konteks Soalan & Panduan:\n${JSON.stringify(context)}`,
+    ].join("\n\n");
+  }
+
+  if (context.metadata.subject.toLowerCase() === "matematik") {
+    const levelInstruction =
+      hintLevel === 1
+        ? "Give Hint 1 only: explain the core SPM Mathematics concept, formula, or variables involved. Do NOT substitute numbers to finish the calculation or give the final answer."
+        : hintLevel === 2
+        ? "Give Hint 2: warn about the common mistake (e.g. unit conversion minutes->hours, inequality sign flip, sign errors, or graph reading) and ask the student to verify their setup. Do NOT reveal the final answer."
+        : "Give Hint 3: show ONLY the first substitution/equation setup step using $...$ LaTeX notation, then ask the student to solve the rest. NEVER reveal the final number or MCQ option letter (A/B/C/D).";
+
+    return [
+      "You are an expert Malaysian SPM Mathematics (1449) Tutor. Respond clearly in Bahasa Melayu (or match the language the student writes in) and wrap math expressions in $...$ LaTeX.",
+      levelInstruction,
+      subQuestionLabel
+        ? `Focus specifically on sub-question ${subQuestionLabel}.`
+        : "Focus on the main question.",
+      `Question Context & Hint Guidance:\n${JSON.stringify(context)}`,
+    ].join("\n\n");
+  }
+
   if (context.metadata.language === "en") {
     const levelInstruction =
       hintLevel === 1

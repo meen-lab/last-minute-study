@@ -450,9 +450,56 @@ export function LpmNovelList({ novels }: { novels: LpmNovelOption[] }) {
 }
 
 export function LpmBiStimulusCard({ stimulus }: { stimulus: LpmBiStimulus }) {
-  const paragraphs = Array.isArray(stimulus.teks)
-    ? stimulus.teks
-    : [stimulus.teks];
+  const paragraphs = stimulus.teks
+    ? Array.isArray(stimulus.teks)
+      ? stimulus.teks
+      : [stimulus.teks]
+    : stimulus.ringkasan
+    ? [stimulus.ringkasan]
+    : stimulus.penerangan
+    ? [stimulus.penerangan]
+    : [];
+
+  if (
+    stimulus.jenis === "keratan_akhbar" ||
+    stimulus.jenis === "poster_gambar" ||
+    stimulus.jenis === "kolaj_poster"
+  ) {
+    return (
+      <section className="mt-4 rounded-xl border-2 border-amber-200 bg-amber-50/40 p-4 sm:p-5">
+        <div className="flex items-center justify-between gap-2 text-xs font-extrabold uppercase tracking-wide text-amber-950">
+          <span>{stimulus.jenis.replace(/_/g, " ")}</span>
+        </div>
+        {stimulus.tajuk_utama ? (
+          <div className="mt-2.5 rounded-lg border border-amber-300 bg-white px-3.5 py-2.5 text-center text-sm font-black tracking-wide text-slate-950">
+            {stimulus.tajuk_utama}
+          </div>
+        ) : null}
+        {stimulus.teks_dalam_gambar && stimulus.teks_dalam_gambar.length > 0 ? (
+          <div className="mt-2.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+            {stimulus.teks_dalam_gambar.map((txt, idx) => (
+              <div
+                key={idx}
+                className="rounded-lg border border-amber-200 bg-white px-3 py-2 text-xs font-bold text-slate-900"
+              >
+                {txt}
+              </div>
+            ))}
+          </div>
+        ) : null}
+        {stimulus.penerangan ? (
+          <p className="mt-2.5 rounded-lg border border-amber-200 bg-white p-3 text-xs leading-relaxed text-slate-700 sm:text-sm">
+            {stimulus.penerangan}
+          </p>
+        ) : null}
+        {stimulus.sumber ? (
+          <p className="mt-2 text-right text-xs font-medium italic text-slate-600">
+            — {stimulus.sumber}
+          </p>
+        ) : null}
+      </section>
+    );
+  }
 
   if (stimulus.jenis === "emel") {
     return (

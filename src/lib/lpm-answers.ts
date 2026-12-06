@@ -7,7 +7,11 @@ import type {
   LpmEssayAnswer,
   LpmK2QuestionAnswer,
   LpmMatchedAnswer,
+  LpmMathK2QuestionAnswer,
+  LpmMathP1Answer,
   LpmPracticeQuestion,
+  LpmSejarahK2QuestionAnswer,
+  LpmSejarahP1Answer,
 } from "./lpm-types";
 
 const ANSWERS_DIR = path.join(process.cwd(), "data", "answers");
@@ -59,7 +63,29 @@ export function findLpmAnswerForPracticeQuestion(
     }
 
     if (doc.kertas_1 && doc.kertas_1.kod_kertas === kod_kertas) {
-      const sec = doc.kertas_1.bahagian.find((b) => b.bahagian === bahagian);
+      if (doc.kertas_1.soalan && doc.kertas_1.soalan.length > 0) {
+        const match = doc.kertas_1.soalan.find((s) => s.nombor === nombor);
+        if (match) {
+          if (doc.kod_mata_pelajaran === "1511") {
+            return {
+              kind: "sains_p1_item",
+              scheme: match as LpmSejarahP1Answer,
+            };
+          }
+          if (doc.kod_mata_pelajaran === "1249" || "ulasan" in match) {
+            return {
+              kind: "sejarah_p1_item",
+              scheme: match as LpmSejarahP1Answer,
+            };
+          }
+          return {
+            kind: "math_p1_item",
+            scheme: match as LpmMathP1Answer,
+          };
+        }
+      }
+
+      const sec = doc.kertas_1.bahagian?.find((b) => b.bahagian === bahagian);
       if (!sec) {
         continue;
       }
@@ -106,6 +132,27 @@ export function findLpmAnswerForPracticeQuestion(
       if (match) {
         if (isBiWritingAnswer(match)) {
           return { kind: "bi_p2_writing", bahagian, scheme: match };
+        }
+        if (doc.kod_mata_pelajaran === "1449") {
+          return {
+            kind: "math_k2_question",
+            bahagian,
+            scheme: match as LpmMathK2QuestionAnswer,
+          };
+        }
+        if (doc.kod_mata_pelajaran === "1249") {
+          return {
+            kind: "sejarah_k2_question",
+            bahagian,
+            scheme: match as LpmSejarahK2QuestionAnswer,
+          };
+        }
+        if (doc.kod_mata_pelajaran === "1511") {
+          return {
+            kind: "sains_k2_question",
+            bahagian,
+            scheme: match as LpmSejarahK2QuestionAnswer,
+          };
         }
         return {
           kind: "k2_question",

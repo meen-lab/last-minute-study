@@ -26,9 +26,17 @@ export interface LpmBiStimulus {
     | "petikan_pendapat"
     | "emel"
     | "notis"
+    | "keratan_akhbar"
+    | "poster_gambar"
+    | "kolaj_poster"
+    | "petikan"
     | string;
   tajuk?: string;
-  teks: string | string[];
+  tajuk_utama?: string;
+  teks?: string | string[];
+  ringkasan?: string;
+  penerangan?: LpmBilingualText;
+  teks_dalam_gambar?: string[];
   sumber?: string;
   watak?: string;
   pengulas?: string;
@@ -103,38 +111,110 @@ export interface LpmNovelOption {
   pengarang: string;
 }
 
+export type LpmBilingualText = string | { bm: string; en: string };
+
+export interface LpmPernyataanItem {
+  label: string;
+  bm: string;
+  en: string;
+}
+
+export type LpmMathOptionValue =
+  | LpmBilingualText
+  | { w: number[]; p: number[] }
+  | { kecerunan: string; pintasan_y: string }
+  | { skim_pinjaman: string; penjimatan: string }
+  | Record<string, unknown>;
+
+export interface LpmMathRajah {
+  label?: string;
+  jenis: string;
+  penerangan?: LpmBilingualText;
+  elemen?: string[];
+  pernyataan?: LpmBilingualText;
+  paksi_x?: string;
+  paksi_y?: string;
+  siri?: Array<{ nama: string; penerangan: string }>;
+  titik?: Array<[number, number]>;
+  bucu?: string[];
+  sisi?: Array<{
+    dari: string;
+    ke: string;
+    jarak_km?: number;
+    pemberat?: number;
+  }>;
+  data?: Array<Array<string | number>>;
+  skim?: Array<{
+    nama_bm: string;
+    nama_en: string;
+    butiran: Array<{ bm: string; en: string }>;
+  }>;
+  koordinat?: Record<string, [number, number]>;
+  laluan?: unknown;
+  bar?: Array<{ titik_tengah: number; kekerapan: number }>;
+  set_semesta?: string;
+  bilangan_elemen?: Record<string, number>;
+  catatan?: string;
+  tajuk?: string;
+  cabang?: string[];
+}
+
+export interface LpmPecahanKecil {
+  subnombor: string;
+  markah?: number;
+  soalan: LpmBilingualText;
+}
+
 export interface LpmPecahanSoalan {
   subnombor: string;
-  halaman?: number;
+  halaman?: number | number[];
   markah: number;
-  arahan?: string;
+  arahan?: LpmBilingualText;
+  arahan_pecahan?: LpmBilingualText;
+  teks_pengenalan?: string;
+  konteks?: LpmBilingualText;
+  bahan_rangsangan?: LpmAnyStimulus;
   petikan?: string | string[];
   sumber?: string;
   senarai_novel?: LpmNovelOption[];
-  soalan: string;
+  jadual?: unknown;
+  jadual_jawapan?: unknown;
+  medan_jawapan?: string[];
+  bilangan_jawapan?: number;
+  rajah?: LpmMathRajah;
+  pecahan_kecil?: LpmPecahanKecil[];
+  soalan?: LpmBilingualText;
 }
 
 export interface LpmRawQuestion {
   nombor: number;
   halaman?: number | number[];
   markah?: number;
-  arahan?: string;
+  arahan?: LpmBilingualText;
+  arahan_pecahan?: LpmBilingualText;
   teks_pengenalan?: string;
   tugasan?: string;
   arahan_panjang?: string;
   bahan_rangsangan?: LpmAnyStimulus;
+  maklumat?: string | string[] | Record<string, string>;
   petikan?: string | string[];
   cakap_ajuk_bergaris?: string[];
   sumber?: string;
   bahan?: LpmBahan[];
   pecahan_soalan?: LpmPecahanSoalan[];
-  // BI Paper 1 & 2 fields
-  soalan?: string;
-  pilihan?: Record<string, string>;
+  // BI, Matematik & Sejarah fields
+  soalan?: LpmBilingualText;
+  pilihan?: Record<string, LpmMathOptionValue>;
+  pernyataan?: LpmPernyataanItem[] | Record<string, string>;
+  rajah?: LpmMathRajah;
+  jadual?: unknown;
+  jadual_konteks?: unknown;
+  jadual_jawapan?: unknown;
+  catatan?: string;
   jenis_penulisan?: string;
   pengenalan?: string;
   format_jawapan?: Record<string, string>;
-  konteks?: string;
+  konteks?: LpmBilingualText;
   arahan_isi?: string;
   nota_isi?: string[];
   arahan_pembuka?: string;
@@ -187,18 +267,23 @@ export interface LpmRawSection {
 export interface LpmPaperDocument {
   peperiksaan: string;
   tahun: number;
+  sesi?: string;
   mata_pelajaran: string;
   kod_kertas: string;
   kertas: string;
   masa?: string;
   halaman?: string;
+  halaman_sumber?: string;
   pihak_berkuasa?: string;
   hak_cipta?: string;
   jumlah_halaman_bercetak?: number;
   jumlah_halaman_tidak_bercetak?: number;
   nota_penerbit?: string;
   arahan_am?: string[];
-  bahagian: LpmRawSection[];
+  arahan?: string;
+  bilangan_soalan?: number;
+  bahagian?: LpmRawSection[];
+  soalan?: LpmRawQuestion[];
 }
 
 export type LpmBiSectionGroup =
@@ -242,6 +327,7 @@ export interface LpmPracticeQuestion {
   paper_meta: {
     peperiksaan: string;
     tahun: number;
+    sesi?: string;
     mata_pelajaran: string;
     kod_kertas: string;
     kertas: string;
@@ -250,6 +336,7 @@ export interface LpmPracticeQuestion {
     hak_cipta?: string;
     arahan_am: string[];
     language: "ms" | "en";
+    isBilingual?: boolean;
   };
   section_meta: {
     bahagian: string;
@@ -414,19 +501,93 @@ export interface LpmBiWritingAnswer {
   };
 }
 
+export interface LpmMathStep {
+  teks: string;
+  markah?: number;
+  rajah?: LpmMathRajah;
+}
+
+export interface LpmMathP1Answer {
+  nombor: number;
+  halaman?: string | string[];
+  jawapan: string;
+  jalan_kerja?: string[];
+  huraian?: unknown;
+  ungkapan?: string;
+  rajah?: LpmMathRajah;
+}
+
+export interface LpmMathK2SubAnswer {
+  subnombor: string;
+  markah?: number;
+  jawapan?: LpmBilingualText;
+  langkah?: LpmMathStep[];
+  pecahan_kecil?: LpmMathK2SubAnswer[];
+  jadual?: unknown;
+  rajah?: LpmMathRajah;
+  kesimpulan?: {
+    bm: string;
+    en: string;
+    markah?: number;
+  };
+}
+
+export interface LpmMathK2QuestionAnswer {
+  nombor: number;
+  halaman?: string | string[];
+  markah_maksimum?: number;
+  kaedah?: Array<{
+    label: string;
+    langkah: LpmMathStep[];
+  }>;
+  langkah?: LpmMathStep[];
+  pecahan_soalan?: LpmMathK2SubAnswer[];
+}
+
+export interface LpmSejarahP1Answer {
+  nombor: number;
+  halaman?: string | string[];
+  jawapan: string;
+  ulasan: string;
+  rujukan?: string;
+}
+
+export interface LpmSejarahK2SubAnswer {
+  subnombor: string;
+  halaman?: string | string[];
+  rujukan?: string;
+  markah_maksimum?: number;
+  arahan_pemarkahan?: string;
+  ulasan?: string;
+  isi?: LpmIsiPoint[];
+  kumpulan_isi?: Array<{
+    tajuk: string;
+    isi: LpmIsiPoint[];
+  }>;
+  pecahan_kecil?: LpmSejarahK2SubAnswer[];
+}
+
+export interface LpmSejarahK2QuestionAnswer {
+  nombor: number;
+  halaman?: string | string[];
+  pecahan_soalan: LpmSejarahK2SubAnswer[];
+}
+
 export interface LpmAnswerDocument {
   peperiksaan: string;
   tahun: number;
+  sesi?: string;
   mata_pelajaran: string;
   kod_mata_pelajaran: string;
   jenis_dokumen: string;
+  penerbit?: string;
   halaman_sumber?: string;
   nota_sumber?: string;
   kertas_1?: {
     kod_kertas: string;
     kertas: string;
     halaman?: string;
-    bahagian: Array<{
+    bahagian?: Array<{
       bahagian: string;
       halaman?: string;
       arahan_cadangan?: string;
@@ -435,6 +596,7 @@ export interface LpmAnswerDocument {
       kesimpulan?: string[];
       soalan?: Array<LpmEssayAnswer | LpmBiObjectiveAnswer>;
     }>;
+    soalan?: Array<LpmMathP1Answer | LpmSejarahP1Answer>;
   };
   kertas_2?: {
     kod_kertas: string;
@@ -444,7 +606,12 @@ export interface LpmAnswerDocument {
       bahagian: string;
       tajuk?: string;
       halaman?: string;
-      soalan: Array<LpmK2QuestionAnswer | LpmBiWritingAnswer>;
+      soalan: Array<
+        | LpmK2QuestionAnswer
+        | LpmBiWritingAnswer
+        | LpmMathK2QuestionAnswer
+        | LpmSejarahK2QuestionAnswer
+      >;
     }>;
   };
 }
@@ -472,6 +639,33 @@ export type LpmMatchedAnswer =
       kind: "bi_p2_writing";
       bahagian: string;
       scheme: LpmBiWritingAnswer;
+    }
+  | {
+      kind: "math_p1_item";
+      scheme: LpmMathP1Answer;
+    }
+  | {
+      kind: "math_k2_question";
+      bahagian: string;
+      scheme: LpmMathK2QuestionAnswer;
+    }
+  | {
+      kind: "sejarah_p1_item";
+      scheme: LpmSejarahP1Answer;
+    }
+  | {
+      kind: "sejarah_k2_question";
+      bahagian: string;
+      scheme: LpmSejarahK2QuestionAnswer;
+    }
+  | {
+      kind: "sains_p1_item";
+      scheme: LpmSejarahP1Answer;
+    }
+  | {
+      kind: "sains_k2_question";
+      bahagian: string;
+      scheme: LpmSejarahK2QuestionAnswer;
     };
 
 export type MatchStatus = "betul" | "separa" | "belum";

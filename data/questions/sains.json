@@ -1,882 +1,2083 @@
 [
   {
-    "question_id": "2022_SAI_P1_Q01",
-    "metadata": {
-      "year": 2022,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Kadar Tindak Balas",
-      "subtopic": "Faktor yang Mempengaruhi Kadar Tindak Balas",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Dalam satu eksperimen, $5\\text{ g}$ ketulan kalsium karbonat bertindak balas dengan asid hidroklorik cair untuk membebaskan gas karbon dioksida. Langkah manakah yang dapat meningkatkan kadar tindak balas tersebut?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Mengurangkan suhu asid hidroklorik" },
-        { "label": "B", "text": "Menggantikan ketulan kalsium karbonat dengan serbuk kalsium karbonat berjisim sama" },
-        { "label": "C", "text": "Menambah air suling ke dalam asid hidroklorik sebelum tindak balas" },
-        { "label": "D", "text": "Menggunakan kelalang kon yang lebih besar" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "B",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Serbuk kalsium karbonat mempunyai jumlah luas permukaan terdedah yang lebih besar berbanding ketulan.",
-          "expression": "Saiz bahan berkurang $\\Rightarrow$ Luas permukaan meningkat"
+    "peperiksaan": "Peperiksaan Percubaan Sijil Pelajaran Malaysia (Pentaksiran Diagnostik Akademik SBP)",
+    "tahun": 2024,
+    "sesi": "Percubaan SBP",
+    "mata_pelajaran": "Sains",
+    "kod_kertas": "1511/1",
+    "kertas": "Kertas 1",
+    "masa": "1 jam 15 minit",
+    "pihak_berkuasa": "Sekolah Berasrama Penuh (SBP), Kementerian Pendidikan Malaysia",
+    "arahan_am": [
+      "Kertas peperiksaan ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).",
+      "Kertas peperiksaan ini mengandungi 40 soalan objektif.",
+      "Jawab semua soalan.",
+      "Bagi setiap soalan, pilih satu jawapan sahaja daripada A, B, C dan D.",
+      "Penggunaan kalkulator saintifik yang tidak boleh diprogram adalah dibenarkan."
+    ],
+    "bilangan_soalan": 40,
+    "soalan": [
+      {
+        "nombor": 1,
+        "halaman": 2,
+        "soalan": {
+          "bm": "Rajah 1 menunjukkan satu peralatan perlindungan diri di dalam makmal.\n\nApakah peralatan perlindungan diri tersebut?",
+          "en": "Diagram 1 shows a personal protective equipment in a laboratory.\n\nWhat is the personal protective equipment?"
         },
-        {
-          "step": 2,
-          "mark_type": "H",
-          "description": "Kekerapan perlanggaran antara zarah asid dan kalsium karbonat meningkat, lalu meningkatkan kadar tindak balas.",
-          "expression": "Kadar tindak balas meningkat"
+        "rajah": {
+          "label": "Rajah 1 / Diagram 1",
+          "jenis": "ilustrasi_peralatan",
+          "penerangan": {
+            "bm": "Rajah menunjukkan peralatan perlindungan diri yang dipakai menutupi bahagian hidung dan mulut bagi melindungi sistem pernafasan daripada asap, wap atau habuk bahan kimia.",
+            "en": "Diagram shows personal protective equipment worn over the nose and mouth to protect the respiratory system from fumes, vapours, or chemical dust."
+          }
+        },
+        "pilihan": {
+          "A": { "bm": "Gogal", "en": "Safety goggle" },
+          "B": { "bm": "Topeng muka", "en": "Face mask" },
+          "C": { "bm": "Baju makmal", "en": "Lab coat" },
+          "D": { "bm": "Sarung tangan", "en": "Gloves" }
         }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Saiz bahan tindak balas yang lebih kecil meningkatkan jumlah luas permukaan dan kadar tindak balas",
-        "common_mistake": "Pelajar menyangka saiz bekas (kelalang kon) mengubah kadar tindak balas antara pepejal dan larutan."
-      }
-    }
-  },
-  {
-    "question_id": "2022_SAI_P2_Q02",
-    "metadata": {
-      "year": 2022,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 2,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Kadar Tindak Balas",
-      "subtopic": "Eksperimen Suhu dan Masa Tindak Balas",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "table",
-        "title": "Jadual 1: Keputusan eksperimen tindak balas natrium tiosulfat dengan asid sulfurik pada suhu berbeza",
-        "headers": ["Suhu larutan ($^\\circ\\text{C}$)", "Masa untuk tanda 'X' tidak kelihatan, $t$ (s)", "Kadar tindak balas, $1/t$ ($\\text{s}^{-1}$)"],
-        "rows": [
-          ["$30$", "$50$", "$0.020$"],
-          ["$40$", "$33$", "$0.030$"],
-          ["$50$", "$20$", "$0.050$"],
-          ["$60$", "$12$", "$0.083$"]
+      },
+      {
+        "nombor": 2,
+        "halaman": 2,
+        "konteks": {
+          "bm": "Maklumat berikut adalah berkenaan sejenis bahan sisa biologi:\n\"Sisa biologi pepejal ini dinyahkontaminasi melalui kaedah autoklaf dan dimasukkan ke dalam beg autoklaf kalis bocor.\"",
+          "en": "The following information is about a type of biological waste:\n\"This solid biological waste is decontaminated by autoclaving and placed into a leak-proof autoclave bag.\""
+        },
+        "soalan": {
+          "bm": "Apakah kategori bahan sisa biologi tersebut?",
+          "en": "What is the category of the biological waste?"
+        },
+        "pilihan": {
+          "A": { "bm": "Kategori A", "en": "Category A" },
+          "B": { "bm": "Kategori B", "en": "Category B" },
+          "C": { "bm": "Kategori C", "en": "Category C" },
+          "D": { "bm": "Kategori D", "en": "Category D" }
+        }
+      },
+      {
+        "nombor": 3,
+        "halaman": 3,
+        "soalan": {
+          "bm": "Antara alat pemadam kebakaran berikut, yang manakah sesuai digunakan untuk memadamkan kebakaran yang melibatkan logam reaktif?",
+          "en": "Which of the following fire extinguishers is suitable for extinguishing fires involving reactive metals?"
+        },
+        "pilihan": {
+          "A": { "bm": "Air", "en": "Water" },
+          "B": { "bm": "Buih", "en": "Foam" },
+          "C": { "bm": "Serbuk kering", "en": "Dry powder" },
+          "D": { "bm": "Karbon dioksida", "en": "Carbon dioxide" }
+        }
+      },
+      {
+        "nombor": 4,
+        "halaman": 3,
+        "soalan": {
+          "bm": "Rajah 2 menunjukkan seorang mangsa yang pengsan dan didapati tidak bernafas.\n\nApakah tindakan yang perlu dilakukan terlebih dahulu sebelum memberikan bantuan kecemasan kepada mangsa?",
+          "en": "Diagram 2 shows a victim who fainted and was found not breathing.\n\nWhat is the first action that should be taken before giving emergency aid to the victim?"
+        },
+        "rajah": {
+          "label": "Rajah 2 / Diagram 2",
+          "jenis": "situasi_kecemasan",
+          "penerangan": {
+            "bm": "Seorang mangsa terbaring tidak sedarkan diri di atas lantai dan didapati tiada pernafasan apabila diperiksa oleh penyelamat.",
+            "en": "A victim is lying unconscious on the floor and is found not breathing when checked by a rescuer."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Memberikan 5 hembusan bantuan awal",
+            "en": "Giving 5 initial rescue breaths"
+          },
+          "B": {
+            "bm": "Melakukan 30 kali tekanan dada",
+            "en": "Performing 30 chest compressions"
+          },
+          "C": {
+            "bm": "Mendongakkan kepala dan mengangkat dagu mangsa",
+            "en": "Tilting the head back and lifting the victim's chin"
+          },
+          "D": {
+            "bm": "Meminta orang awam menghubungi 999",
+            "en": "Asking a bystander to contact 999"
+          }
+        }
+      },
+      {
+        "nombor": 5,
+        "halaman": 4,
+        "soalan": {
+          "bm": "Apakah maksud suhu badan manusia?",
+          "en": "What is meant by human body temperature?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Kepanasan badan",
+            "en": "Hotness of the body"
+          },
+          "B": {
+            "bm": "Bahan yang disukat dengan termometer",
+            "en": "Substance measured with a thermometer"
+          },
+          "C": {
+            "bm": "Darjah kesejukan badan",
+            "en": "Degree of coldness of the body"
+          },
+          "D": {
+            "bm": "Darjah kepanasan dan kesejukan badan manusia",
+            "en": "Degree of hotness and coldness of the human body"
+          }
+        }
+      },
+      {
+        "nombor": 6,
+        "halaman": 4,
+        "soalan": {
+          "bm": "Rajah 3 menunjukkan bacaan pada alat pengukur tekanan darah digital bagi seorang pesakit.\n\nAntara berikut, yang manakah benar tentang bacaan tekanan sistolik dan tekanan diastolik pesakit itu?",
+          "en": "Diagram 3 shows the reading on a digital blood pressure monitor for a patient.\n\nWhich of the following is true about the systolic and diastolic pressure readings of the patient?"
+        },
+        "rajah": {
+          "label": "Rajah 3 / Diagram 3",
+          "jenis": "paparan_meter",
+          "penerangan": {
+            "bm": "Paparan digital sfigmomanometer menunjukkan angka atas = 100 dan angka bawah = 90.",
+            "en": "Digital sphygmomanometer display shows upper reading = 100 and lower reading = 90."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "Tekanan sistolik / Systolic (mmHg)": 80,
+            "Tekanan diastolik / Diastolic (mmHg)": 120
+          },
+          "B": {
+            "Tekanan sistolik / Systolic (mmHg)": 90,
+            "Tekanan diastolik / Diastolic (mmHg)": 100
+          },
+          "C": {
+            "Tekanan sistolik / Systolic (mmHg)": 100,
+            "Tekanan diastolik / Diastolic (mmHg)": 90
+          },
+          "D": {
+            "Tekanan sistolik / Systolic (mmHg)": 120,
+            "Tekanan diastolik / Diastolic (mmHg)": 80
+          }
+        }
+      },
+      {
+        "nombor": 7,
+        "halaman": 5,
+        "soalan": {
+          "bm": "Hutan sering digelar sebagai 'peparu Bumi'. Antara pernyataan berikut, yang manakah alasan terbaik bagi menjelaskan gelaran tersebut?",
+          "en": "Forests are often called the 'lungs of the Earth'. Which of the following statements is the best reason to explain this title?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Menjalankan proses respirasi pada waktu malam",
+            "en": "Carries out respiration during the night"
+          },
+          "B": {
+            "bm": "Menyerap tenaga haba daripada atmosfera Bumi",
+            "en": "Absorbs heat energy from Earth's atmosphere"
+          },
+          "C": {
+            "bm": "Tumbuhan hijau menjalankan proses fotosintesis",
+            "en": "Green plants carry out the process of photosynthesis"
+          },
+          "D": {
+            "bm": "Membebaskan gas karbon dioksida ke atmosfera",
+            "en": "Releases carbon dioxide gas into the atmosphere"
+          }
+        }
+      },
+      {
+        "nombor": 8,
+        "halaman": 5,
+        "soalan": {
+          "bm": "Rajah 4 menunjukkan satu peringkat dalam proses pembahagian sel meiosis.\n\nApakah kesan proses pindah silang yang ditunjukkan dalam Rajah 4?",
+          "en": "Diagram 4 shows a stage in meiosis cell division.\n\nWhat is the effect of the crossing over process shown in Diagram 4?"
+        },
+        "rajah": {
+          "label": "Rajah 4 / Diagram 4",
+          "jenis": "gambar_rajah_biologi",
+          "penerangan": {
+            "bm": "Kromosom homolog berpasangan dan bertukar segmen bahan genetik pada kiasma (pindah silang).",
+            "en": "Homologous chromosomes pair up and exchange segments of genetic material at the chiasma (crossing over)."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Penyakit genetik akan terhasil",
+            "en": "Genetic diseases will be produced"
+          },
+          "B": {
+            "bm": "Kombinasi genetik trait baharu akan dihasilkan",
+            "en": "New genetic combinations of traits will be produced"
+          },
+          "C": {
+            "bm": "Bilangan kromosom dalam sel anak berganda dua kali",
+            "en": "The number of chromosomes in daughter cells doubles"
+          },
+          "D": {
+            "bm": "Sel anak yang terhasil adalah seiras secara genetik",
+            "en": "The resulting daughter cells are genetically identical"
+          }
+        }
+      },
+      {
+        "nombor": 9,
+        "halaman": 6,
+        "soalan": {
+          "bm": "Rajah 5 menunjukkan seorang budak lelaki yang menghidap Sindrom Down akibat mutasi kromosom.\n\nAntara berikut, yang manakah set kromosom bagi budak lelaki tersebut?",
+          "en": "Diagram 5 shows a boy suffering from Down Syndrome due to chromosome mutation.\n\nWhich of the following is the chromosome set of the boy?"
+        },
+        "rajah": {
+          "label": "Rajah 5 / Diagram 5",
+          "jenis": "ciri_fenotip",
+          "penerangan": {
+            "bm": "Gambar seorang budak lelaki yang mempunyai ciri fizikal Sindrom Down (trisomi pada pasangan kromosom ke-21).",
+            "en": "Picture of a boy showing physical characteristics of Down Syndrome (trisomy on the 21st chromosome pair)."
+          }
+        },
+        "pilihan": {
+          "A": "44 + XX",
+          "B": "44 + XY",
+          "C": "45 + XY",
+          "D": "45 + XX"
+        }
+      },
+      {
+        "nombor": 10,
+        "halaman": 6,
+        "soalan": {
+          "bm": "Antara faktor berikut, yang manakah merupakan faktor persekitaran yang menyebabkan variasi dalam populasi manusia?",
+          "en": "Which of the following is an environmental factor that causes variation in the human population?"
+        },
+        "pilihan": {
+          "A": { "bm": "Mutasi", "en": "Mutation" },
+          "B": { "bm": "Cahaya matahari", "en": "Sunlight" },
+          "C": { "bm": "Proses pindah silang", "en": "Crossing over" },
+          "D": { "bm": "Penyusunan rawak kromosom", "en": "Random assortment of chromosomes" }
+        }
+      },
+      {
+        "nombor": 11,
+        "halaman": 7,
+        "soalan": {
+          "bm": "Haiwan yang mempunyai rangka luar perlu menanggalkan kulit luar yang keras untuk membesar.\n\nApakah nama proses tersebut?",
+          "en": "Animals with an exoskeleton need to shed their hard outer skin in order to grow.\n\nWhat is the name of this process?"
+        },
+        "pilihan": {
+          "A": { "bm": "Ekdisis", "en": "Ecdysis" },
+          "B": { "bm": "Metamorfosis", "en": "Metamorphosis" },
+          "C": { "bm": "Respirasi", "en": "Respiration" },
+          "D": { "bm": "Transpirasi", "en": "Transpiration" }
+        }
+      },
+      {
+        "nombor": 12,
+        "halaman": 7,
+        "soalan": {
+          "bm": "Pernyataan berikut ialah langkah-langkah untuk menentukan usia sebatang pokok berkayu tanpa menebangnya.\n\nSusun langkah-langkah berikut mengikut urutan yang betul.",
+          "en": "The following statements are steps to determine the age of a woody tree without cutting it down.\n\nArrange the steps in the correct sequence."
+        },
+        "pernyataan": [
+          {
+            "label": "P",
+            "bm": "Keluarkan mata gerudi daripada batang pokok.",
+            "en": "Remove the auger bit from the tree trunk."
+          },
+          {
+            "label": "Q",
+            "bm": "Kira bilangan gelang pertumbuhan yang terhasil pada teras kayu.",
+            "en": "Count the number of growth rings visible on the wood core."
+          },
+          {
+            "label": "R",
+            "bm": "Masukkan mata gerudi penambah ke dalam batang pokok.",
+            "en": "Insert the increment borer into the tree trunk."
+          },
+          {
+            "label": "S",
+            "bm": "Gerudi pokok hingga 75% daripada kedalaman mata gerudi atau separuh diameter batang.",
+            "en": "Drill into the tree up to 75% of the bit length or half of the trunk diameter."
+          }
         ],
-        "caption": "Kepekatan dan isi padu larutan natrium tiosulfat serta asid sulfurik dimalarkan."
+        "pilihan": {
+          "A": "R → S → P → Q",
+          "B": "R → P → S → Q",
+          "C": "S → R → P → Q",
+          "D": "P → Q → R → S"
+        }
       },
-      "stem_text": "Seorang murid menjalankan eksperimen untuk mengkaji kesan suhu terhadap kadar tindak balas antara larutan natrium tiosulfat dengan asid sulfurik seperti direkodkan dalam Jadual 1.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Nyatakan pemboleh ubah dimanipulasikan dan pemboleh ubah bergerak balas dalam eksperimen ini.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Pemboleh ubah dimanipulasikan: Suhu larutan natrium tiosulfat",
-              "expression": "Suhu larutan"
-            },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Pemboleh ubah bergerak balas: Masa untuk tanda 'X' tidak kelihatan / kadar tindak balas",
-              "expression": "Masa / Kadar tindak balas"
-            }
-          ]
+      {
+        "nombor": 13,
+        "halaman": 8,
+        "soalan": {
+          "bm": "Amfetamina ialah sejenis dadah perangsang yang boleh digunakan dalam dos terkawal untuk merawat pesakit ADHD.\n\nBagaimanakah amfetamina bertindak terhadap koordinasi badan?",
+          "en": "Amphetamine is a stimulant drug used in controlled doses to treat ADHD patients.\n\nHow does amphetamine act on body coordination?"
         },
-        {
-          "label": "(b)",
-          "text": "Berdasarkan Jadual 1, nyatakan hubungan antara suhu larutan dengan kadar tindak balas dan berikan satu penjelasan menggunakan teori perlanggaran.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Semakin tinggi suhu larutan, semakin tinggi kadar tindak balas",
-              "expression": "Suhu $\\uparrow \\Rightarrow$ Kadar $\\uparrow$"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Pada suhu lebih tinggi, tenaga kinetik zarah bertambah dan kekerapan perlanggaran berkesan meningkat",
-              "expression": "Tenaga kinetik bertambah"
-            }
-          ]
+        "pilihan": {
+          "A": {
+            "bm": "Memperlahankan penghantaran impuls saraf",
+            "en": "Slows down nerve impulse transmission"
+          },
+          "B": {
+            "bm": "Menghalang pembebasan hormon dari kelenjar pituitari",
+            "en": "Inhibits hormone release from the pituitary gland"
+          },
+          "C": {
+            "bm": "Mempercepatkan penghantaran impuls dalam koordinasi badan",
+            "en": "Speeds up impulse transmission in body coordination"
+          },
+          "D": {
+            "bm": "Merencatkan perkembangan sel otak manusia",
+            "en": "Retards the development of human brain cells"
+          }
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Pemboleh ubah dimanipulasikan: Suhu larutan",
-          "expression": "Suhu"
-        },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(a) Pemboleh ubah bergerak balas: Masa untuk tanda 'X' hilang / kadar tindak balas ($1/t$)",
-          "expression": "Masa / Kadar"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Semakin tinggi suhu, semakin tinggi kadar tindak balas",
-          "expression": "Hubungan langsung"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Zarah bergerak lebih laju dengan tenaga kinetik lebih tinggi menyebabkan lebih banyak perlanggaran berkesan",
-          "expression": "Perlanggaran berkesan meningkat"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Mengenal pasti pemboleh ubah eksperimen daripada jadual dan menghubungkan suhu dengan kadar tindak balas",
-        "common_mistake": "Pelajar menulis 'saiz bahan' sebagai pemboleh ubah atau tertinggal perkataan 'semakin... semakin...' dalam pernyataan hipotesis/hubungan."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SAI_P1_Q01",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Nutrisi dan Teknologi Makanan",
-      "subtopic": "Nilai Kalori Makanan",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Sebanyak $100\\text{ g}$ nasi mengandungi $28\\text{ g}$ karbohidrat, $2.5\\text{ g}$ protein dan $0.3\\text{ g}$ lemak. Diberi nilai kalori karbohidrat ialah $17\\text{ kJ g}^{-1}$, protein $17\\text{ kJ g}^{-1}$ dan lemak $38\\text{ kJ g}^{-1}$. Hitung jumlah nilai kalori bagi hidangan nasi tersebut.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$476.0\\text{ kJ}$" },
-        { "label": "B", "text": "$518.5\\text{ kJ}$" },
-        { "label": "C", "text": "$529.9\\text{ kJ}$" },
-        { "label": "D", "text": "$612.4\\text{ kJ}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "C",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Darabkan jisim setiap kelas makanan dengan nilai kalorinya: $(28 \\times 17) + (2.5 \\times 17) + (0.3 \\times 38)$",
-          "expression": "$476 + 42.5 + 11.4$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Jumlahkan semua nilai tenaga",
-          "expression": "$529.9\\text{ kJ}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Pengiraan jumlah nilai kalori makanan berdasarkan jisim nutrien",
-        "common_mistake": "Pelajar sering terlupa bahawa lemak mempunyai nilai kalori $38\\text{ kJ g}^{-1}$, bukannya $17\\text{ kJ g}^{-1}$ seperti karbohidrat dan protein."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SAI_P2_Q02",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 2,
-      "topic": "Daya dan Gerakan",
-      "subtopic": "Halaju dan Pecutan",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Sebuah troli bergerak dari keadaan pegun dan mencapai halaju $12\\text{ m s}^{-1}$ dalam masa $4\\text{ s}$ di atas landasan condong.",
-      "media_assets": [
-        {
-          "type": "diagram",
-          "url": "https://assets.example.com/spm/2024_sai_p2_q02_trolley.png",
-          "caption": "Rajah troli menuruni landasan condong"
-        }
-      ],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Hitung pecutan troli tersebut dengan menggunakan rumus $a = \\frac{v - u}{t}$.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Kenal pasti $u = 0\\text{ m s}^{-1}$, $v = 12\\text{ m s}^{-1}$, $t = 4\\text{ s}$ dan gantikan dalam rumus",
-              "expression": "$a = \\frac{12 - 0}{4}$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Nyatakan nilai pecutan berserta unit yang betul",
-              "expression": "$3\\text{ m s}^{-2}$"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Nyatakan satu faktor yang mempengaruhi inersia troli tersebut dan terangkan jawapan anda.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Jisim troli",
-              "expression": "Jisim"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Semakin bertambah jisim troli, semakin bertambah inersia troli tersebut",
-              "expression": "Jisim $\\uparrow \\Rightarrow$ Inersia $\\uparrow$"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "(a) Penggantian dalam rumus pecutan $a = \\frac{12 - 0}{4}$",
-          "expression": "$a = \\frac{12 - 0}{4}$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "(a) Nilai pecutan dengan unit $\\text{m s}^{-2}$",
-          "expression": "$3\\text{ m s}^{-2}$"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Faktor yang mempengaruhi inersia ialah jisim objek",
-          "expression": "Jisim"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Semakin besar jisim sesuatu objek, semakin besar inersianya untuk menentang perubahan gerakan",
-          "expression": "Hubungan berkadar terus antara jisim dan inersia"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Pecutan $a = \\frac{v - u}{t}$ dan hubungan antara jisim dengan inersia",
-        "common_mistake": "Pelajar sering lupa bahawa 'keadaan pegun' bermaksud halaju awal $u = 0$, serta tertinggal unit $\\text{m s}^{-2}$."
-      }
-    }
-  },
-  {
-    "question_id": "2023_SAI_P1_Q01",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 1,
-      "topic": "Kimia Industri",
-      "subtopic": "Aloi dan Kegunaan",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Mengapakah keluli lebih keras dan lebih kuat berbanding besi tulen?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Atom besi dalam keluli mempunyai saiz yang lebih kecil daripada atom karbon" },
-        { "label": "B", "text": "Kehadiran atom karbon menghalang lapisan atom besi daripada mudah menggelongsor" },
-        { "label": "C", "text": "Keluli mengandungi lapisan atom kuprum yang bersifat tahan kakisan" },
-        { "label": "D", "text": "Atom besi dalam keluli tidak tersusun secara rapat" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "B",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Atom asing (karbon) yang berlainan saiz mengganggu susunan teratur atom logam tulen (besi).",
-          "expression": "Susunan atom terganggu"
-        },
-        {
-          "step": 2,
-          "mark_type": "H",
-          "description": "Lapisan atom besi sukar menggelongsor apabila dikenakan daya.",
-          "expression": "Aloi lebih keras"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Prinsip pengaloian: kehadiran atom asing menghalang gelongsoran lapisan atom logam tulen",
-        "common_mistake": "Pelajar keliru antara komposisi keluli (besi + karbon) dengan gangsa/loyang (kuprum)."
-      }
-    }
-  },
-  {
-    "question_id": "2023_SAI_P2_Q03",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 2,
-      "section": "Bahagian C",
-      "question_number": 3,
-      "topic": "Elektrokimia",
-      "subtopic": "Sel Kimia Ringkas",
-      "difficulty": "Hard",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "table",
-        "title": "Jadual 2: Bacaan voltmeter bagi tiga pasangan logam dalam larutan kuprum(II) sulfat",
-        "headers": ["Pasangan Logam", "Terminal Negatif", "Bacaan Voltmeter (V)"],
-        "rows": [
-          ["Magnesium dan Kuprum", "Magnesium", "$2.7$"],
-          ["Zink dan Kuprum", "Zink", "$1.1$"],
-          ["Besi dan Kuprum", "Besi", "$0.8$"]
-        ],
-        "caption": "Semua pasangan logam dicelup ke dalam elektrolit berkepekatan sama."
       },
-      "stem_text": "Jadual 2 menunjukkan bacaan voltmeter bagi sel kimia ringkas menggunakan pasangan logam berbeza.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Susun logam Magnesium, Zink, Besi dan Kuprum mengikut tertib menurun keelektropositifan dalam Siri Elektrokimia.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Semakin besar beza keupayaan (bacaan voltmeter) dengan kuprum, semakin jauh kedudukan logam tersebut daripada kuprum",
-              "expression": "Mg > Zn > Fe > Cu"
-            }
-          ]
+      {
+        "nombor": 14,
+        "halaman": 8,
+        "soalan": {
+          "bm": "Apakah tiga jenis zarah yang membentuk jirim?",
+          "en": "What are the three types of particles that make up matter?"
         },
-        {
-          "label": "(b)",
-          "text": "Ramalkan bacaan voltmeter jika pasangan logam Magnesium dan Zink digunakan sebagai elektrod dalam sel kimia tersebut.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "K1",
-              "description": "Cari beza antara bacaan Mg–Cu dan Zn–Cu: $2.7 - 1.1$",
-              "expression": "$2.7 - 1.1$"
-            },
-            {
-              "step": 2,
-              "mark_type": "N1",
-              "description": "Anggaran bacaan voltmeter yang dijangka",
-              "expression": "$1.6\\text{ V}$"
-            }
-          ]
+        "pilihan": {
+          "A": { "bm": "Atom, molekul dan ion", "en": "Atoms, molecules and ions" },
+          "B": { "bm": "Proton, neutron dan elektron", "en": "Protons, neutrons and electrons" },
+          "C": { "bm": "Unsur, sebatian dan campuran", "en": "Elements, compounds and mixtures" },
+          "D": { "bm": "Pepejal, cecair dan gas", "en": "Solids, liquids and gases" }
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Susunan menurun keelektropositifan: Magnesium, Zink, Besi, Kuprum",
-          "expression": "Mg, Zn, Fe, Cu"
-        },
-        {
-          "step": 2,
-          "mark_type": "K1",
-          "description": "(b) Kira perbezaan voltan antara (Mg–Cu) dan (Zn–Cu): $2.7\\text{ V} - 1.1\\text{ V}$",
-          "expression": "$2.7 - 1.1$"
-        },
-        {
-          "step": 3,
-          "mark_type": "N1",
-          "description": "(b) Bacaan voltmeter ramalan ialah $1.6\\text{ V}$",
-          "expression": "$1.6\\text{ V}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Jarak antara dua logam dalam Siri Elektrokimia menentukan nilai voltan sel kimia",
-        "common_mistake": "Pelajar menambah bacaan voltan ($2.7 + 1.1$) bukannya mencari perbezaan antara kedua-dua pasangan dengan logam rujukan yang sama (Kuprum)."
-      }
-    }
-  },
-  {
-    "question_id": "2021_SAI_P1_Q02",
-    "metadata": {
-      "year": 2021,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Kelestarian Alam Sekitar",
-      "subtopic": "Teknologi Hijau dan Jejak Karbon",
-      "difficulty": "Easy",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Antara amalan berikut, yang manakah paling berkesan untuk mengurangkan jejak karbon dalam sektor pengangkutan bandar?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "Menggunakan kenderaan elektrik yang dijana oleh tenaga suria dan pengangkutan awam" },
-        { "label": "B", "text": "Membakar sisa pertanian secara terbuka bagi menjimatkan kos pelupusan" },
-        { "label": "C", "text": "Meningkatkan penggunaan penyaman udara berkuasa bahan api fosil" },
-        { "label": "D", "text": "Menggalakkan setiap pekerja memandu kereta persendirian ke pejabat" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "A",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "Penggunaan kenderaan elektrik berkuasa tenaga boleh baharu dan pengangkutan awam mengurangkan pembebasan gas karbon dioksida.",
-          "expression": "Pengurangan pelepasan CO2"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Jejak karbon merujuk jumlah gas rumah hijau (terutamanya $CO_2$) yang dibebaskan oleh aktiviti manusia",
-        "common_mistake": "Pelajar keliru antara tapak tangan karbon (langkah mengurangkan pelepasan) dengan jejak karbon."
-      }
-    }
-  },
-  {
-    "question_id": "2021_SAI_P2_Q04",
-    "metadata": {
-      "year": 2021,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 4,
-      "topic": "Mikroorganisma",
-      "subtopic": "Antibiotik dan Kerintangan Bakteria",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "passage",
-        "title": "Petikan Sains: Penggunaan Antibiotik Secara Berhemah",
-        "text": "Antibiotik seperti penisilin digunakan untuk merawat jangkitan bakteria seperti sakit tekak akibat streptokokus. Walau bagaimanapun, pesakit yang berhenti mengambil antibiotik sebaik sahaja berasa sihat tanpa menghabiskan keseluruhan dos berisiko menyebabkan bakteria yang masih hidup menjadi rintang terhadap rawatan tersebut.",
-        "source": "Adaptasi Risalah Kesihatan Awam Sains SPM"
       },
-      "stem_text": "Berdasarkan petikan di atas, jawab soalan-soalan berikut.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Mengapakah antibiotik tidak berkesan untuk merawat jangkitan seperti demam selesema biasa atau COVID-19?",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Demam selesema dan COVID-19 disebabkan oleh virus, bukannya bakteria",
-              "expression": "Jangkitan virus"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Antibiotik hanya bertindak membunuh atau merencatkan pertumbuhan bakteria",
-              "expression": "Sasaran bakteria sahaja"
-            }
-          ]
+      {
+        "nombor": 15,
+        "halaman": 9,
+        "soalan": {
+          "bm": "Unsur X berada dalam Kumpulan 13 dan Kala 2 dalam Jadual Berkala Unsur Moden.\n\nApakah susunan elektron bagi atom unsur X?",
+          "en": "Element X is in Group 13 and Period 2 of the Modern Periodic Table of Elements.\n\nWhat is the electron arrangement of an atom of element X?"
         },
-        {
-          "label": "(b)",
-          "text": "Terangkan kesan kepada pesakit jika mereka tidak menghabiskan keseluruhan dos antibiotik yang dipreskripsikan oleh doktor.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Bakteria yang masih hidup boleh membiak semula dan membina kerintangan terhadap antibiotik",
-              "expression": "Kerintangan antibiotik"
-            },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Jangkitan boleh berulang dan menjadi lebih sukar dirawat pada masa hadapan",
-              "expression": "Rawatan kurang berkesan"
-            }
-          ]
+        "pilihan": {
+          "A": "2.1",
+          "B": "2.3",
+          "C": "2.8.2",
+          "D": "2.8.3"
         }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Selesema dan COVID-19 berpunca daripada virus",
-          "expression": "Virus"
-        },
-        {
-          "step": 2,
-          "mark_type": "H",
-          "description": "(a) Antibiotik hanya merawat jangkitan bakteria",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Bakteria yang terselamat membentuk kerintangan antibiotik",
-          "expression": "Kerintangan"
-        },
-        {
-          "step": 4,
-          "mark_type": "H",
-          "description": "(b) Penyakit boleh berulang dan memerlukan antibiotik lebih kuat",
-          "expression": "1 markah"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Perbezaan rawatan bakteria (antibiotik) vs virus, serta risiko kerintangan antibiotik",
-        "common_mistake": "Pelajar menulis antibiotik membunuh 'semua mikroorganisma' sedangkan ia hanya menyasarkan bakteria."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SAI_P1_Q02",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Daya dan Tekanan",
-      "subtopic": "Prinsip Pascal",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Sebuah jek hidraulik mempunyai omboh kecil berluas $5\\text{ cm}^2$ dan omboh besar berluas $100\\text{ cm}^2$. Jika daya $20\\text{ N}$ dikenakan ke atas omboh kecil, hitung daya maksimum yang terhasil pada omboh besar.",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$100\\text{ N}$" },
-        { "label": "B", "text": "$200\\text{ N}$" },
-        { "label": "C", "text": "$400\\text{ N}$" },
-        { "label": "D", "text": "$1000\\text{ N}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "C",
-      "total_marks": 2,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Gunakan Prinsip Pascal: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2} \\Rightarrow \\frac{20}{5} = \\frac{F_2}{100}$",
-          "expression": "$F_2 = 4 \\times 100$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "Daya pada omboh besar",
-          "expression": "$400\\text{ N}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Prinsip Pascal: tekanan yang dipindahkan adalah seragam, iaitu $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$",
-        "common_mistake": "Pelajar mendarab silang secara terbalik ($F_2 = \\frac{20 \\times 5}{100}$)."
-      }
-    }
-  },
-  {
-    "question_id": "2024_SAI_P2_Q04",
-    "metadata": {
-      "year": 2024,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 2,
-      "section": "Bahagian C",
-      "question_number": 4,
-      "topic": "Nutrisi Tumbuhan",
-      "subtopic": "Kesan Kekurangan Makronutrien",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stimulus": {
-        "type": "table",
-        "title": "Jadual 3: Pemerhatian pertumbuhan anak benih jagung dalam larutan kultur berbeza selepas 14 hari",
-        "headers": ["Larutan Kultur", "Pemerhatian Daun", "Pertumbuhan Akar"],
-        "rows": [
-          ["Larutan kultur lengkap Knop", "Daun hijau subur", "Akar banyak dan panjang"],
-          ["Larutan tanpa nitrogen", "Daun kuning dan pertumbuhan terbantut", "Akar normal"],
-          ["Larutan tanpa fosforus", "Daun hijau tua keunguan", "Pertumbuhan akar sangat lemah"]
-        ],
-        "caption": "Semua anak benih diletakkan di bawah cahaya matahari yang sama."
       },
-      "stem_text": "Jadual 3 menunjukkan hasil eksperimen kajian keperluan nutrien tumbuhan.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Apakah tujuan penggunaan larutan kultur lengkap Knop dalam eksperimen ini?",
-          "marks": 1,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Sebagai kawalan eksperimen untuk dibandingkan dengan anak benih dalam larutan kekurangan nutrien.",
-              "expression": "Kawalan eksperimen"
-            }
-          ]
+      {
+        "nombor": 16,
+        "halaman": 9,
+        "soalan": {
+          "bm": "Rajah 6 menunjukkan perwakilan piawai bagi atom natrium: $^{23}_{11}\\text{Na}$.\n\nBerapakah bilangan neutron bagi atom natrium tersebut?",
+          "en": "Diagram 6 shows the standard representation of a sodium atom: $^{23}_{11}\\text{Na}$.\n\nWhat is the number of neutrons in the sodium atom?"
         },
-        {
-          "label": "(b)",
-          "text": "Terangkan mengapa anak benih dalam larutan tanpa nitrogen mengalami daun kekuningan (klorosis).",
-          "marks": 2,
-          "marking_scheme": [
+        "rajah": {
+          "label": "Rajah 6 / Diagram 6",
+          "jenis": "perwakilan_atom",
+          "penerangan": {
+            "bm": "Simbol unsur natrium dengan nombor nukleon 23 dan nombor proton 11: $^{23}_{11}\\text{Na}$.",
+            "en": "Sodium element symbol with nucleon number 23 and proton number 11: $^{23}_{11}\\text{Na}$."
+          }
+        },
+        "pilihan": {
+          "A": "12",
+          "B": "11",
+          "C": "23",
+          "D": "34"
+        }
+      },
+      {
+        "nombor": 17,
+        "halaman": 10,
+        "soalan": {
+          "bm": "Apakah kegunaan radioisotop Amerisium-241?",
+          "en": "What is the use of the radioisotope Americium-241?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Mengesan kerosakan kelenjar tiroid",
+            "en": "Detects thyroid gland disorders"
+          },
+          "B": {
+            "bm": "Mengawal ketebalan kertas dalam industri",
+            "en": "Controls paper thickness in industry"
+          },
+          "C": {
+            "bm": "Menyiasat kadar penyerapan baja fosforus oleh tumbuhan",
+            "en": "Investigates the rate of phosphorus fertiliser absorption by plants"
+          },
+          "D": {
+            "bm": "Menentukan usia artifak purba dalam bidang arkeologi",
+            "en": "Determines the age of ancient artefacts in archaeology"
+          }
+        }
+      },
+      {
+        "nombor": 18,
+        "halaman": 10,
+        "soalan": {
+          "bm": "Rajah 7 menunjukkan sebuah basikal lumba yang diperbuat daripada sejenis aloi yang ringan dan kuat.\n\nApakah logam yang mempunyai peratus kandungan paling tinggi dalam aloi rangka basikal lumba tersebut?",
+          "en": "Diagram 7 shows a racing bicycle made of a light and strong alloy.\n\nWhich metal has the highest percentage composition in the alloy of the racing bicycle frame?"
+        },
+        "rajah": {
+          "label": "Rajah 7 / Diagram 7",
+          "jenis": "aplikasi_aloi",
+          "penerangan": {
+            "bm": "Sebuah basikal lumba berprestasi tinggi dengan rangka yang diperbuat daripada duralumin (ringan dan tahan kakisan).",
+            "en": "A high-performance racing bicycle with a frame made of duralumin (lightweight and corrosion-resistant)."
+          }
+        },
+        "pilihan": {
+          "A": { "bm": "Aluminium", "en": "Aluminium" },
+          "B": { "bm": "Kuprum", "en": "Copper" },
+          "C": { "bm": "Stanum", "en": "Tin" },
+          "D": { "bm": "Ferum", "en": "Iron" }
+        }
+      },
+      {
+        "nombor": 19,
+        "halaman": 11,
+        "soalan": {
+          "bm": "Rajah 8 menunjukkan tumbuhan bunga raya yang digunakan secara meluas dalam perubatan tradisional.\n\nApakah kegunaan tradisional daun dan bunga tumbuhan ini?",
+          "en": "Diagram 8 shows the hibiscus plant which is widely used in traditional medicine.\n\nWhat is the traditional use of the leaves and flowers of this plant?"
+        },
+        "rajah": {
+          "label": "Rajah 8 / Diagram 8",
+          "jenis": "herba_tradisional",
+          "penerangan": {
+            "bm": "Gambar sekuntum bunga raya merah (Hibiscus rosa-sinensis).",
+            "en": "Picture of a red hibiscus flower (Hibiscus rosa-sinensis)."
+          }
+        },
+        "pilihan": {
+          "A": { "bm": "Melegakan sakit kepala", "en": "Relieves headache" },
+          "B": { "bm": "Merawat penyakit jantung", "en": "Treats heart disease" },
+          "C": { "bm": "Mengurangkan paras gula darah", "en": "Lowers blood sugar level" },
+          "D": { "bm": "Merawat sakit sendi lutut", "en": "Treats knee joint pain" }
+        }
+      },
+      {
+        "nombor": 20,
+        "halaman": 11,
+        "soalan": {
+          "bm": "Antara padanan faktor luaran dan faktor dalaman yang menghasilkan radikal bebas dalam badan manusia berikut, yang manakah betul?",
+          "en": "Which of the following pairs of external factor and internal factor that produce free radicals in the human body is correct?"
+        },
+        "pilihan": {
+          "A": {
+            "Faktor luaran / External": { "bm": "Pencemaran udara", "en": "Air pollution" },
+            "Faktor dalaman / Internal": { "bm": "Metabolisme", "en": "Metabolism" }
+          },
+          "B": {
+            "Faktor luaran / External": { "bm": "Metabolisme", "en": "Metabolism" },
+            "Faktor dalaman / Internal": { "bm": "Sinaran mengion", "en": "Ionising radiation" }
+          },
+          "C": {
+            "Faktor luaran / External": { "bm": "Tekanan", "en": "Stress" },
+            "Faktor dalaman / Internal": { "bm": "Pencemaran udara", "en": "Air pollution" }
+          },
+          "D": {
+            "Faktor luaran / External": { "bm": "Keradangan", "en": "Inflammation" },
+            "Faktor dalaman / Internal": { "bm": "Asap rokok", "en": "Cigarette smoke" }
+          }
+        }
+      },
+      {
+        "nombor": 21,
+        "halaman": 12,
+        "soalan": {
+          "bm": "Rajah 9 menunjukkan graf sesaran-masa bagi gerakan suatu objek dari N ke P ke Q.\n\nApakah yang diwakili oleh kecerunan garis lurus NP?",
+          "en": "Diagram 9 shows a displacement-time graph for the motion of an object from N to P to Q.\n\nWhat is represented by the gradient of straight line NP?"
+        },
+        "rajah": {
+          "label": "Rajah 9 / Diagram 9",
+          "jenis": "graf_sesaran_masa",
+          "paksi_x": "Masa / Time (s)",
+          "paksi_y": "Sesaran / Displacement (m)",
+          "titik": [
+            [0, 0],
+            [5, 20],
+            [12, 0]
+          ],
+          "penerangan": {
+            "bm": "Garis lurus naik dari asalan N(0, 0) ke P(5, 20), kemudian turun lurus dari P ke Q(12, 0).",
+            "en": "Straight line rises from origin N(0, 0) to P(5, 20), then slopes downward from P to Q(12, 0)."
+          }
+        },
+        "pilihan": {
+          "A": { "bm": "Nyahpecutan", "en": "Deceleration" },
+          "B": { "bm": "Halaju seragam", "en": "Uniform velocity" },
+          "C": { "bm": "Halaju berkurang", "en": "Decreasing velocity" },
+          "D": { "bm": "Halaju bertambah", "en": "Increasing velocity" }
+        }
+      },
+      {
+        "nombor": 22,
+        "halaman": 12,
+        "soalan": {
+          "bm": "Rajah 10 menunjukkan seketul batu dan sehelai bulu pelepah yang dijatuhkan serentak di dalam sebuah tiub vakum.\n\nApakah pemerhatian yang berlaku?",
+          "en": "Diagram 10 shows a stone and a feather dropped simultaneously inside a vacuum tube.\n\nWhat observation takes place?"
+        },
+        "rajah": {
+          "label": "Rajah 10 / Diagram 10",
+          "jenis": "jatuh_bebas",
+          "penerangan": {
+            "bm": "Seketul batu (100 g) dan sehelai bulu pelepah (1 g) dilepaskan dari ketinggian yang sama di dalam sebuah silinder kaca yang divakumkan.",
+            "en": "A stone (100 g) and a feather (1 g) are released from the same height inside an evacuated glass cylinder."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Batu jatuh lebih lambat berbanding bulu pelepah",
+            "en": "The stone falls slower than the feather"
+          },
+          "B": {
+            "bm": "Bulu pelepah terapung di bahagian atas tiub vakum",
+            "en": "The feather floats at the top of the vacuum tube"
+          },
+          "C": {
+            "bm": "Batu sampai ke dasar bekas lebih awal daripada bulu pelepah",
+            "en": "The stone reaches the bottom of the container earlier than the feather"
+          },
+          "D": {
+            "bm": "Kedua-dua objek akan sampai ke dasar bekas pada masa yang sama",
+            "en": "Both objects will reach the bottom of the container at the same time"
+          }
+        }
+      },
+      {
+        "nombor": 23,
+        "halaman": 13,
+        "soalan": {
+          "bm": "Rajah 11 menunjukkan struktur sebuah reaktor nuklear di stesen jana kuasa tenaga nuklear.\n\nBahagian berlabel A, B, C atau D manakah yang menghasilkan tenaga haba melalui pembelahan nukleus?",
+          "en": "Diagram 11 shows the structure of a nuclear reactor in a nuclear power station.\n\nWhich labelled part A, B, C or D produces heat energy through nuclear fission?"
+        },
+        "rajah": {
+          "label": "Rajah 11 / Diagram 11",
+          "jenis": "reaktor_nuklear",
+          "penerangan": {
+            "bm": "A: Perisai konkrit (dinding kurungan), B: Rod pengawal boron, C: Rod bahan api uranium-235 di dalam teras reaktor, D: Salur penyejuk keluar.",
+            "en": "A: Concrete shield (containment wall), B: Boron control rod, C: Uranium-235 fuel rods inside the reactor core, D: Coolant outlet pipe."
+          }
+        },
+        "pilihan": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        }
+      },
+      {
+        "nombor": 24,
+        "halaman": 13,
+        "soalan": {
+          "bm": "Rajah 12 menunjukkan sekeping duit syiling diletakkan di atas kadbod yang berada di atas sebuah gelas.\n\nApakah yang berlaku kepada duit syiling apabila kadbod disentap dengan pantas secara mengufuk?",
+          "en": "Diagram 12 shows a coin placed on a piece of cardboard on top of a glass.\n\nWhat happens to the coin when the cardboard is flicked quickly horizontally?"
+        },
+        "rajah": {
+          "label": "Rajah 12 / Diagram 12",
+          "jenis": "eksperimen_inersia",
+          "penerangan": {
+            "bm": "Sekeping duit syiling diletakkan di atas kadbod licin yang menutup mulut sebiji gelas kaca.",
+            "en": "A coin is placed on top of a smooth piece of cardboard covering the mouth of a glass."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Duit syiling bergerak mengikut arah kadbod",
+            "en": "The coin moves in the direction of the cardboard"
+          },
+          "B": {
+            "bm": "Duit syiling jatuh ke dalam gelas",
+            "en": "The coin falls into the glass"
+          },
+          "C": {
+            "bm": "Duit syiling terapung di udara",
+            "en": "The coin floats in the air"
+          },
+          "D": {
+            "bm": "Duit syiling terpelanting ke luar gelas",
+            "en": "The coin is flung outside the glass"
+          }
+        }
+      },
+      {
+        "nombor": 25,
+        "halaman": 14,
+        "soalan": {
+          "bm": "Rajah 13 menunjukkan sejenis makanan bergandum (donat) yang kembang dan gebu.\n\nApakah kumpulan mikroorganisma yang digunakan dalam penghasilan makanan tersebut?",
+          "en": "Diagram 13 shows a fluffy leavened bakery food (doughnut).\n\nWhat group of microorganisms is used in the production of this food?"
+        },
+        "rajah": {
+          "label": "Rajah 13 / Diagram 13",
+          "jenis": "aplikasi_mikroorganisma",
+          "penerangan": {
+            "bm": "Seketul donat gebu yang dihasilkan menggunakan doh tepung gandum yang diuli dengan yis.",
+            "en": "A fluffy doughnut made from wheat flour dough kneaded with yeast."
+          }
+        },
+        "pilihan": {
+          "A": { "bm": "Virus", "en": "Virus" },
+          "B": { "bm": "Kulat", "en": "Fungi" },
+          "C": { "bm": "Bakteria", "en": "Bacteria" },
+          "D": { "bm": "Protozoa", "en": "Protozoa" }
+        }
+      },
+      {
+        "nombor": 26,
+        "halaman": 14,
+        "soalan": {
+          "bm": "Antara pernyataan berikut, yang manakah menerangkan faktor yang mempengaruhi keperluan kalori harian individu dengan betul?",
+          "en": "Which of the following statements correctly explains a factor affecting an individual's daily calorie requirement?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Remaja memerlukan lebih tenaga berbanding orang dewasa",
+            "en": "Teenagers need more energy compared to adults"
+          },
+          "B": {
+            "bm": "Perempuan memerlukan lebih banyak kalori berbanding lelaki pada saiz dan umur yang sama",
+            "en": "Females need more calories than males of the same size and age"
+          },
+          "C": {
+            "bm": "Pekerja pejabat memerlukan lebih kalori berbanding buruh binaan",
+            "en": "Office workers need more calories than construction labourers"
+          },
+          "D": {
+            "bm": "Individu berbadan kecil memerlukan lebih banyak tenaga berbanding individu berbadan besar",
+            "en": "Smaller-bodied individuals need more energy than larger-bodied individuals"
+          }
+        }
+      },
+      {
+        "nombor": 27,
+        "halaman": 15,
+        "soalan": {
+          "bm": "Apakah kepentingan kitar nitrogen dalam ekosistem?",
+          "en": "What is the importance of the nitrogen cycle in an ecosystem?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Meningkatkan kandungan gas rumah hijau",
+            "en": "Increases greenhouse gas content"
+          },
+          "B": {
+            "bm": "Mengurangkan bekalan oksigen di atmosfera",
+            "en": "Reduces oxygen supply in the atmosphere"
+          },
+          "C": {
+            "bm": "Menggalakkan hakisan tanah pertanian",
+            "en": "Promotes agricultural soil erosion"
+          },
+          "D": {
+            "bm": "Mengekalkan kesuburan tanah dan meningkatkan produktiviti tanaman",
+            "en": "Maintains soil fertility and increases crop productivity"
+          }
+        }
+      },
+      {
+        "nombor": 28,
+        "halaman": 15,
+        "soalan": {
+          "bm": "Antara makanan berikut, yang manakah diproses secara komersial melalui kaedah penyejukbekuan?",
+          "en": "Which of the following foods is commercially processed through the freezing method?"
+        },
+        "pilihan": {
+          "A": { "bm": "Susu segar dalam kotak", "en": "Fresh milk in carton" },
+          "B": { "bm": "Strawberi kering", "en": "Dried strawberries" },
+          "C": { "bm": "Roti putih berbungkus", "en": "Packaged white bread" },
+          "D": { "bm": "Ikan sejuk beku", "en": "Frozen fish" }
+        }
+      },
+      {
+        "nombor": 29,
+        "halaman": 16,
+        "soalan": {
+          "bm": "Antara aktiviti berikut, yang manakah menunjukkan konsep kitar naik (upcycle)?",
+          "en": "Which of the following activities demonstrates the upcycle concept?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Tong sampah logam diolah menjadi sofa ruang tamu yang bernilai tinggi",
+            "en": "Metal trash cans are transformed into a high-value living room sofa"
+          },
+          "B": {
+            "bm": "Botol kaca dihantar ke pusat pengumpulan untuk dileburkan semula",
+            "en": "Glass bottles are sent to a collection centre to be melted down"
+          },
+          "C": {
+            "bm": "Kertas surat khabar lama dibakar untuk menghasilkan tenaga elektrik",
+            "en": "Old newspapers are incinerated to generate electrical energy"
+          },
+          "D": {
+            "bm": "Tin aluminium dihancurkan menjadi jongkong aluminium terpakai",
+            "en": "Aluminium cans are crushed into scrap aluminium ingots"
+          }
+        }
+      },
+      {
+        "nombor": 30,
+        "halaman": 16,
+        "soalan": {
+          "bm": "Apakah fungsi mikroorganisma efektif (EM) dalam pengurusan alam sekitar?",
+          "en": "What is the function of effective microorganisms (EM) in environmental management?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Membunuh semua hidupan akuatik dalam sungai",
+            "en": "Kills all aquatic life in rivers"
+          },
+          "B": {
+            "bm": "Menghasilkan sisa plastik terbiodegradasi dari minyak mentah",
+            "en": "Produces biodegradable plastic waste from crude oil"
+          },
+          "C": {
+            "bm": "Merawat sumber air yang tercemar",
+            "en": "Treats contaminated water sources"
+          },
+          "D": {
+            "bm": "Meningkatkan kandungan logam berat dalam sisa domestik",
+            "en": "Increases heavy metal content in domestic waste"
+          }
+        }
+      },
+      {
+        "nombor": 31,
+        "halaman": 17,
+        "soalan": {
+          "bm": "Apakah teknologi utama yang digunakan dalam Teknologi Emisi Negatif untuk menyingkirkan karbon dioksida dari atmosfera?",
+          "en": "What is the main technology used in Negative Emissions Technology to remove carbon dioxide from the atmosphere?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Penggunaan mikroalga marin",
+            "en": "Use of marine microalgae"
+          },
+          "B": {
+            "bm": "Pembakaran bahan api fosil tanpa penapis",
+            "en": "Combustion of fossil fuels without filters"
+          },
+          "C": {
+            "bm": "Pembinaan loji penapisan petroleum baharu",
+            "en": "Construction of new petroleum refineries"
+          },
+          "D": {
+            "bm": "Penebangan hutan secara terbuka",
+            "en": "Open deforestation"
+          }
+        }
+      },
+      {
+        "nombor": 32,
+        "halaman": 17,
+        "soalan": {
+          "bm": "Rajah 14 menunjukkan seutas rantai besi yang berkarat apabila terdedah kepada udara dan air.\n\nApakah ciri bagi tindak balas kimia ini?",
+          "en": "Diagram 14 shows an iron chain that rusts when exposed to air and water.\n\nWhat is the characteristic of this chemical reaction?"
+        },
+        "rajah": {
+          "label": "Rajah 14 / Diagram 14",
+          "jenis": "tindak_balas_kimia",
+          "penerangan": {
+            "bm": "Rantai besi tua yang permukaannya diselaputi lapisan karat berwarna perang kemerahan.",
+            "en": "An old iron chain whose surface is coated with a reddish-brown rust layer."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Berlaku dengan sangat pantas serta-merta",
+            "en": "Occurs very rapidly and instantaneously"
+          },
+          "B": {
+            "bm": "Menghasilkan letupan yang kuat",
+            "en": "Produces a loud explosion"
+          },
+          "C": {
+            "bm": "Membebaskan gas hidrogen tulen",
+            "en": "Releases pure hydrogen gas"
+          },
+          "D": {
+            "bm": "Mengambil masa yang panjang untuk menjadi lengkap",
+            "en": "Takes a long time to complete"
+          }
+        }
+      },
+      {
+        "nombor": 33,
+        "halaman": 18,
+        "soalan": {
+          "bm": "Apakah kaedah yang digunakan untuk menghasilkan bahan api diesel daripada petroleum mentah?",
+          "en": "What method is used to produce diesel fuel from crude petroleum?"
+        },
+        "pilihan": {
+          "A": { "bm": "Pempolimeran", "en": "Polymerisation" },
+          "B": { "bm": "Penapaian", "en": "Fermentation" },
+          "C": { "bm": "Penghabluran", "en": "Crystallisation" },
+          "D": { "bm": "Penyulingan berperingkat", "en": "Fractional distillation" }
+        }
+      },
+      {
+        "nombor": 34,
+        "halaman": 18,
+        "soalan": {
+          "bm": "Rajah 15 menunjukkan susunan radas bagi eksperimen tindak balas antara ketulan marmar dengan asid hidroklorik cair. Jadual 1 menunjukkan masa yang diambil untuk mengumpul 30.00 cm³ gas karbon dioksida menggunakan ketulan marmar besar.\n\nApakah ramalan masa untuk mengumpul 30.00 cm³ gas apabila ketulan marmar besar digantikan dengan ketulan marmar kecil pada jisim dan kepekatan asid yang sama?",
+          "en": "Diagram 15 shows the apparatus set-up for an experiment reacting marble chips with dilute hydrochloric acid. Table 1 shows the time taken to collect 30.00 cm³ of carbon dioxide gas using large marble chips.\n\nWhat is the predicted time to collect 30.00 cm³ of gas when the large marble chips are replaced with small marble chips of the same mass and acid concentration?"
+        },
+        "rajah": {
+          "label": "Rajah 15 / Diagram 15",
+          "jenis": "radas_kadar_tindak_balas",
+          "penerangan": {
+            "bm": "Kelalang kon berisi asid hidroklorik cair dan ketulan marmar disambungkan ke buret berisi air secara telangkup di dalam besen air.",
+            "en": "A conical flask containing dilute hydrochloric acid and marble chips is connected to an inverted burette filled with water in a basin of water."
+          }
+        },
+        "jadual": {
+          "label": "Jadual 1 / Table 1",
+          "baris": [
             {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Nitrogen diperlukan untuk mensintesis klorofil dan protein tumbuhan",
-              "expression": "Sintesis klorofil"
+              "Saiz ketulan marmar / Size of marble chips": {
+                "bm": "Ketulan marmar besar",
+                "en": "Large marble chips"
+              },
+              "Masa untuk mengumpul 30.00 cm³ gas / Time taken (s)": 60
             },
             {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Kekurangan nitrogen mengurangkan penghasilan klorofil lalu menyebabkan daun menjadi kuning",
-              "expression": "Klorosis daun"
+              "Saiz ketulan marmar / Size of marble chips": {
+                "bm": "Ketulan marmar kecil",
+                "en": "Small marble chips"
+              },
+              "Masa untuk mengumpul 30.00 cm³ gas / Time taken (s)": null
             }
           ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 3,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Sebagai kumpulan kawalan bagi tujuan perbandingan",
-          "expression": "Kawalan"
         },
-        {
-          "step": 2,
-          "mark_type": "F",
-          "description": "(b) Nitrogen diperlukan untuk pembentukan klorofil dan protein",
-          "expression": "Fungsi nitrogen"
-        },
-        {
-          "step": 3,
-          "mark_type": "H",
-          "description": "(b) Tanpa nitrogen, kurang klorofil terhasil menyebabkan daun kekuningan",
-          "expression": "Huraian"
+        "pilihan": {
+          "A": "> 60 s",
+          "B": "= 60 s",
+          "C": "< 60 s",
+          "D": "0 s"
         }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Peranan larutan Knop sebagai kawalan dan fungsi nitrogen (N) untuk sintesis klorofil serta protein",
-        "common_mistake": "Pelajar sering menukar fungsi nitrogen dengan fosforus (pertumbuhan akar dan pembentukan ATP/asid nukleik)."
+      },
+      {
+        "nombor": 35,
+        "halaman": 18,
+        "soalan": {
+          "bm": "Selepas seminggu penapaian larutan glukosa bersama yis dijalankan, campuran hasil perlu menjalani proses penyulingan.\n\nMengapakah penyulingan dijalankan?",
+          "en": "After one week of fermentation of glucose solution with yeast, the resulting mixture must undergo distillation.\n\nWhy is distillation carried out?"
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Untuk mempercepatkan pembiakan yis",
+            "en": "To speed up yeast reproduction"
+          },
+          "B": {
+            "bm": "Untuk mendapatkan alkohol tulen",
+            "en": "To obtain pure alcohol"
+          },
+          "C": {
+            "bm": "Untuk menukarkan glukosa menjadi asid etanoik",
+            "en": "To convert glucose into ethanoic acid"
+          },
+          "D": {
+            "bm": "Untuk menyingkirkan gas oksigen yang terperangkap",
+            "en": "To remove trapped oxygen gas"
+          }
+        }
+      },
+      {
+        "nombor": 36,
+        "halaman": 19,
+        "soalan": {
+          "bm": "Rajah 16 menunjukkan carta alir proses pengekstrakan minyak kelapa sawit secara industri.\n\nApakah tujuan peringkat X (Penulenan)?",
+          "en": "Diagram 16 shows a flowchart of the industrial palm oil extraction process.\n\nWhat is the purpose of stage X (Purification)?"
+        },
+        "rajah": {
+          "label": "Rajah 16 / Diagram 16",
+          "jenis": "carta_alir",
+          "elemen": [
+            "Pensterilan / Sterilisation",
+            "Penanggalan / Threshing",
+            "Pencernaan / Digestion",
+            "Pengekstrakan / Extraction",
+            "Penurasan / Filtration",
+            "X"
+          ]
+        },
+        "pilihan": {
+          "A": {
+            "bm": "Untuk membunuh mikroorganisma pada tandan buah sawit",
+            "en": "To kill microorganisms on the oil palm bunches"
+          },
+          "B": {
+            "bm": "Untuk mengelakkan minyak sawit menjadi masam",
+            "en": "To prevent palm oil from turning rancid (sour)"
+          },
+          "C": {
+            "bm": "Untuk mengasingkan buah sawit daripada tandannya",
+            "en": "To separate oil palm fruits from their bunches"
+          },
+          "D": {
+            "bm": "Untuk menghancurkan sabut buah kelapa sawit",
+            "en": "To crush the mesocarp of oil palm fruits"
+          }
+        }
+      },
+      {
+        "nombor": 37,
+        "halaman": 19,
+        "soalan": {
+          "bm": "Rajah 17 menunjukkan susunan radas bagi satu sel kimia ringkas menggunakan elektrolit asid sulfurik cair.\n\nAntara pasangan elektrod berikut, yang manakah menyebabkan jarum voltmeter TIDAK terpesong?",
+          "en": "Diagram 17 shows the apparatus set-up of a simple chemical cell using dilute sulphuric acid as electrolyte.\n\nWhich of the following pairs of electrodes will cause the voltmeter needle NOT to deflect?"
+        },
+        "rajah": {
+          "label": "Rajah 17 / Diagram 17",
+          "jenis": "sel_kimia",
+          "penerangan": {
+            "bm": "Dua keping logam P dan Q dicelupkan ke dalam bikar berisi asid sulfurik cair dan disambungkan kepada sebuah voltmeter.",
+            "en": "Two metal strips P and Q are immersed in a beaker containing dilute sulphuric acid and connected to a voltmeter."
+          }
+        },
+        "pilihan": {
+          "A": {
+            "Logam P / Metal P": { "bm": "Magnesium", "en": "Magnesium" },
+            "Logam Q / Metal Q": { "bm": "Zink", "en": "Zinc" }
+          },
+          "B": {
+            "Logam P / Metal P": { "bm": "Kuprum", "en": "Copper" },
+            "Logam Q / Metal Q": { "bm": "Ferum", "en": "Iron" }
+          },
+          "C": {
+            "Logam P / Metal P": { "bm": "Zink", "en": "Zinc" },
+            "Logam Q / Metal Q": { "bm": "Plumbum", "en": "Lead" }
+          },
+          "D": {
+            "Logam P / Metal P": { "bm": "Ferum", "en": "Iron" },
+            "Logam Q / Metal Q": { "bm": "Ferum", "en": "Iron" }
+          }
+        }
+      },
+      {
+        "nombor": 38,
+        "halaman": 19,
+        "soalan": {
+          "bm": "Antara kenderaan atau mesin berikut, yang manakah beroperasi menggunakan prinsip sistem hidraulik?",
+          "en": "Which of the following vehicles or machines operates using the principle of a hydraulic system?"
+        },
+        "pilihan": {
+          "A": { "bm": "Kapal selam", "en": "Submarine" },
+          "B": { "bm": "Belon udara panas", "en": "Hot air balloon" },
+          "C": { "bm": "Lori sampah", "en": "Garbage truck" },
+          "D": { "bm": "Kapal terbang", "en": "Aeroplane" }
+        }
+      },
+      {
+        "nombor": 39,
+        "halaman": 19,
+        "soalan": {
+          "bm": "Rajah 18 menunjukkan kedudukan titik A, B, C dan D pada paksi utama sebuah kanta cembung dengan titik fokus $F$. Imej yang terbentuk oleh kanta cembung ini mempunyai ciri: Maya, Tegak dan Terbentuk di infiniti.\n\nDi manakah kedudukan objek tersebut diletakkan?",
+          "en": "Diagram 18 shows positions A, B, C and D along the principal axis of a convex lens with focal point $F$. The image formed by this convex lens has the characteristics: Virtual, Upright and Formed at infinity.\n\nWhere is the object placed?"
+        },
+        "rajah": {
+          "label": "Rajah 18 / Diagram 18",
+          "jenis": "rajah_sinar_kanta",
+          "penerangan": {
+            "bm": "Pada paksi utama kanta cembung: A terletak melebihi 2F, B terletak antara 2F dan F, C terletak tepat pada F, dan D terletak antara F dan pusat optik O.",
+            "en": "On the principal axis of a convex lens: A is beyond 2F, B is between 2F and F, C is exactly at F, and D is between F and the optical centre O."
+          }
+        },
+        "pilihan": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "D": "D"
+        }
+      },
+      {
+        "nombor": 40,
+        "halaman": 19,
+        "soalan": {
+          "bm": "Apakah dua bentuk orbit bagi satelit yang mengelilingi Bumi?",
+          "en": "What are the two shapes of orbits for satellites orbiting Earth?"
+        },
+        "pilihan": {
+          "A": { "bm": "Bulat dan segi empat", "en": "Circular and square" },
+          "B": { "bm": "Bulat dan segi tiga", "en": "Circular and triangular" },
+          "C": { "bm": "Elips dan parabola", "en": "Elliptical and parabolic" },
+          "D": { "bm": "Bujur dan elips", "en": "Oval and elliptical" }
+        }
       }
-    }
+    ]
   },
   {
-    "question_id": "2023_SAI_P1_Q02",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 1,
-      "section": "Bahagian A",
-      "question_number": 2,
-      "topic": "Genetik dan Pewarisan",
-      "subtopic": "Kacukan Monohibrid",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "MCQ",
-      "stem_text": "Dalam satu kacukan antara dua pokok kacang pea heterozigot tinggi ($Tt \\times Tt$), di mana $T$ mewakili alel dominan bagi tinggi dan $t$ mewakili alel resesif bagi kerdil, apakah nisbah fenotip anak yang dijangkakan?",
-      "media_assets": [],
-      "options": [
-        { "label": "A", "text": "$1\\text{ tinggi} : 1\\text{ kerdil}$" },
-        { "label": "B", "text": "$3\\text{ tinggi} : 1\\text{ kerdil}$" },
-        { "label": "C", "text": "$1\\text{ tinggi} : 2\\text{ kerdil}$" },
-        { "label": "D", "text": "$4\\text{ tinggi} : 0\\text{ kerdil}$" }
-      ],
-      "sub_questions": []
-    },
-    "solution": {
-      "correct_option": "B",
-      "total_marks": 1,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "K1",
-          "description": "Genotip anak daripada segiempat Punnett ialah $TT, Tt, Tt, tt$",
-          "expression": "$1\\,TT : 2\\,Tt : 1\\,tt$"
-        },
-        {
-          "step": 2,
-          "mark_type": "N1",
-          "description": "$TT$ dan $Tt$ menghasilkan fenotip tinggi ($3$), manakala $tt$ menghasilkan fenotip kerdil ($1$)",
-          "expression": "$3\\text{ tinggi} : 1\\text{ kerdil}$"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Nisbah genotip $1:2:1$ dan nisbah fenotip $3:1$ bagi kacukan dua induk heterozigot",
-        "common_mistake": "Pelajar sering keliru antara nisbah genotip ($1:2:1$) dengan nisbah fenotip ($3:1$)."
-      }
-    }
-  },
-  {
-    "question_id": "2023_SAI_P2_Q04",
-    "metadata": {
-      "year": 2023,
-      "subject": "Sains",
-      "subject_code": "1511",
-      "paper": 2,
-      "section": "Bahagian B",
-      "question_number": 4,
-      "topic": "Tenaga Nuklear",
-      "subtopic": "Pembelahan Nukleus",
-      "difficulty": "Medium",
-      "language": "ms"
-    },
-    "content": {
-      "question_type": "STRUCTURED",
-      "stem_text": "Stesen jana kuasa nuklear menghasilkan tenaga elektrik melalui proses pembelahan nukleus uranium-235 di dalam reaktor nuklear.",
-      "media_assets": [],
-      "options": [],
-      "sub_questions": [
-        {
-          "label": "(a)",
-          "text": "Terangkan bagaimana pembelahan nukleus uranium-235 berlaku di dalam reaktor.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Fakta: Satu nukleus berat (uranium-235) dibedil oleh satu neutron yang perlahan",
-              "expression": "Bedilan neutron"
+    "peperiksaan": "Peperiksaan Percubaan Sijil Pelajaran Malaysia (Pentaksiran Diagnostik Akademik SBP)",
+    "tahun": 2024,
+    "sesi": "Percubaan SBP",
+    "mata_pelajaran": "Sains",
+    "kod_kertas": "1511/2",
+    "kertas": "Kertas 2",
+    "masa": "2 jam 30 minit",
+    "pihak_berkuasa": "Sekolah Berasrama Penuh (SBP), Kementerian Pendidikan Malaysia",
+    "arahan_am": [
+      "Kertas peperiksaan ini adalah dalam dwibahasa (Bahasa Melayu dan Bahasa Inggeris).",
+      "Kertas peperiksaan ini mengandungi tiga bahagian: Bahagian A, Bahagian B dan Bahagian C.",
+      "Bahagian A: Jawab semua 4 soalan (20 markah).",
+      "Bahagian B: Jawab semua 6 soalan (38 markah).",
+      "Bahagian C: Jawab Soalan 11 (wajib) dan pilih sama ada Soalan 12 atau Soalan 13 (22 markah).",
+      "Penggunaan kalkulator saintifik yang tidak boleh diprogram adalah dibenarkan."
+    ],
+    "bahagian": [
+      {
+        "bahagian": "A",
+        "tajuk": "Soalan Kemahiran Proses Sains / Science Process Skills",
+        "markah": 20,
+        "arahan": "Jawab semua soalan dalam bahagian ini. / Answer all questions in this section.",
+        "bilangan_soalan": 4,
+        "soalan_wajib_dijawab": 4,
+        "soalan": [
+          {
+            "nombor": 1,
+            "halaman": 2,
+            "markah": 5,
+            "konteks": {
+              "bm": "Rajah 1.1 menunjukkan susunan radas eksperimen untuk mengkaji ketahanan terhadap lekukan bagi bongkah keluli dan bongkah besi apabila pemberat 1 kg dijatuhkan ke atas bola keluli dari ketinggian 50 cm.",
+              "en": "Diagram 1.1 shows the apparatus set-up of an experiment to study the resistance to denting of a steel block and an iron block when a 1 kg weight is dropped onto a steel ball from a height of 50 cm."
             },
-            {
-              "step": 2,
-              "mark_type": "H",
-              "description": "Huraian: Nukleus tersebut pecah kepada dua nukleus baharu yang lebih ringan sambil membebaskan tenaga haba dan neutron baharu",
-              "expression": "Pembebasan tenaga"
-            }
-          ]
-        },
-        {
-          "label": "(b)",
-          "text": "Nyatakan fungsi rod pengawal boron dan perisai konkrit tebal dalam reaktor nuklear.",
-          "marks": 2,
-          "marking_scheme": [
-            {
-              "step": 1,
-              "mark_type": "F",
-              "description": "Rod pengawal boron: Menyerap neutron berlebihan untuk mengawal kadar tindak balas berantai",
-              "expression": "Kawalan neutron"
+            "rajah": {
+              "label": "Rajah 1.1 / Diagram 1.1",
+              "jenis": "eksperimen_aloi",
+              "penerangan": {
+                "bm": "Pemberat 1 kg digantung pada kaki retort pada ketinggian 50 cm di atas sebiji bola keluli yang dilekatkan dengan pita selofan pada bongkah logam (keluli / besi).",
+                "en": "A 1 kg weight is suspended on a retort stand at a height of 50 cm above a steel ball taped with cellophane tape onto a metal block (steel / iron)."
+              }
             },
-            {
-              "step": 2,
-              "mark_type": "F",
-              "description": "Perisai konkrit: Menghalang kebocoran sinaran radioaktif berbahaya ke persekitaran",
-              "expression": "Penghadang sinaran"
-            }
-          ]
-        }
-      ]
-    },
-    "solution": {
-      "correct_option": null,
-      "total_marks": 4,
-      "marking_scheme": [
-        {
-          "step": 1,
-          "mark_type": "F",
-          "description": "(a) Nukleus uranium-235 dibedil oleh neutron",
-          "expression": "1 markah"
-        },
-        {
-          "step": 2,
-          "mark_type": "H",
-          "description": "(a) Membelah menjadi dua nukleus lebih ringan dan membebaskan tenaga haba yang besar",
-          "expression": "1 markah"
-        },
-        {
-          "step": 3,
-          "mark_type": "F",
-          "description": "(b) Rod pengawal boron menyerap neutron berlebihan untuk mengawal tindak balas",
-          "expression": "1 markah"
-        },
-        {
-          "step": 4,
-          "mark_type": "F",
-          "description": "(b) Perisai konkrit menyekat sinaran radioaktif daripada terlepas keluar",
-          "expression": "1 markah"
-        }
-      ],
-      "ai_hint_context": {
-        "key_concept": "Pembelahan nukleus oleh neutron serta peranan komponen reaktor (rod pengawal dan perisai konkrit)",
-        "common_mistake": "Pelajar tertukar fungsi rod pengawal (menyerap neutron) dengan moderator grafit (memperlahankan neutron)."
+            "jadual": {
+              "label": "Jadual 1 / Table 1",
+              "baris": [
+                {
+                  "Jenis bongkah / Type of block": { "bm": "Keluli", "en": "Steel" },
+                  "Diameter lekuk / Diameter of dent (mm)": 1
+                },
+                {
+                  "Jenis bongkah / Type of block": { "bm": "Besi", "en": "Iron" },
+                  "Diameter lekuk / Diameter of dent (mm)": 3
+                }
+              ]
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu pemerhatian berdasarkan Jadual 1.",
+                  "en": "State one observation based on Table 1."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan tujuan eksperimen ini.",
+                  "en": "State the aim of this experiment."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu faktor yang ditetapkan dalam eksperimen ini.",
+                  "en": "State one fixed factor in this experiment."
+                }
+              },
+              {
+                "subnombor": "(d)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan definisi secara operasi bagi aloi dalam eksperimen ini.",
+                  "en": "State the operational definition of an alloy in this experiment."
+                }
+              },
+              {
+                "subnombor": "(e)",
+                "markah": 1,
+                "rajah": {
+                  "label": "Rajah 1.2 / Diagram 1.2",
+                  "jenis": "landasan_kereta_api",
+                  "penerangan": {
+                    "bm": "Landasan kereta api yang diperbuat daripada keluli.",
+                    "en": "A railway track made of steel."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 1.2 menunjukkan landasan kereta api. Mengapakah keluli digunakan untuk membina landasan kereta api?",
+                  "en": "Diagram 1.2 shows a railway track. Why is steel used to build railway tracks?"
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 2,
+            "halaman": 4,
+            "markah": 5,
+            "konteks": {
+              "bm": "Rajah 2.1 menunjukkan pita detik yang terhasil daripada gerakan satu troli menuruni landasan condong. Setiap keratan pita detik mempunyai 5 detik.",
+              "en": "Diagram 2.1 shows a ticker tape produced by the motion of a trolley moving down an inclined runway. Each strip of ticker tape consists of 5 ticks."
+            },
+            "rajah": {
+              "label": "Rajah 2.1 / Diagram 2.1",
+              "jenis": "pita_detik",
+              "penerangan": {
+                "bm": "Satu jalur pita detik sepanjang 5 detik dengan jarak antara titik semakin bertambah (jumlah panjang jalur ke-5 berukuran 8.3 cm ± 0.1 cm).",
+                "en": "A 5-tick ticker tape strip with increasing spacing between dots (the total length of the 5-tick strip measures 8.3 cm ± 0.1 cm)."
+              }
+            },
+            "jadual": {
+              "label": "Jadual 2 / Table 2",
+              "baris": [
+                {
+                  "Keratan pita detik / Strip": "1",
+                  "Panjang keratan / Length (cm)": 2
+                },
+                {
+                  "Keratan pita detik / Strip": "2",
+                  "Panjang keratan / Length (cm)": 4
+                },
+                {
+                  "Keratan pita detik / Strip": "3",
+                  "Panjang keratan / Length (cm)": 6
+                },
+                {
+                  "Keratan pita detik / Strip": "4",
+                  "Panjang keratan / Length (cm)": 8
+                },
+                {
+                  "Keratan pita detik / Strip": "5",
+                  "Panjang keratan / Length (cm)": 10
+                }
+              ]
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan hubungan antara panjang pita detik dengan masa.",
+                  "en": "State the relationship between the length of the ticker tape and time."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Ukur dan catatkan panjang bagi 5 detik pada pita detik dalam Rajah 2.1.",
+                  "en": "Measure and record the length of 5 ticks on the ticker tape in Diagram 2.1."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Berdasarkan data dalam Jadual 2, nyatakan ciri-ciri lukisan histogram pita detik yang betul.",
+                  "en": "Based on the data in Table 2, state the correct features for drawing the ticker tape histogram."
+                }
+              },
+              {
+                "subnombor": "(d)",
+                "markah": 1,
+                "rajah": {
+                  "label": "Rajah 2.2 / Diagram 2.2",
+                  "jenis": "histogram_pita_detik",
+                  "penerangan": {
+                    "bm": "Carta pita detik kedua menunjukkan ketinggian setiap keratan lebih pendek berbanding Jadual 2 (sekitar 0.7 cm, 1.5 cm, 2.2 cm, 3.0 cm, 4.0 cm).",
+                    "en": "The second ticker tape chart shows shorter strip heights compared to Table 2 (approximately 0.7 cm, 1.5 cm, 2.2 cm, 3.0 cm, 4.0 cm)."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 2.2 menunjukkan carta pita detik apabila eksperimen diulang menggunakan landasan yang berbeza. Terangkan mengapa ketinggian pita detik lebih rendah dalam Rajah 2.2.",
+                  "en": "Diagram 2.2 shows the ticker tape chart when the experiment is repeated using a different runway. Explain why the heights of the ticker tape strips are lower in Diagram 2.2."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 3,
+            "halaman": 6,
+            "markah": 5,
+            "konteks": {
+              "bm": "Rajah 3.1(a) menunjukkan susunan radas bagi kekonduksian elektrik pepejal plumbum(II) bromida manakala Rajah 3.1(b) menunjukkan susunan radas apabila serbuk plumbum(II) bromida dipanaskan sehingga lebur.",
+              "en": "Diagram 3.1(a) shows the apparatus set-up for electrical conductivity of solid lead(II) bromide while Diagram 3.1(b) shows the set-up when lead(II) bromide powder is heated until molten."
+            },
+            "rajah": {
+              "label": "Rajah 3.1 / Diagram 3.1",
+              "jenis": "elektrolisis_pbbr2",
+              "penerangan": {
+                "bm": "Rajah 3.1(a): Elektrod karbon dalam serbuk pepejal plumbum(II) bromida — mentol tidak menyala. Rajah 3.1(b): Mangkuk pijar dipanaskan dengan penunu Bunsen sehingga plumbum(II) bromida melebur — mentol menyala.",
+                "en": "Diagram 3.1(a): Carbon electrodes in solid lead(II) bromide powder — bulb does not light up. Diagram 3.1(b): Crucible heated with a Bunsen burner until lead(II) bromide melts — bulb lights up."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan pemboleh ubah yang dimanipulasikan dalam eksperimen ini.",
+                  "en": "State the manipulated variable in this experiment."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan satu inferens bagi pemerhatian pada mentol dalam Rajah 3.1(b).",
+                      "en": "State one inference for the observation on the bulb in Diagram 3.1(b)."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Ramalkan pemerhatian yang berlaku pada anod dalam Rajah 3.1(b).",
+                      "en": "Predict the observation at the anode in Diagram 3.1(b)."
+                    }
+                  },
+                  {
+                    "subnombor": "(iii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan satu langkah berjaga-jaga yang perlu diambil oleh guru semasa mengendalikan eksperimen dalam Rajah 3.1(b).",
+                      "en": "State one precaution that should be taken by the teacher while conducting the experiment in Diagram 3.1(b)."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 1,
+                "rajah": {
+                  "label": "Rajah 3.2 / Diagram 3.2",
+                  "jenis": "pengelasan_bahan",
+                  "penerangan": {
+                    "bm": "Dua bahan yang diberi: Ubat gegat (naftalena) dan Air garam.",
+                    "en": "Two given substances: Mothballs (naphthalene) and Salt water."
+                  }
+                },
+                "soalan": {
+                  "bm": "Kelaskan bahan dalam Rajah 3.2 (ubat gegat dan air garam) kepada elektrolit dan bukan elektrolit.",
+                  "en": "Classify the substances in Diagram 3.2 (mothballs and salt water) into electrolyte and non-electrolyte."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 4,
+            "halaman": 8,
+            "markah": 5,
+            "konteks": {
+              "bm": "Rajah 4 menunjukkan susunan radas eksperimen untuk mengkaji pembentukan imej oleh kanta cembung yang mempunyai panjang fokus $f = 10\\text{ cm}$.",
+              "en": "Diagram 4 shows the apparatus set-up of an experiment to study image formation by a convex lens with focal length $f = 10\\text{ cm}$."
+            },
+            "rajah": {
+              "label": "Rajah 4 / Diagram 4",
+              "jenis": "eksperimen_kanta",
+              "penerangan": {
+                "bm": "Lilin diletakkan di hadapan kanta cembung pada jarak objek $u$ tertentu dan imej tajam ditangkap pada skrin putih (kecuali apabila $u < f$).",
+                "en": "A candle is placed in front of a convex lens at various object distances $u$ and a sharp image is captured on a white screen (except when $u < f$)."
+              }
+            },
+            "jadual": {
+              "label": "Jadual 4 / Table 4",
+              "baris": [
+                {
+                  "Jarak objek / Object distance (cm)": 25,
+                  "Jarak imej / Image distance (cm)": 15,
+                  "Saiz imej / Size of image": { "bm": "Dikecilkan", "en": "Diminished" }
+                },
+                {
+                  "Jarak objek / Object distance (cm)": 20,
+                  "Jarak imej / Image distance (cm)": 20,
+                  "Saiz imej / Size of image": { "bm": "Sama saiz", "en": "Same size" }
+                },
+                {
+                  "Jarak objek / Object distance (cm)": 5,
+                  "Jarak imej / Image distance (cm)": 10,
+                  "Saiz imej / Size of image": { "bm": "Dibesarkan", "en": "Magnified" }
+                }
+              ]
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan pemboleh ubah yang dimanipulasikan dalam eksperimen ini.",
+                  "en": "State the manipulated variable in this experiment."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 3,
+                "rajah": {
+                  "label": "Rajah Sinar / Ray Diagram",
+                  "jenis": "lukisan_sinar_kanta",
+                  "penerangan": {
+                    "bm": "Objek tegak diletakkan pada jarak $u = 25\\text{ cm}$ (melebihi $2F$, di mana $f = 10\\text{ cm}$) di sebelah kiri kanta cembung.",
+                    "en": "An upright object is placed at distance $u = 25\\text{ cm}$ (beyond $2F$, where $f = 10\\text{ cm}$) to the left of a convex lens."
+                  }
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Terangkan bagaimana anda melengkapkan rajah sinar untuk menentukan kedudukan dan sifat imej apabila objek berada melebihi $2F$ ($u = 25\\text{ cm}$).",
+                      "en": "Describe how you complete the ray diagram to determine the position and nature of the image when the object is beyond $2F$ ($u = 25\\text{ cm}$)."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan satu ciri imej yang terbentuk di (b)(i).",
+                      "en": "State one characteristic of the image formed in (b)(i)."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Buktikan bahawa kanta cembung bertindak sebagai kanta pembesar apabila jarak objek kurang daripada panjang fokus ($u < 10\\text{ cm}$) berdasarkan Jadual 4.",
+                  "en": "Prove that a convex lens acts as a magnifying glass when the object distance is less than the focal length ($u < 10\\text{ cm}$) based on Table 4."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "B",
+        "tajuk": "Soalan Struktur / Structured Questions",
+        "markah": 38,
+        "arahan": "Jawab semua soalan dalam bahagian ini. / Answer all questions in this section.",
+        "bilangan_soalan": 6,
+        "soalan_wajib_dijawab": 6,
+        "soalan": [
+          {
+            "nombor": 5,
+            "halaman": 10,
+            "markah": 6,
+            "konteks": {
+              "bm": "Rajah 5.1 menunjukkan peringkat-peringkat pembahagian sel (K, L, M dan N) yang tidak mengikut urutan yang betul.",
+              "en": "Diagram 5.1 shows stages of cell division (K, L, M and N) which are not in the correct sequence."
+            },
+            "rajah": {
+              "label": "Rajah 5.1 / Diagram 5.1",
+              "jenis": "peringkat_mitosis",
+              "penerangan": {
+                "bm": "K: Sitokinesis menghasilkan dua sel anak dengan 4 kromosom tunggal setiap satu; L: Kromatid berpisah dan bergerak ke kutub bertentangan; M: Membran nukleus menghilang, kromosom berganda kelihatan berpasangan secara rawak; N: Kromosom tersusun pada satah khatulistiwa sel.",
+                "en": "K: Cytokinesis forming two daughter cells each with 4 single chromosomes; L: Chromatids separate and move to opposite poles; M: Nuclear membrane disintegrates, duplicated chromosomes condense randomly; N: Chromosomes align along the equatorial plane."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Namakan jenis pembahagian sel yang ditunjukkan dalam Rajah 5.1.",
+                      "en": "Name the type of cell division shown in Diagram 5.1."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Susun peringkat K, L, M dan N mengikut urutan yang betul.",
+                      "en": "Arrange stages K, L, M and N in the correct sequence."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "rajah": {
+                  "label": "Rajah 5.2 / Diagram 5.2",
+                  "jenis": "carta_palang_hasil_durian",
+                  "data": [
+                    ["Tahun / Year", 2020, 2021, 2022, 2023],
+                    ["Hasil (tan) / Yield (tonnes)", 10, 21, 45, 7]
+                  ],
+                  "penerangan": {
+                    "bm": "Seorang petani menanam kesemua pokok duriannya menggunakan anak benih klon yang seiras secara genetik. Pada tahun 2023, hasil tuaian jatuh mendadak akibat serangan penyakit baharu.",
+                    "en": "A farmer planted all his durian trees using genetically identical cloned seedlings. In 2023, the harvest yield dropped drastically due to a new disease outbreak."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 5.2 menunjukkan hasil pengeluaran buah durian dari tahun 2020 hingga 2023 menggunakan anak benih klon. Terangkan mengapa hasil durian merosot teruk pada tahun 2023.",
+                  "en": "Diagram 5.2 shows the durian yield from 2020 to 2023 using cloned seedlings. Explain why the durian yield dropped sharply in 2023."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Kemajuan penyelidikan genetik membolehkan penyakit kanser dirawat pada peringkat awal. Nyatakan satu teknik penyelidikan genetik dan terangkan bagaimana teknik itu merawat penyakit genetik/kanser.",
+                  "en": "Advances in genetic research allow cancer to be treated at an early stage. State one genetic research technique and explain how it treats genetic diseases/cancer."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 6,
+            "halaman": 12,
+            "markah": 6,
+            "konteks": {
+              "bm": "Rajah 6.1 menunjukkan sebuah kerusi rawatan gigi yang menggunakan bendalir minyak dalam sistem tertutup untuk menaikkan dan menurunkan pesakit.",
+              "en": "Diagram 6.1 shows a dental treatment chair that uses oil fluid in a closed system to raise and lower the patient."
+            },
+            "rajah": {
+              "label": "Rajah 6.1 / Diagram 6.1",
+              "jenis": "sistem_hidraulik",
+              "penerangan": {
+                "bm": "Kerusi rawatan gigi hidraulik dengan tuas kaki yang menekan omboh kecil berisi minyak hidraulik bagi mengangkat kerusi pesakit.",
+                "en": "Hydraulic dental chair with a foot pedal compressing a small piston filled with hydraulic oil to lift the patient chair."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Namakan prinsip sains yang digunakan oleh kerusi rawatan gigi dalam Rajah 6.1.",
+                  "en": "Name the scientific principle applied by the dental chair in Diagram 6.1."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Apakah yang dimaksudkan dengan sistem tertutup?",
+                  "en": "What is meant by a closed system?"
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Adakah kerusi rawatan gigi itu masih boleh berfungsi jika minyak hidraulik digantikan dengan air? Terangkan jawapan anda.",
+                  "en": "Can the dental chair still function if the hydraulic oil is replaced with water? Explain your answer."
+                }
+              },
+              {
+                "subnombor": "(d)",
+                "markah": 3,
+                "rajah": {
+                  "label": "Rajah 6.2 / Diagram 6.2",
+                  "jenis": "jek_hidraulik",
+                  "penerangan": {
+                    "bm": "Sebuah jek hidraulik mempunyai silinder A beromboh luas permukaan kecil dan silinder B beromboh luas permukaan besar yang disambungkan oleh paip tertutup berisi minyak.",
+                    "en": "A hydraulic jack has cylinder A with a small piston surface area and cylinder B with a large piston surface area connected by a closed pipe filled with oil."
+                  }
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Banding dan bezakan antara silinder A dan silinder B dalam Rajah 6.2.",
+                      "en": "Compare and contrast cylinder A and cylinder B in Diagram 6.2."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Huraikan arah pemindahan tekanan oleh anak panah dalam Rajah 6.2 apabila daya dikenakan pada omboh silinder A.",
+                      "en": "Describe the direction of pressure transmission arrows in Diagram 6.2 when a force is applied to piston cylinder A."
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 7,
+            "halaman": 14,
+            "markah": 6,
+            "konteks": {
+              "bm": "Rajah 7.1 menunjukkan seorang penyelamat sedang memberikan bantuan kecemasan Resusitasi Kardiopulmonari (CPR) kepada seorang mangsa.",
+              "en": "Diagram 7.1 shows a rescuer performing Cardiopulmonary Resuscitation (CPR) emergency aid on a victim."
+            },
+            "rajah": {
+              "label": "Rajah 7.1 / Diagram 7.1",
+              "jenis": "prosedur_cpr",
+              "penerangan": {
+                "bm": "Penyelamat meletakkan kedua-dua tapak tangan secara bertindih di tengah-tengah dada mangsa dengan lengan lurus ke bawah untuk melakukan tekanan dada.",
+                "en": "Rescuer places both hands overlapping at the centre of the victim's chest with straight arms pressing downward to perform chest compressions."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 3,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan satu keadaan individu yang memerlukan bantuan CPR.",
+                      "en": "State one condition of an individual who requires CPR."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Nyatakan langkah CPR yang ditunjukkan dalam Rajah 7.1 dan terangkan kepentingannya kepada mangsa.",
+                      "en": "State the CPR step shown in Diagram 7.1 and explain its importance to the victim."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "rajah": {
+                  "label": "Rajah 7.2 / Diagram 7.2",
+                  "jenis": "carta_palang_tercekik",
+                  "data": [
+                    ["Kumpulan umur / Age group", "40–49", "50–59", "60–69", "70–79", "80–89"],
+                    ["Kematian tercekik / Choking deaths", 20, 28, 58, 64, 74]
+                  ]
+                },
+                "soalan": {
+                  "bm": "Rajah 7.2 menunjukkan data kes kematian akibat tercekik mengikut kumpulan umur. Kumpulan umur manakah yang paling berisiko mengalami kematian akibat tercekik dan berikan sebabnya?",
+                  "en": "Diagram 7.2 shows data on choking deaths by age group. Which age group is at the highest risk of choking deaths and give a reason?"
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Cadangkan satu cara ibu bapa boleh mencegah kejadian tercekik alat permainan dalam kalangan anak kecil.",
+                  "en": "Suggest one way parents can prevent toy choking incidents among young children."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 8,
+            "halaman": 16,
+            "markah": 6,
+            "konteks": {
+              "bm": "Rajah 8 menunjukkan susunan radas bagi proses penghasilan etanol menggunakan larutan glukosa dan yis yang disambungkan ke air kapur.",
+              "en": "Diagram 8 shows the apparatus set-up for producing ethanol using glucose solution and yeast connected to limewater."
+            },
+            "rajah": {
+              "label": "Rajah 8 / Diagram 8",
+              "jenis": "radas_penapaian",
+              "penerangan": {
+                "bm": "Kelalang kon tertutup mengandungi larutan glukosa dan yis disambungkan melalui salur penghantar ke dalam tabung uji berisi air kapur.",
+                "en": "A stoppered conical flask containing glucose solution and yeast is connected via a delivery tube into a test tube containing limewater."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Namakan proses yang berlaku dalam Rajah 8.",
+                      "en": "Name the process that takes place in Diagram 8."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Cadangkan satu bahan lain yang boleh menggantikan larutan glukosa dalam eksperimen ini.",
+                      "en": "Suggest one other substance that can replace glucose solution in this experiment."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "arahan_pecahan": {
+                  "bm": "Nyatakan satu kesan pengambilan alkohol secara berlebihan terhadap organ berikut:",
+                  "en": "State one effect of excessive alcohol consumption on each of the following organs:"
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": { "bm": "Otak", "en": "Brain" }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": { "bm": "Hati", "en": "Liver" }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 2,
+                "jadual": {
+                  "label": "Jadual 8 / Table 8",
+                  "baris": [
+                    {
+                      "Produk / Product": { "bm": "Pensanitasi tangan", "en": "Hand sanitiser" },
+                      "Peratus alkohol / Alcohol (%)": "60 – 80%"
+                    },
+                    {
+                      "Produk / Product": { "bm": "Ubat batuk", "en": "Cough syrup" },
+                      "Peratus alkohol / Alcohol (%)": "10 – 40%"
+                    },
+                    {
+                      "Produk / Product": { "bm": "Ubat kumur", "en": "Mouthwash" },
+                      "Peratus alkohol / Alcohol (%)": "10 – 30%"
+                    },
+                    {
+                      "Produk / Product": { "bm": "Antiseptik", "en": "Antiseptic" },
+                      "Peratus alkohol / Alcohol (%)": "70%"
+                    }
+                  ]
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Berdasarkan Jadual 8, apakah fungsi alkohol dalam bidang perubatan dan kesihatan?",
+                      "en": "Based on Table 8, what is the function of alcohol in medicine and healthcare?"
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Wajarkan mengapa antiseptik dan pensanitasi tangan mempunyai kepekatan alkohol yang paling tinggi berbanding ubat batuk dan ubat kumur.",
+                      "en": "Justify why antiseptics and hand sanitisers have the highest alcohol concentration compared to cough syrup and mouthwash."
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nombor": 9,
+            "halaman": 18,
+            "markah": 7,
+            "konteks": {
+              "bm": "Rajah 9.1 menunjukkan dua jenis radas makmal/kelengkapan: silinder penyukat (kaca) dan lesung serta alu (seramik).",
+              "en": "Diagram 9.1 shows two items: a measuring cylinder (glass) and a mortar and pestle (ceramic)."
+            },
+            "rajah": {
+              "label": "Rajah 9.1 / Diagram 9.1",
+              "jenis": "kaca_dan_seramik",
+              "penerangan": {
+                "bm": "Sebatang silinder penyukat yang diperbuat daripada kaca jernih dan satu set lesung serta alu yang diperbuat daripada bahan seramik.",
+                "en": "A measuring cylinder made of transparent glass and a mortar and pestle set made of ceramic."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu ciri seramik yang menjadikannya sesuai untuk dijadikan lesung dan alu.",
+                  "en": "State one characteristic of ceramic that makes it suitable to be made into a mortar and pestle."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu kelebihan kaca berbanding seramik dalam pembuatan radas seperti silinder penyukat.",
+                  "en": "State one advantage of glass over ceramic in making apparatus such as a measuring cylinder."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 2,
+                "rajah": {
+                  "label": "Rajah 9.2 / Diagram 9.2",
+                  "jenis": "pilihan_cawan",
+                  "penerangan": {
+                    "bm": "Cawan kaca (kiri) dan Cawan seramik (kanan) tanpa pemegang bagi menghidangkan air kopi panas.",
+                    "en": "A glass cup (left) and a ceramic cup (right) without handles for serving hot coffee."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 9.2 menunjukkan cawan kaca dan cawan seramik. Cawan manakah lebih sesuai untuk menghidangkan minuman panas dan berikan alasannya.",
+                  "en": "Diagram 9.2 shows a glass cup and a ceramic cup. Which cup is more suitable for serving hot drinks and give a reason."
+                }
+              },
+              {
+                "subnombor": "(d)",
+                "markah": 3,
+                "rajah": {
+                  "label": "Rajah 9.3 / Diagram 9.3",
+                  "jenis": "model_aloi",
+                  "penerangan": {
+                    "bm": "Bahan disediakan: 10 biji bola ping pong, 2 biji guli bersaiz lebih kecil, dan penutup kotak segi empat.",
+                    "en": "Materials provided: 10 table tennis balls, 2 smaller-sized marbles, and a rectangular box lid."
+                  }
+                },
+                "soalan": {
+                  "bm": "Anda dibekalkan dengan bahan dalam Rajah 9.3 untuk membina satu model aloi loyang. Huraikan lakaran susunan bahan tersebut dan terangkan fungsi bola ping pong sekiranya aloi yang dimodelkan itu ialah loyang.",
+                  "en": "You are given the materials in Diagram 9.3 to construct a model of brass alloy. Describe your labelled sketch of the arrangement and explain the function of the table tennis balls if the modelled alloy is brass."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 10,
+            "halaman": 20,
+            "markah": 7,
+            "konteks": {
+              "bm": "Rajah 10.1 menunjukkan seorang remaja perempuan yang enggan makan kerana bimbang berat badannya bertambah.",
+              "en": "Diagram 10.1 shows a teenage girl who refuses to eat because she is worried about gaining weight."
+            },
+            "rajah": {
+              "label": "Rajah 10.1 / Diagram 10.1",
+              "jenis": "isu_pemakanan",
+              "penerangan": {
+                "bm": "Seorang remaja perempuan menolak sepinggan makanan di hadapannya walaupun bertubuh sangat kurus.",
+                "en": "A teenage girl refuses a plate of food in front of her despite looking extremely thin."
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Namakan masalah kesihatan yang dialami oleh remaja dalam Rajah 10.1.",
+                      "en": "Name the health problem suffered by the teenager in Diagram 10.1."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan satu kesan terhadap kesihatan individu yang mengalami masalah di (a)(i).",
+                      "en": "State one health effect on an individual suffering from the problem in (a)(i)."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Wajarkan amalan konsep Pinggan Sihat Malaysia (Suku-Suku Separuh) dalam pemakanan harian remaja.",
+                  "en": "Justify the practice of the Malaysia Healthy Plate concept (Quarter-Quarter-Half) in a teenager's daily diet."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 3,
+                "rajah": {
+                  "label": "Rajah 10.2 / Diagram 10.2",
+                  "jenis": "menara_tanaman_vertikal",
+                  "penerangan": {
+                    "bm": "Sistem penanaman menggunakan botol plastik / tiub vertikal bertingkat dengan lubang sisi untuk tumbuhan, air dan baja dimasukkan dari bahagian atas, dan takungan sisa air di bahagian bawah.",
+                    "en": "A planting system using stacked vertical tubes/bottles with side holes for plants, water and fertiliser fed from the top, and a water collection reservoir at the bottom."
+                  }
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Rajah 10.2 menunjukkan satu inovasi menara penanaman tiub vertikal. Terangkan bagaimana sistem ini berfungsi untuk membekalkan air dan nutrien kepada tanaman.",
+                      "en": "Diagram 10.2 shows a vertical tube planting tower innovation. Explain how this system works to supply water and nutrients to crops."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan satu kelebihan teknologi penanaman dalam Rajah 10.2.",
+                      "en": "State one advantage of the planting technology in Diagram 10.2."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "bahagian": "C",
+        "tajuk": "Soalan Mengeksperimen & Esei / Experimentation & Essay Questions",
+        "markah": 22,
+        "arahan": "Jawab Soalan 11 (wajib) dan sama ada Soalan 12 atau Soalan 13. / Answer Question 11 (compulsory) and either Question 12 or Question 13.",
+        "bilangan_soalan": 3,
+        "soalan_wajib_dijawab": 2,
+        "soalan": [
+          {
+            "nombor": 11,
+            "halaman": 22,
+            "markah": 10,
+            "konteks": {
+              "bm": "Rajah 11 menunjukkan seorang budak lelaki sedang membasuh pinggan. Dia mendapati bahawa: \"Semakin pekat cecair pencuci pinggan yang digunakan, semakin senang kotoran minyak ini dibersihkan.\"\n\nAnda dibekalkan dengan bahan-bahan berikut: Larutan natrium tiosulfat 0.20 mol dm⁻³, larutan natrium tiosulfat 0.04 mol dm⁻³, dan asid sulfurik 1 mol dm⁻³. Rancang satu eksperimen makmal untuk mengkaji situasi tersebut.",
+              "en": "Diagram 11 shows a boy washing dishes. He observed that: \"The more concentrated the dishwashing liquid used, the easier it is to clean the oil stains.\"\n\nYou are provided with the following materials: 0.20 mol dm⁻³ sodium thiosulphate solution, 0.04 mol dm⁻³ sodium thiosulphate solution, and 1 mol dm⁻³ sulphuric acid. Plan a laboratory experiment to investigate the situation."
+            },
+            "rajah": {
+              "label": "Rajah 11 / Diagram 11",
+              "jenis": "situasi_kadar_tindak_balas",
+              "penerangan": {
+                "bm": "Seorang budak lelaki mencuci pinggan berminyak dengan dialog: 'Lebih pekat cecair pencuci pinggan ini, lebih senang kotoran minyak dibersihkan.'",
+                "en": "A boy washing oily dishes saying: 'The more concentrated this dishwashing liquid, the easier it is to clean the oil stains.'"
+              }
+            },
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu pernyataan masalah bagi eksperimen ini.",
+                  "en": "State one problem statement for this experiment."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan satu hipotesis bagi eksperimen ini.",
+                  "en": "State one hypothesis for this experiment."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 3,
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan pemboleh ubah bergerak balas.",
+                      "en": "State the responding variable."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan pemboleh ubah dimanipulasikan.",
+                      "en": "State the manipulated variable."
+                    }
+                  },
+                  {
+                    "subnombor": "(iii)",
+                    "markah": 1,
+                    "soalan": {
+                      "bm": "Nyatakan cara mengawal satu pemboleh ubah dimalarkan.",
+                      "en": "State how to control one constant variable."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(d)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Senaraikan semua bahan dan radas yang diperlukan untuk menjalankan eksperimen ini.",
+                  "en": "List all the materials and apparatus required to carry out this experiment."
+                }
+              },
+              {
+                "subnombor": "(e)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Huraikan susunan radas berlabel bagi eksperimen ini (termasuk kelalang kon, kertas putih bertanda 'X', kepekatan larutan dan asid sulfurik).",
+                  "en": "Describe the labelled apparatus set-up for this experiment (including conical flask, white paper marked 'X', solution concentrations and sulphuric acid)."
+                }
+              },
+              {
+                "subnombor": "(f)",
+                "markah": 1,
+                "soalan": {
+                  "bm": "Nyatakan jangkaan pemerhatian yang diperoleh apabila kedua-dua kepekatan larutan natrium tiosulfat diuji.",
+                  "en": "State the expected observation obtained when both concentrations of sodium thiosulphate solution are tested."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 12,
+            "halaman": 25,
+            "markah": 12,
+            "catatan": "SOALAN PILIHAN (Bahagian C): Jawab sama ada Soalan 12 atau Soalan 13.",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 2,
+                "soalan": {
+                  "bm": "Nyatakan satu contoh peralatan perlindungan diri (PPE) di dalam makmal Sains dan terangkan fungsinya.",
+                  "en": "State one example of personal protective equipment (PPE) in a Science laboratory and explain its function."
+                }
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 2,
+                "rajah": {
+                  "label": "Rajah 12.1 / Diagram 12.1",
+                  "jenis": "pelupusan_sisa_makmal",
+                  "penerangan": {
+                    "bm": "Tiga bahan cecair: Jus lemon, Air suling, dan Sabun pencuci tangan.",
+                    "en": "Three liquid substances: Lemon juice, Distilled water, and Hand soap."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 12.1 menunjukkan tiga jenis bahan yang boleh dibuang terus ke dalam singki makmal. Terangkan sifat-sifat bahan yang membolehkannya dibuang terus ke dalam singki.",
+                  "en": "Diagram 12.1 shows three substances that can be poured directly into the laboratory sink. Explain the properties of substances that allow them to be disposed of directly into the sink."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "rajah": {
+                  "label": "Rajah 12.2 / Diagram 12.2",
+                  "jenis": "alat_pemadam_kebakaran",
+                  "penerangan": {
+                    "bm": "K: Alat pemadam kebakaran jenis Air (berlabel warna merah); L: Alat pemadam kebakaran jenis Serbuk Kering (berlabel warna biru).",
+                    "en": "K: Water type fire extinguisher (red label); L: Dry Powder type fire extinguisher (blue label)."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 12.2 menunjukkan dua jenis alat pemadam kebakaran K dan L. Banding dan bezakan K dan L, serta terangkan apa yang berlaku sekiranya alat pemadam K digunakan untuk memadamkan kebakaran akibat litar pintas elektrik.",
+                  "en": "Diagram 12.2 shows two types of fire extinguishers K and L. Compare and contrast K and L, and explain what happens if extinguisher K is used to extinguish an electrical short-circuit fire."
+                }
+              },
+              {
+                "subnombor": "(d)",
+                "markah": 4,
+                "jadual": {
+                  "label": "Jadual 12 / Table 12 — Rekod Alat Pemadam Kebakaran Sekolah",
+                  "baris": [
+                    {
+                      "Jenis": { "bm": "Serbuk kering", "en": "Dry powder" },
+                      "Bilangan": 4,
+                      "Status": { "bm": "3 baik, 1 perlu servis", "en": "3 good, 1 needs service" },
+                      "Lokasi": "Blok A & B"
+                    },
+                    {
+                      "Jenis": { "bm": "Buih", "en": "Foam" },
+                      "Bilangan": 2,
+                      "Status": { "bm": "2 baik", "en": "2 good" },
+                      "Lokasi": "Makmal Kimia & Kantin"
+                    },
+                    {
+                      "Jenis": { "bm": "Karbon dioksida", "en": "Carbon dioxide" },
+                      "Bilangan": 4,
+                      "Status": { "bm": "4 baik", "en": "4 good" },
+                      "Lokasi": "Bilik IT & Dewan"
+                    },
+                    {
+                      "Jenis": { "bm": "ABC", "en": "ABC" },
+                      "Bilangan": 9,
+                      "Status": { "bm": "8 baik, 1 perlu servis", "en": "8 good, 1 needs service" },
+                      "Lokasi": "Semua Blok & Pejabat Guru"
+                    }
+                  ]
+                },
+                "soalan": {
+                  "bm": "Jadual 12 menunjukkan rekod pemeriksaan alat pemadam kebakaran di sebuah sekolah. Cadangkan penambahbaikan dari segi penyelenggaraan dan penempatan tambahan alat pemadam kebakaran di sekolah tersebut.",
+                  "en": "Table 12 shows the inspection record of fire extinguishers at a school. Suggest improvements in terms of maintenance and additional placement of fire extinguishers at the school."
+                }
+              }
+            ]
+          },
+          {
+            "nombor": 13,
+            "halaman": 28,
+            "markah": 12,
+            "catatan": "SOALAN PILIHAN (Bahagian C): Jawab sama ada Soalan 12 atau Soalan 13.",
+            "pecahan_soalan": [
+              {
+                "subnombor": "(a)",
+                "markah": 4,
+                "rajah": {
+                  "label": "Rajah 13.1 / Diagram 13.1",
+                  "jenis": "jejak_karbon",
+                  "penerangan": {
+                    "bm": "Rajah menunjukkan ikon aktiviti manusia yang menyumbang kepada jejak karbon, termasuk bahagian berlabel E (ikon penggunaan tenaga elektrik).",
+                    "en": "Diagram shows icons of human activities contributing to carbon footprint, including part labelled E (electricity consumption icon)."
+                  }
+                },
+                "pecahan_kecil": [
+                  {
+                    "subnombor": "(i)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Rajah 13.1 menunjukkan konsep jejak karbon. Nyatakan maksud jejak karbon dan satu aktiviti manusia yang ditunjukkan dalam Rajah 13.1.",
+                      "en": "Diagram 13.1 shows the concept of carbon footprint. State the meaning of carbon footprint and one human activity shown in Diagram 13.1."
+                    }
+                  },
+                  {
+                    "subnombor": "(ii)",
+                    "markah": 2,
+                    "soalan": {
+                      "bm": "Cadangkan dua cara untuk mengurangkan jejak karbon bagi bahagian berlabel E (penggunaan elektrik).",
+                      "en": "Suggest two ways to reduce the carbon footprint for part labelled E (electricity usage)."
+                    }
+                  }
+                ]
+              },
+              {
+                "subnombor": "(b)",
+                "markah": 4,
+                "rajah": {
+                  "label": "Rajah 13.2(a) / Diagram 13.2(a)",
+                  "jenis": "carta_pai_emisi_pengangkutan",
+                  "data": [
+                    ["Mod Pengangkutan / Mode", "Kereta / Car", "Lori & Trak / Truck", "Kapal terbang / Plane", "Kapal laut / Ship", "Kereta api / Train"],
+                    ["Peratus CO₂ / % Emissions", "40%", "34%", "11%", "11%", "4%"]
+                  ]
+                },
+                "soalan": {
+                  "bm": "Rajah 13.2(a) menunjukkan peratus pembebasan gas karbon dioksida mengikut mod pengangkutan. Rumuskan carta tersebut dan terangkan faktor-faktor yang menyebabkan pengangkutan darat menjadi penyumbang terbesar pelepasan karbon dioksida.",
+                  "en": "Diagram 13.2(a) shows the percentage of carbon dioxide emissions by mode of transport. Summarise the chart and explain the factors that make road transport the largest contributor to carbon dioxide emissions."
+                }
+              },
+              {
+                "subnombor": "(c)",
+                "markah": 4,
+                "rajah": {
+                  "label": "Rajah 13.2(b) / Diagram 13.2(b)",
+                  "jenis": "mod_perjalanan",
+                  "penerangan": {
+                    "bm": "Kaedah K: Berkongsi kereta (4 orang menaiki sebuah kereta); Kaedah M: Memandu seorang diri (4 orang menaiki 4 buah kereta berasingan).",
+                    "en": "Method K: Carpooling (4 people sharing one car); Method M: Driving alone (4 people driving 4 separate cars)."
+                  }
+                },
+                "soalan": {
+                  "bm": "Rajah 13.2(b) menunjukkan dua kaedah perjalanan K dan M untuk ke tempat kerja. Kaedah manakah yang patut dipilih? Wajarkan pilihan anda.",
+                  "en": "Diagram 13.2(b) shows two commuting methods K and M to work. Which method should be chosen? Justify your choice."
+                }
+              }
+            ]
+          }
+        ]
       }
-    }
+    ]
   }
 ]

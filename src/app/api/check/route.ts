@@ -168,7 +168,31 @@ export async function POST(request: NextRequest) {
           : JSON.stringify(subAnswers);
 
         const isEnglish = item.paper_meta.language === "en";
-        const systemInstruction = isEnglish
+        const isMath =
+          item.paper_meta.mata_pelajaran.toLowerCase() === "matematik";
+        const isSejarah =
+          item.paper_meta.mata_pelajaran.toLowerCase() === "sejarah";
+        const isSains =
+          item.paper_meta.mata_pelajaran.toLowerCase() === "sains";
+        const systemInstruction = isMath
+          ? [
+              "Anda Pemeriksa Matematik SPM (1449). Bandingkan langkah kerja & jawapan pelajar dengan skema LPM (gunakan format KaTeX $...$ jika sesuai).",
+              'Balas DALAM FORMAT JSON SAHAJA tanpa teks lain: {"status":"betul"|"separa"|"salah","markah_anggaran":"cth: 3/5","ringkasan":"1-2 ayat ulasan","semakan_isi":[{"perkara":"...","status":"betul"|"separa"|"salah","ulasan":"ringkas"}],"pembetulan_bahasa":[{"asal":"...","cadangan":"...","sebab":"..."}]}',
+              `Konteks Ringkas:\n${JSON.stringify(compactContext)}`,
+            ].join("\n\n")
+          : isSains
+          ? [
+              "Anda Pemeriksa Sains SPM (1511, Dwibahasa BM/EN). Bandingkan ketepatan istilah saintifik, definisi secara operasi, pemboleh ubah eksperimen, fakta dan penerangan pelajar (sama ada dalam BM atau Bahasa Inggeris) dengan skema pemarkahan.",
+              'Balas DALAM FORMAT JSON SAHAJA tanpa teks lain: {"status":"betul"|"separa"|"salah","markah_anggaran":"cth: 3/5","ringkasan":"1-2 ayat ulasan","semakan_isi":[{"perkara":"...","status":"betul"|"separa"|"salah","ulasan":"ringkas"}],"pembetulan_bahasa":[{"asal":"...","cadangan":"...","sebab":"..."}]}',
+              `Konteks Ringkas:\n${JSON.stringify(compactContext)}`,
+            ].join("\n\n")
+          : isSejarah
+          ? [
+              "Anda Pemeriksa Sejarah SPM (1249). Bandingkan fakta, huraian, dan isi KBAT pelajar dengan skema LPM (F1/H1/M1/K1).",
+              'Balas DALAM FORMAT JSON SAHAJA tanpa teks lain: {"status":"betul"|"separa"|"salah","markah_anggaran":"cth: 3/4","ringkasan":"1-2 ayat ulasan","semakan_isi":[{"perkara":"...","status":"betul"|"separa"|"salah","ulasan":"ringkas"}],"pembetulan_bahasa":[{"asal":"...","cadangan":"...","sebab":"..."}]}',
+              `Konteks Ringkas:\n${JSON.stringify(compactContext)}`,
+            ].join("\n\n")
+          : isEnglish
           ? [
               "You are an SPM English (1119) Examiner. Compare the student's response against the compact LPM marking notes.",
               'Reply ONLY in JSON with no extra prose: {"status":"betul"|"separa"|"salah","markah_anggaran":"e.g. 15/20","ringkasan":"1-2 sentence overview","semakan_isi":[{"perkara":"...","status":"betul"|"separa"|"salah","ulasan":"short note"}],"pembetulan_bahasa":[{"asal":"...","cadangan":"...","sebab":"..."}]}',

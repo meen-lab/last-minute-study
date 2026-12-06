@@ -82,6 +82,13 @@ export interface LpmAIQuestionContext {
     }>;
     rumusan_fokus_titles?: string[];
     writing_notes?: string[];
+    math_first_steps?: string[];
+    sejarah_guides?: Array<{
+      subnombor: string;
+      rujukan?: string;
+      arahan_pemarkahan?: string;
+      topic_titles?: string[];
+    }>;
   };
 }
 
@@ -202,6 +209,49 @@ export function sliceLpmQuestionForAI(
         ...item.question.bahan_rangsangan.soalan_panduan,
       ];
     }
+  } else if (matchedAnswer?.kind === "math_p1_item") {
+    if (
+      matchedAnswer.scheme.jalan_kerja &&
+      matchedAnswer.scheme.jalan_kerja.length > 0
+    ) {
+      guidance.math_first_steps = matchedAnswer.scheme.jalan_kerja.slice(0, 1);
+    }
+  } else if (matchedAnswer?.kind === "math_k2_question") {
+    const openingSteps: string[] = [];
+    if (matchedAnswer.scheme.kaedah?.[0]?.langkah?.[0]) {
+      openingSteps.push(matchedAnswer.scheme.kaedah[0].langkah[0].teks);
+    } else if (matchedAnswer.scheme.langkah?.[0]) {
+      openingSteps.push(matchedAnswer.scheme.langkah[0].teks);
+    }
+    if (matchedAnswer.scheme.pecahan_soalan) {
+      for (const sub of matchedAnswer.scheme.pecahan_soalan) {
+        if (sub.langkah?.[0]) {
+          openingSteps.push(`${sub.subnombor}: ${sub.langkah[0].teks}`);
+        }
+        if (sub.pecahan_kecil) {
+          for (const child of sub.pecahan_kecil) {
+            if (child.langkah?.[0]) {
+              openingSteps.push(
+                `${sub.subnombor}${child.subnombor}: ${child.langkah[0].teks}`
+              );
+            }
+          }
+        }
+      }
+    }
+    if (openingSteps.length > 0) {
+      guidance.math_first_steps = openingSteps;
+    }
+  } else if (
+    matchedAnswer?.kind === "sejarah_k2_question" ||
+    matchedAnswer?.kind === "sains_k2_question"
+  ) {
+    guidance.sejarah_guides = matchedAnswer.scheme.pecahan_soalan.map((sub) => ({
+      subnombor: sub.subnombor,
+      rujukan: sub.rujukan,
+      arahan_pemarkahan: sub.arahan_pemarkahan,
+      topic_titles: sub.kumpulan_isi?.map((g) => g.tajuk),
+    }));
   }
 
   return {

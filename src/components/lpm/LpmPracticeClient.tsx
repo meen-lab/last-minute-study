@@ -36,6 +36,15 @@ import {
   LpmNovelList,
   LpmPassageCard,
 } from "./LpmMaterialView";
+import {
+  BilingualMathBlock,
+  LpmMaklumatCard,
+  LpmMathJadualCard,
+  LpmMathMcqOptions,
+  LpmMathPernyataanList,
+  LpmMathRajahCard,
+  type LangMode,
+} from "./LpmMathMaterialView";
 
 interface LpmPracticeClientProps {
   subject: SubjectConfig;
@@ -91,7 +100,12 @@ export function LpmPracticeClient({
     return raw === "1" || raw === "2" ? raw : "all";
   });
   const [studyMode, setStudyMode] = useState<StudyMode>("practice");
+  const [langMode, setLangMode] = useState<LangMode>("both");
   const [currentIndex, setCurrentIndex] = useState(0);
+  const hasBilingual = useMemo(
+    () => questions.some((q) => q.paper_meta.isBilingual),
+    [questions]
+  );
 
   const [singleAnswers, setSingleAnswers] = useState<Record<string, string>>(
     {}
@@ -309,7 +323,17 @@ export function LpmPracticeClient({
       }
     }
     if (activeItem.question.pecahan_soalan) {
-      return activeItem.question.pecahan_soalan.map((s) => s.subnombor);
+      const labels: string[] = [];
+      for (const s of activeItem.question.pecahan_soalan) {
+        if (s.pecahan_kecil && s.pecahan_kecil.length > 0) {
+          for (const child of s.pecahan_kecil) {
+            labels.push(`${s.subnombor}${child.subnombor}`);
+          }
+        } else {
+          labels.push(s.subnombor);
+        }
+      }
+      return labels;
     }
     if (
       activeItem.question.nombor === 3 &&
@@ -344,14 +368,21 @@ export function LpmPracticeClient({
 
   const isBiObjectivePart = Boolean(
     activeItem?.section_group ||
-      (activeItem?.question.soalan && activeItem?.question.pilihan)
+      (isEnglish && activeItem?.question.soalan && activeItem?.question.pilihan)
   );
+  const isMathObjectivePart = Boolean(
+    !isEnglish && activeItem?.question.soalan && activeItem?.question.pilihan
+  );
+  const isMcqItem = isBiObjectivePart || isMathObjectivePart;
 
   function getPagerLabel(q: LpmPracticeQuestion): string {
     if (q.section_group) {
       return q.section_meta.bahagian.replace("Part ", "Pt");
     }
     if (q.section_meta.bahagian.startsWith("Part ")) {
+      return `Q${q.question.nombor}`;
+    }
+    if (q.section_meta.bahagian === "Objektif") {
       return `Q${q.question.nombor}`;
     }
     return `${q.section_meta.bahagian}${q.question.nombor}`;
@@ -402,7 +433,7 @@ export function LpmPracticeClient({
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
-            <div className="flex flex-wrap items-center gap-1">
+            <div className="flex max-h-24 flex-wrap items-center gap-1 overflow-y-auto pr-1">
               {filteredQuestions.map((q, idx) => {
                 const answered = isQuestionAnswered(q);
                 return (
@@ -484,14 +515,18 @@ export function LpmPracticeClient({
                 {isEnglish ? "All Papers" : "Semua Kertas"}
               </option>
               <option value="1">
-                {isEnglish
+                {subject.slug === "bahasa-inggeris"
                   ? "Paper 1 (Reading & Use of English)"
-                  : "Kertas 1 (Karangan)"}
+                  : subject.slug === "bahasa-melayu"
+                  ? "Kertas 1 (Karangan)"
+                  : "Kertas 1 (Objektif)"}
               </option>
               <option value="2">
-                {isEnglish
+                {subject.slug === "bahasa-inggeris"
                   ? "Paper 2 (Writing)"
-                  : "Kertas 2 (Pemahaman & Bahasa)"}
+                  : subject.slug === "bahasa-melayu"
+                  ? "Kertas 2 (Pemahaman & Bahasa)"
+                  : "Kertas 2 (Subjektif)"}
               </option>
             </select>
           </div>
@@ -533,12 +568,43 @@ export function LpmPracticeClient({
             </button>
           </div>
 
-          {studyMode === "exam" && filteredQuestions.length > 0 ? (
-            <span className="text-xs font-semibold text-slate-700">
-              {answeredCount}/{filteredQuestions.length}{" "}
-              {isEnglish ? "answered" : "dijawab"}
-            </span>
-          ) : null}
+          <div className="flex flex-wrap items-center gap-2">
+            {hasBilingual ? (
+              <div
+                role="group"
+                aria-label="Paparan Bahasa Soalan"
+                className="inline-flex items-center rounded-xl border border-slate-300 bg-slate-50 p-0.5 text-xs font-bold"
+              >
+                {(
+                  [
+                    { key: "both", label: "Dwibahasa" },
+                    { key: "bm", label: "BM" },
+                    { key: "en", label: "EN" },
+                  ] as const
+                ).map((opt) => (
+                  <button
+                    key={opt.key}
+                    type="button"
+                    onClick={() => setLangMode(opt.key)}
+                    className={`rounded-lg px-2.5 py-1 transition ${
+                      langMode === opt.key
+                        ? "bg-slate-900 text-white shadow-xs"
+                        : "text-slate-600 hover:text-slate-950"
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            ) : null}
+
+            {studyMode === "exam" && filteredQuestions.length > 0 ? (
+              <span className="text-xs font-semibold text-slate-700">
+                {answeredCount}/{filteredQuestions.length}{" "}
+                {isEnglish ? "answered" : "dijawab"}
+              </span>
+            ) : null}
+          </div>
         </div>
       </section>
 
@@ -590,13 +656,19 @@ export function LpmPracticeClient({
           {/* Official LPM Metadata Badges */}
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center rounded-lg bg-slate-950 px-3 py-1 text-xs font-extrabold tracking-wide text-white">
-              SPM {activeItem.paper_meta.tahun} • {activeItem.paper_meta.kertas}{" "}
-              ({activeItem.paper_meta.kod_kertas}) •{" "}
-              {activeItem.section_meta.bahagian.startsWith("Part")
+              SPM {activeItem.paper_meta.tahun}
+              {activeItem.paper_meta.sesi
+                ? ` (${activeItem.paper_meta.sesi})`
+                : ""}{" "}
+              • {activeItem.paper_meta.kertas} (
+              {activeItem.paper_meta.kod_kertas}) •{" "}
+              {activeItem.section_meta.bahagian.startsWith("Part") ||
+              activeItem.section_meta.bahagian === "Objektif"
                 ? activeItem.section_meta.bahagian
                 : `Bahagian ${activeItem.section_meta.bahagian}`}{" "}
               • [
-              {activeItem.question.markah ?? activeItem.section_meta.markah}{" "}
+              {activeItem.question.markah ??
+                (isMathObjectivePart ? 1 : activeItem.section_meta.markah)}{" "}
               {isEnglish ? "Marks" : "Markah"}]
             </span>
             {activeItem.section_meta.tajuk ? (
@@ -615,12 +687,14 @@ export function LpmPracticeClient({
                 {activeItem.paper_meta.masa}
               </span>
             ) : null}
-            {activeItem.section_meta.soalan_wajib_dijawab === 1 &&
-            (activeItem.section_meta.bilangan_soalan ?? 0) > 1 ? (
+            {activeItem.section_meta.soalan_wajib_dijawab !== undefined &&
+            activeItem.section_meta.bilangan_soalan !== undefined &&
+            activeItem.section_meta.soalan_wajib_dijawab <
+              activeItem.section_meta.bilangan_soalan ? (
               <span className="rounded-md border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-900">
                 {isEnglish
-                  ? `Choose 1 of ${activeItem.section_meta.bilangan_soalan} questions`
-                  : `Pilih 1 daripada ${activeItem.section_meta.bilangan_soalan} soalan`}
+                  ? `Choose ${activeItem.section_meta.soalan_wajib_dijawab} of ${activeItem.section_meta.bilangan_soalan} questions`
+                  : `Pilih ${activeItem.section_meta.soalan_wajib_dijawab} daripada ${activeItem.section_meta.bilangan_soalan} soalan`}
               </span>
             ) : null}
           </div>
@@ -670,19 +744,75 @@ export function LpmPracticeClient({
             {activeItem.question.teks_pengenalan ||
             activeItem.question.pengenalan ||
             activeItem.question.konteks ? (
-              <p className="text-sm leading-relaxed text-slate-800 sm:text-base">
-                {activeItem.question.teks_pengenalan ||
+              <BilingualMathBlock
+                value={
+                  activeItem.question.teks_pengenalan ||
                   activeItem.question.pengenalan ||
-                  activeItem.question.konteks}
-              </p>
+                  activeItem.question.konteks
+                }
+                langMode={langMode}
+                className="text-sm leading-relaxed text-slate-800 sm:text-base"
+              />
             ) : null}
 
             {activeItem.question.arahan ? (
-              <p className="text-sm leading-relaxed text-slate-900 sm:text-base">
-                {activeItem.question.arahan}
-              </p>
+              <BilingualMathBlock
+                value={activeItem.question.arahan}
+                langMode={langMode}
+                className="text-sm leading-relaxed text-slate-900 sm:text-base"
+              />
+            ) : null}
+
+            {activeItem.question.arahan_pecahan ? (
+              <BilingualMathBlock
+                value={activeItem.question.arahan_pecahan}
+                langMode={langMode}
+                className="text-sm font-semibold text-slate-800"
+              />
+            ) : null}
+
+            {!isMcqItem && activeItem.question.soalan ? (
+              <div className="mt-2 rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-sm sm:text-base">
+                <BilingualMathBlock
+                  value={activeItem.question.soalan}
+                  langMode={langMode}
+                />
+              </div>
             ) : null}
           </div>
+
+          {activeItem.question.maklumat ? (
+            <LpmMaklumatCard maklumat={activeItem.question.maklumat} />
+          ) : null}
+
+          {activeItem.question.rajah ? (
+            <LpmMathRajahCard
+              rajah={activeItem.question.rajah}
+              langMode={langMode}
+            />
+          ) : null}
+
+          {activeItem.question.jadual || activeItem.question.jadual_konteks ? (
+            <LpmMathJadualCard
+              jadual={
+                activeItem.question.jadual ?? activeItem.question.jadual_konteks
+              }
+              langMode={langMode}
+            />
+          ) : null}
+
+          {activeItem.question.pernyataan ? (
+            <LpmMathPernyataanList
+              pernyataan={activeItem.question.pernyataan}
+              langMode={langMode}
+            />
+          ) : null}
+
+          {activeItem.question.catatan ? (
+            <p className="mt-3 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs font-medium text-amber-900">
+              Nota: {activeItem.question.catatan}
+            </p>
+          ) : null}
 
           {/* Stimuli & Materials */}
           {activeItem.question.bahan_rangsangan ? (
@@ -770,15 +900,42 @@ export function LpmPracticeClient({
           ) : null}
 
           {/* Answer Input Area */}
-          {isBiObjectivePart ? (
+          {isMathObjectivePart && activeItem.question.soalan && activeItem.question.pilihan ? (
+            <div className="mt-4">
+              <div className="rounded-xl border-2 border-slate-200 bg-slate-50/60 p-4 text-sm sm:text-base">
+                <BilingualMathBlock
+                  value={activeItem.question.soalan}
+                  langMode={langMode}
+                />
+              </div>
+              <LpmMathMcqOptions
+                nombor={activeItem.question.nombor}
+                pilihan={activeItem.question.pilihan}
+                selectedOption={activeSingleText}
+                objectiveScore={
+                  isChecked
+                    ? activeCheckResult?.deterministic?.objectiveScore
+                    : undefined
+                }
+                langMode={langMode}
+                onSelect={(opt) =>
+                  setSingleAnswers((prev) => ({ ...prev, [activeQid]: opt }))
+                }
+              />
+            </div>
+          ) : isBiObjectivePart ? (
             <LpmBiSectionView
               group={activeItem.section_group}
               part1Question={
-                activeItem.question.soalan && activeItem.question.pilihan
+                typeof activeItem.question.soalan === "string" &&
+                activeItem.question.pilihan
                   ? {
                       nombor: activeItem.question.nombor,
                       soalan: activeItem.question.soalan,
-                      pilihan: activeItem.question.pilihan,
+                      pilihan: activeItem.question.pilihan as Record<
+                        string,
+                        string
+                      >,
                     }
                   : undefined
               }
@@ -819,13 +976,44 @@ export function LpmPracticeClient({
                               <span className="inline-flex shrink-0 rounded-md bg-slate-900 px-2 py-0.5 text-xs font-bold text-white">
                                 {sub.subnombor}
                               </span>
-                              <div>
-                                {sub.arahan ? (
-                                  <p className="mb-1 text-xs font-bold text-slate-600">
-                                    {sub.arahan}
+                              <div className="space-y-1">
+                                {sub.teks_pengenalan ? (
+                                  <p className="text-sm font-normal text-slate-800">
+                                    {sub.teks_pengenalan}
                                   </p>
                                 ) : null}
-                                <p>{sub.soalan}</p>
+                                {sub.konteks ? (
+                                  <BilingualMathBlock
+                                    value={sub.konteks}
+                                    langMode={langMode}
+                                    className="text-sm font-normal text-slate-800"
+                                  />
+                                ) : null}
+                                {sub.arahan ? (
+                                  <BilingualMathBlock
+                                    value={sub.arahan}
+                                    langMode={langMode}
+                                    className="text-xs font-bold text-slate-600"
+                                  />
+                                ) : null}
+                                {sub.arahan_pecahan ? (
+                                  <BilingualMathBlock
+                                    value={sub.arahan_pecahan}
+                                    langMode={langMode}
+                                    className="text-xs font-bold text-slate-700"
+                                  />
+                                ) : null}
+                                {sub.soalan ? (
+                                  <BilingualMathBlock
+                                    value={sub.soalan}
+                                    langMode={langMode}
+                                  />
+                                ) : null}
+                                {sub.bilangan_jawapan ? (
+                                  <span className="inline-block rounded bg-indigo-50 px-2 py-0.5 text-[11px] font-bold text-indigo-800">
+                                    Sasaran: {sub.bilangan_jawapan} isi
+                                  </span>
+                                ) : null}
                               </div>
                             </div>
                           </div>
@@ -833,6 +1021,39 @@ export function LpmPracticeClient({
                             [{sub.markah} Markah]
                           </span>
                         </div>
+
+                        {sub.bahan_rangsangan ? (
+                          isGraphicStimulus(sub.bahan_rangsangan) ? (
+                            <LpmGraphicStimulus
+                              stimulus={sub.bahan_rangsangan}
+                            />
+                          ) : (
+                            <LpmBiStimulusCard
+                              stimulus={sub.bahan_rangsangan}
+                            />
+                          )
+                        ) : null}
+
+                        {sub.rajah ? (
+                          <LpmMathRajahCard
+                            rajah={sub.rajah}
+                            langMode={langMode}
+                          />
+                        ) : null}
+
+                        {sub.jadual ? (
+                          <LpmMathJadualCard
+                            jadual={sub.jadual}
+                            langMode={langMode}
+                          />
+                        ) : null}
+
+                        {sub.jadual_jawapan ? (
+                          <LpmMathJadualCard
+                            jadual={sub.jadual_jawapan}
+                            langMode={langMode}
+                          />
+                        ) : null}
 
                         {sub.petikan ? (
                           <LpmPassageCard
@@ -873,30 +1094,107 @@ export function LpmPracticeClient({
                           </>
                         ) : null}
 
-                        <div className="mt-3">
-                          <label
-                            htmlFor={`sub-${activeQid}-${sub.subnombor}`}
-                            className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-600"
-                          >
-                            Jawapan Anda
-                          </label>
-                          <textarea
-                            id={`sub-${activeQid}-${sub.subnombor}`}
-                            rows={3}
-                            value={subVal}
-                            onChange={(e) =>
-                              setSubAnswersById((prev) => ({
-                                ...prev,
-                                [activeQid]: {
-                                  ...(prev[activeQid] ?? {}),
-                                  [sub.subnombor]: e.target.value,
-                                },
-                              }))
-                            }
-                            placeholder="Tulis jawapan anda menggunakan ayat yang lengkap..."
-                            className="w-full rounded-lg border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-950 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-100"
-                          />
-                        </div>
+                        {sub.pecahan_kecil && sub.pecahan_kecil.length > 0 ? (
+                          <div className="mt-4 space-y-3 border-l-2 border-indigo-200 pl-3.5">
+                            {sub.pecahan_kecil.map((child) => {
+                              const childKey = `${sub.subnombor}${child.subnombor}`;
+                              const childVal = activeSubMap[childKey] ?? "";
+                              return (
+                                <div key={childKey} className="space-y-1.5">
+                                  <div className="flex items-start justify-between gap-2 text-sm">
+                                    <div className="flex items-start gap-2">
+                                      <span className="inline-flex shrink-0 rounded bg-indigo-100 px-2 py-0.5 text-xs font-bold text-indigo-900">
+                                        {child.subnombor}
+                                      </span>
+                                      <BilingualMathBlock
+                                        value={child.soalan}
+                                        langMode={langMode}
+                                      />
+                                    </div>
+                                    {child.markah !== undefined ? (
+                                      <span className="shrink-0 text-xs font-bold text-slate-500">
+                                        [{child.markah}m]
+                                      </span>
+                                    ) : null}
+                                  </div>
+                                  <textarea
+                                    id={`sub-${activeQid}-${childKey}`}
+                                    rows={2}
+                                    value={childVal}
+                                    onChange={(e) =>
+                                      setSubAnswersById((prev) => ({
+                                        ...prev,
+                                        [activeQid]: {
+                                          ...(prev[activeQid] ?? {}),
+                                          [childKey]: e.target.value,
+                                        },
+                                      }))
+                                    }
+                                    placeholder="Tulis jalan kerja & jawapan anda..."
+                                    className="w-full rounded-lg border-2 border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-950 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-100"
+                                  />
+                                </div>
+                              );
+                            })}
+                          </div>
+                        ) : sub.medan_jawapan && sub.medan_jawapan.length > 0 ? (
+                          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                            {sub.medan_jawapan.map((field) => {
+                              const fKey = `${sub.subnombor}:${field}`;
+                              return (
+                                <div key={fKey}>
+                                  <label
+                                    htmlFor={`sub-${activeQid}-${fKey}`}
+                                    className="mb-1 block text-xs font-bold text-slate-700"
+                                  >
+                                    {field}
+                                  </label>
+                                  <input
+                                    id={`sub-${activeQid}-${fKey}`}
+                                    type="text"
+                                    value={activeSubMap[fKey] ?? ""}
+                                    onChange={(e) =>
+                                      setSubAnswersById((prev) => ({
+                                        ...prev,
+                                        [activeQid]: {
+                                          ...(prev[activeQid] ?? {}),
+                                          [fKey]: e.target.value,
+                                        },
+                                      }))
+                                    }
+                                    placeholder="Tulis pernyataan di sini..."
+                                    className="w-full rounded-lg border-2 border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-950 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-100"
+                                  />
+                                </div>
+                              );
+                            })}
+                          </div>
+                        ) : (
+                          <div className="mt-3">
+                            <label
+                              htmlFor={`sub-${activeQid}-${sub.subnombor}`}
+                              className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-600"
+                            >
+                              Jawapan Anda
+                            </label>
+                            <textarea
+                              id={`sub-${activeQid}-${sub.subnombor}`}
+                              rows={3}
+                              value={subVal}
+                              onChange={(e) =>
+                                setSubAnswersById((prev) => ({
+                                  ...prev,
+                                  [activeQid]: {
+                                    ...(prev[activeQid] ?? {}),
+                                    [sub.subnombor]: e.target.value,
+                                  },
+                                }))
+                              }
+                              placeholder="Tulis jalan kerja atau jawapan anda..."
+                              className="w-full rounded-lg border-2 border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm text-slate-950 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-100"
+                            />
+                          </div>
+                        )}
                       </div>
                     );
                   })}
@@ -1019,7 +1317,7 @@ export function LpmPracticeClient({
                   {isEnglish ? "Check Answer" : "Semak Jawapan"}
                 </button>
 
-                {!isBiObjectivePart ? (
+                {!isMcqItem ? (
                   <button
                     type="button"
                     disabled={checkingId === activeQid}
@@ -1116,6 +1414,7 @@ export function LpmPracticeClient({
               tokenUsage={activeCheckResult.tokenUsage}
               initialNovelCode={selectedNovelsById[activeQid] ?? "a"}
               language={activeItem.paper_meta.language}
+              langMode={langMode}
             />
           ) : null}
         </main>
