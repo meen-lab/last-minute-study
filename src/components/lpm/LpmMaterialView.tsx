@@ -14,6 +14,7 @@ import {
 import type {
   LpmBahan,
   LpmBahanRangsanganGrafik,
+  LpmBilingualText,
   LpmBiStimulus,
   LpmNovelOption,
   LpmPosterKandungan,
@@ -449,8 +450,23 @@ export function LpmNovelList({ novels }: { novels: LpmNovelOption[] }) {
   );
 }
 
+function renderStimulusText(value: LpmBilingualText) {
+  if (typeof value === "string") {
+    return value;
+  }
+  if (value.bm.trim() === value.en.trim()) {
+    return value.bm;
+  }
+  return (
+    <>
+      <span className="block font-semibold text-slate-950">{value.bm}</span>
+      <span className="mt-1 block text-slate-600">{value.en}</span>
+    </>
+  );
+}
+
 export function LpmBiStimulusCard({ stimulus }: { stimulus: LpmBiStimulus }) {
-  const paragraphs = stimulus.teks
+  const paragraphs: LpmBilingualText[] = stimulus.teks
     ? Array.isArray(stimulus.teks)
       ? stimulus.teks
       : [stimulus.teks]
@@ -489,7 +505,7 @@ export function LpmBiStimulusCard({ stimulus }: { stimulus: LpmBiStimulus }) {
         ) : null}
         {stimulus.penerangan ? (
           <p className="mt-2.5 rounded-lg border border-amber-200 bg-white p-3 text-xs leading-relaxed text-slate-700 sm:text-sm">
-            {stimulus.penerangan}
+            {renderStimulusText(stimulus.penerangan)}
           </p>
         ) : null}
         {stimulus.sumber ? (
@@ -510,7 +526,7 @@ export function LpmBiStimulusCard({ stimulus }: { stimulus: LpmBiStimulus }) {
         </div>
         <div className="mt-3 space-y-2.5 rounded-xl border border-indigo-200 bg-white p-4 text-sm leading-relaxed text-slate-900">
           {paragraphs.map((line, i) => (
-            <p key={i}>{line}</p>
+            <p key={i}>{renderStimulusText(line)}</p>
           ))}
         </div>
       </section>
@@ -532,7 +548,7 @@ export function LpmBiStimulusCard({ stimulus }: { stimulus: LpmBiStimulus }) {
           ) : null}
           {paragraphs.map((line, i) => (
             <p key={i} className="mt-1.5">
-              {line}
+              {renderStimulusText(line)}
             </p>
           ))}
           {stimulus.soalan_panduan ? (
@@ -578,7 +594,7 @@ export function LpmBiStimulusCard({ stimulus }: { stimulus: LpmBiStimulus }) {
 
       <div className="mt-3 space-y-2 rounded-xl border border-sky-200 bg-white p-4 text-sm leading-relaxed text-slate-900 sm:text-base">
         {paragraphs.map((line, i) => (
-          <p key={i}>{line}</p>
+          <p key={i}>{renderStimulusText(line)}</p>
         ))}
       </div>
 

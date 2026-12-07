@@ -3,8 +3,11 @@ import path from "path";
 import { SUBJECTS, getSubjectBySlug } from "./subjects";
 import type {
   LpmBiSectionGroup,
+  LpmBilingualText,
+  LpmMathOptionValue,
   LpmPaperDocument,
   LpmPracticeQuestion,
+  LpmRawSection,
 } from "./lpm-types";
 import type { Question, SubjectConfig, SubjectSummary } from "./types";
 
@@ -43,8 +46,33 @@ function parsePaperNumber(paper: LpmPaperDocument): number {
   return match ? Number(match[0]) : 1;
 }
 
+function toPlainString(val?: LpmBilingualText): string {
+  if (!val) {
+    return "";
+  }
+  return typeof val === "string" ? val : val.en || val.bm;
+}
+
+function toPlainOptions(
+  pilihan?: Record<string, LpmMathOptionValue>
+): Record<string, string> {
+  if (!pilihan) {
+    return {};
+  }
+  const result: Record<string, string> = {};
+  for (const [key, val] of Object.entries(pilihan)) {
+    if (typeof val === "string") {
+      result[key] = val;
+    } else if (val && typeof val === "object" && "en" in val && "bm" in val) {
+      const bi = val as { bm: string; en: string };
+      result[key] = bi.en || bi.bm;
+    }
+  }
+  return result;
+}
+
 function buildBiSectionGroup(
-  section: LpmPaperDocument["bahagian"][number]
+  section: LpmRawSection
 ): LpmBiSectionGroup | null {
   if (section.contoh && section.petikan && section.soalan) {
     return {
@@ -54,7 +82,7 @@ function buildBiSectionGroup(
       contoh: section.contoh,
       soalan: section.soalan.map((q) => ({
         nombor: q.nombor,
-        pilihan: q.pilihan ?? {},
+        pilihan: toPlainOptions(q.pilihan),
       })),
     };
   }
@@ -66,8 +94,8 @@ function buildBiSectionGroup(
       penanda_baris: section.penanda_baris,
       soalan: section.soalan.map((q) => ({
         nombor: q.nombor,
-        soalan: q.soalan ?? "",
-        pilihan: q.pilihan ?? {},
+        soalan: toPlainString(q.soalan),
+        pilihan: toPlainOptions(q.pilihan),
       })),
     };
   }
