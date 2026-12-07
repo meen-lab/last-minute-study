@@ -576,7 +576,7 @@ export function evaluateLpmDraftDeterministically(
     }
     const hitCount = pointEvaluations.filter((p) => p.status !== "belum").length;
     notes.push(
-      `Padanan fakta/isi ${subjectLabel} (0 Token): ${hitCount}/${pointEvaluations.length} isi skema dikesan dalam jawapan anda.`
+      `Padanan fakta/isi ${subjectLabel}: ${hitCount}/${pointEvaluations.length} isi skema dikesan dalam jawapan anda.`
     );
   } else if (matched?.kind === "math_k2_question") {
     const scheme = matched.scheme;
@@ -606,7 +606,7 @@ export function evaluateLpmDraftDeterministically(
     }
     const hits = pointEvaluations.filter((p) => p.status !== "belum").length;
     notes.push(
-      `Semakan kata kunci / nilai Matematik (0 Token): ${hits}/${pointEvaluations.length} bahagian menunjukkan nilai atau langkah sepadan.`
+      `Semakan kata kunci / nilai Matematik: ${hits}/${pointEvaluations.length} bahagian menunjukkan nilai atau langkah sepadan.`
     );
   } else if (matched?.kind === "bi_p1_group") {
     const perItem: NonNullable<

@@ -5,7 +5,6 @@ import {
   AlertTriangle,
   Award,
   CheckCircle2,
-  Cpu,
   MinusCircle,
   Sparkles,
   XCircle,
@@ -20,7 +19,6 @@ import type {
   LpmSejarahK2SubAnswer,
   LpmSintaksisItem,
 } from "@/lib/lpm-types";
-import type { TokenUsage } from "@/lib/types";
 import { MathText } from "@/components/MathText";
 import { LpmMathK2AnswerView, LpmMathP1AnswerView } from "./LpmMathAnswerView";
 import type { LangMode } from "./LpmMathMaterialView";
@@ -29,7 +27,6 @@ interface LpmAnswerSchemeViewProps {
   deterministic?: LpmDeterministicCheck;
   answerScheme: LpmMatchedAnswer | null;
   aiGrading?: LpmAiGradingResult | null;
-  tokenUsage?: TokenUsage | null;
   initialNovelCode?: string;
   language?: string;
   langMode?: LangMode;
@@ -159,7 +156,6 @@ export function LpmAnswerSchemeView({
   deterministic,
   answerScheme,
   aiGrading,
-  tokenUsage,
   initialNovelCode = "a",
   language = "ms",
   langMode = "both",
@@ -181,8 +177,8 @@ export function LpmAnswerSchemeView({
               />
               <span>
                 {isEnglish
-                  ? "Automatic Check & Scheme Match (0 Tokens)"
-                  : "Semakan Automatik & Padanan Skema (0 Token)"}
+                  ? "Automatic Check & Scheme Match"
+                  : "Semakan Automatik & Padanan Skema"}
               </span>
             </div>
           </div>
@@ -255,15 +251,6 @@ export function LpmAnswerSchemeView({
                 </span>
               ) : null}
             </div>
-
-            {tokenUsage ? (
-              <span className="inline-flex items-center gap-1 rounded-full border border-slate-300 bg-white px-2.5 py-0.5 text-[11px] font-bold text-slate-700">
-                <Cpu className="h-3 w-3 text-indigo-600" aria-hidden="true" />
-                ILMU Tokens: {tokenUsage.prompt_tokens} in +{" "}
-                {tokenUsage.completion_tokens} out ={" "}
-                {tokenUsage.total_tokens}
-              </span>
-            ) : null}
           </div>
 
           <div className="mt-2.5 text-sm leading-relaxed text-emerald-950">

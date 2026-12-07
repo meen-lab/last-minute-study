@@ -1411,7 +1411,6 @@ export function LpmPracticeClient({
               deterministic={activeCheckResult.deterministic}
               answerScheme={activeCheckResult.answerScheme}
               aiGrading={activeCheckResult.aiGrading}
-              tokenUsage={activeCheckResult.tokenUsage}
               initialNovelCode={selectedNovelsById[activeQid] ?? "a"}
               language={activeItem.paper_meta.language}
               langMode={langMode}

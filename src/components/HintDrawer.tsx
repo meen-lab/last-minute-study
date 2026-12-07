@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Cpu, Loader2, Send, Sparkles, X } from "lucide-react";
+import { Loader2, Send, Sparkles, X } from "lucide-react";
 import { MathText } from "./MathText";
-import type { HintMessage, RateLimitStatus, TokenUsage } from "@/lib/types";
+import type { HintMessage, RateLimitStatus } from "@/lib/types";
 
 interface HintDrawerProps {
   isOpen: boolean;
@@ -18,7 +18,6 @@ interface HintApiResponse {
   hint?: string;
   hintLevel?: 1 | 2 | 3;
   mock?: boolean;
-  tokenUsage?: TokenUsage | null;
   rateLimit?: RateLimitStatus;
   error?: string;
 }
@@ -53,7 +52,6 @@ export function HintDrawer({
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
   const [rateLimit, setRateLimit] = useState<RateLimitStatus | null>(null);
-  const [tokenUsage, setTokenUsage] = useState<TokenUsage | null>(null);
   const [isMockMode, setIsMockMode] = useState<boolean | null>(null);
 
   useEffect(() => {
@@ -127,7 +125,6 @@ export function HintDrawer({
       }
 
       setIsMockMode(Boolean(data.mock));
-      setTokenUsage(data.tokenUsage ?? null);
       setHintLevel(targetLevel);
       setMessages([
         ...nextMessages,
@@ -207,13 +204,6 @@ export function HintDrawer({
                 <span className="rounded-full bg-slate-100 px-2 py-0.5 font-semibold text-slate-700">
                   {rateLimit.remaining}/{rateLimit.limit}{" "}
                   {isEnglish ? "left" : "baki"}
-                </span>
-              ) : null}
-              {tokenUsage ? (
-                <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2 py-0.5 font-semibold text-indigo-800">
-                  <Cpu className="h-3 w-3" aria-hidden="true" />
-                  {tokenUsage.prompt_tokens}+{tokenUsage.completion_tokens}=
-                  {tokenUsage.total_tokens} tok
                 </span>
               ) : null}
             </div>
