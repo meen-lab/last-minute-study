@@ -3,6 +3,7 @@ import "katex/dist/katex.min.css";
 import "./globals.css";
 import { Footer } from "@/components/Footer";
 import { SidebarNav } from "@/components/SidebarNav";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "SPM Study Lab — Latihan Kertas Soalan Tahun Lepas (KSSM 2021–2024)",
@@ -23,6 +24,7 @@ export default function RootLayout({
           <div className="flex-1">{children}</div>
           <Footer />
         </div>
+        <Analytics />
       </body>
     </html>
   );
